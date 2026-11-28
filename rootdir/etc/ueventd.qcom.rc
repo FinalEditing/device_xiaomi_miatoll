@@ -484,3 +484,13 @@ firmware_directories /vendor/firmware_mnt/image/
 
 # Charger
 /sys/class/power_supply/battery   input_suspend      0660    system  system
+
+# KCAL display color calibration
+/sys/devices/platform/kcal_ctrl.0 kcal        0664 system system
+/sys/devices/platform/kcal_ctrl.0 kcal_enable 0664 system system
+/sys/devices/platform/kcal_ctrl.0 kcal_min    0664 system system
+/sys/devices/platform/kcal_ctrl.0 kcal_hue    0664 system system
+/sys/devices/platform/kcal_ctrl.0 kcal_sat    0664 system system
+/sys/devices/platform/kcal_ctrl.0 kcal_val    0664 system system
+/sys/devices/platform/kcal_ctrl.0 kcal_cont   0664 system system
+/sys/devices/platform/kcal_ctrl.0 kcal_invert 0664 system system

@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     SPDX-FileCopyrightText: The LineageOS Project
+     SPDX-License-Identifier: Apache-2.0
+-->
+<resources>
+    <string name="app_name">إعدادات شاومي</string>
+
+    <!-- KCAL Display Color Calibration -->
+    <string name="kcal_title">معايرة ألوان الشاشة (KCAL)</string>
+    <string name="kcal_summary">التحكم الدقيق في ألوان RGB والتشبع والتباين والسطوع والصبغة</string>
+    <string name="kcal_keywords">kcal, ألوان الشاشة, معايرة الألوان, تشبع, تباين, سطوع, rgb, أحمر, أخضر, أزرق, رمادي</string>
+    <string name="kcal_enable_title">تفعيل معايرة الألوان</string>
+    <string name="kcal_preview_description">لوحة معاينة مباشرة للألوان ودرجات البشرة والتدرج الرمادي</string>
+
+    <!-- Quick Settings Tile -->
+    <string name="kcal_tile_label">معايرة الألوان</string>
+    <string name="kcal_tile_subtitle_on">مفعّل</string>
+    <string name="kcal_tile_subtitle_off">متوقف</string>
+
+    <!-- Presets -->
+    <string name="kcal_category_presets">الأوضاع الجاهزة</string>
+    <string name="kcal_preset_title">نمط الألوان</string>
+    <string name="kcal_preset_default">افتراضي (أصلي)</string>
+    <string name="kcal_preset_vivid">زاهي (شبيه AMOLED)</string>
+    <string name="kcal_preset_warm">دافئ / طبيعي (D65)</string>
+    <string name="kcal_preset_cool">بارد / أبيض ناصع</string>
+    <string name="kcal_preset_night_reading">قراءة ليلية (أزرق منخفض)</string>
+    <string name="kcal_preset_custom">مخصص</string>
+
+    <!-- RGB -->
+    <string name="kcal_category_rgb">توازن ألوان RGB</string>
+    <string name="kcal_red_title">الأحمر (Red)</string>
+    <string name="kcal_green_title">الأخضر (Green)</string>
+    <string name="kcal_blue_title">الأزرق (Blue)</string>
+    <string name="kcal_min_title">الحد الأدنى لقيم RGB</string>
+    <string name="kcal_min_summary">حد الأمان: %1$d (يمنع تعتيم الشاشة بالكامل)</string>
+
+    <!-- HSIC -->
+    <string name="kcal_category_picture">ضبط الصورة (HSIC)</string>
+    <string name="kcal_sat_title">التشبع اللوني (Saturation)</string>
+    <string name="kcal_sat_grayscale_summary">128 (وضع التدرج الرمادي مفعّل)</string>
+    <string name="kcal_val_title">الإضاءة اللونية (Value)</string>
+    <string name="kcal_cont_title">التباين (Contrast)</string>
+    <string name="kcal_hue_title">الصبغة اللونية (Hue)</string>
+
+    <!-- Modes & Behavior -->
+    <string name="kcal_category_modes">أوضاع العرض والسلوك</string>
+    <string name="kcal_grayscale_title">وضع التدرج الرمادي</string>
+    <string name="kcal_grayscale_summary">تحويل الشاشة إلى الأبيض والأسود عبر الهاردوير</string>
+    <string name="kcal_invert_title">عكس ألوان الشاشة</string>
+    <string name="kcal_invert_summary">عكس الألوان عبر هاردوير KCAL</string>
+    <string name="kcal_set_on_boot_title">التطبيق عند الإقلاع</string>
+    <string name="kcal_set_on_boot_summary">استعادة إعدادات KCAL المحفوظة تلقائياً عند تشغيل الهاتف</string>
+
+    <!-- Reset dialog -->
+    <string name="kcal_reset_title">إعادة الضبط الافتراضي</string>
+    <string name="kcal_reset_message">هل تريد إعادة جميع قيم RGB والتشبع والتباين والإضاءة والصبغة إلى الإعدادات الافتراضية؟</string>
+    <string name="kcal_reset_confirm">إعادة الضبط</string>
+    <string name="kcal_reset_done">تمت استعادة إعدادات KCAL الافتراضية</string>
+
+    <!-- Value labels -->
+    <string name="kcal_value_default_fmt">%1$d (افتراضي)</string>
+    <string name="kcal_value_fmt">%1$d</string>
+
+    <!-- Footer -->
+    <string name="kcal_footer_note">يعمل نظام KCAL مباشرة داخل مسار العرض بالكرنل (SDE PCC و PA HSIC). أثناء تفعيله يأخذ الأولوية على ضبط الصورة في LiveDisplay ويعمل بتوافق تام مع الإضاءة الليلية. يمكنك إيقاف «التطبيق عند الإقلاع» إذا كنت تفضل إدارة الإعدادات عبر تطبيق كيرنل خارجي.</string>
+</resources>

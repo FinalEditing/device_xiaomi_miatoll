@@ -1,0 +1,159 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     SPDX-FileCopyrightText: The LineageOS Project
+     SPDX-License-Identifier: Apache-2.0
+-->
+<PreferenceScreen xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:key="kcal_settings_screen"
+    android:title="@string/kcal_title">
+
+    <!-- Live Color Calibration Preview Card -->
+    <com.android.settingslib.widget.LayoutPreference
+        android:key="kcal_preview"
+        android:layout="@layout/kcal_color_preview"
+        android:selectable="false" />
+
+    <!-- Master Switch -->
+    <com.android.settingslib.widget.MainSwitchPreference
+        android:key="kcal_enable"
+        android:persistent="false"
+        android:title="@string/kcal_enable_title" />
+
+    <!-- Color Presets -->
+    <PreferenceCategory
+        android:key="kcal_category_presets"
+        android:title="@string/kcal_category_presets">
+
+        <ListPreference
+            android:key="kcal_preset"
+            android:persistent="false"
+            android:title="@string/kcal_preset_title"
+            android:entries="@array/kcal_preset_entries"
+            android:entryValues="@array/kcal_preset_values"
+            android:summary="%s" />
+    </PreferenceCategory>
+
+    <!-- RGB Channel Controls -->
+    <PreferenceCategory
+        android:key="kcal_category_rgb"
+        android:title="@string/kcal_category_rgb">
+
+        <com.android.settingslib.widget.SliderPreference
+            android:key="kcal_red"
+            android:persistent="false"
+            android:title="@string/kcal_red_title"
+            android:max="256"
+            app:min="35"
+            app:seekBarIncrement="1"
+            app:showSeekBarValue="true"
+            app:updatesContinuously="true" />
+
+        <com.android.settingslib.widget.SliderPreference
+            android:key="kcal_green"
+            android:persistent="false"
+            android:title="@string/kcal_green_title"
+            android:max="256"
+            app:min="35"
+            app:seekBarIncrement="1"
+            app:showSeekBarValue="true"
+            app:updatesContinuously="true" />
+
+        <com.android.settingslib.widget.SliderPreference
+            android:key="kcal_blue"
+            android:persistent="false"
+            android:title="@string/kcal_blue_title"
+            android:max="256"
+            app:min="35"
+            app:seekBarIncrement="1"
+            app:showSeekBarValue="true"
+            app:updatesContinuously="true" />
+
+        <com.android.settingslib.widget.SliderPreference
+            android:key="kcal_min"
+            android:persistent="false"
+            android:title="@string/kcal_min_title"
+            android:max="200"
+            app:min="20"
+            app:seekBarIncrement="1"
+            app:showSeekBarValue="true"
+            app:updatesContinuously="true" />
+    </PreferenceCategory>
+
+    <!-- HSIC Picture Adjustments -->
+    <PreferenceCategory
+        android:key="kcal_category_picture"
+        android:title="@string/kcal_category_picture">
+
+        <com.android.settingslib.widget.SliderPreference
+            android:key="kcal_sat"
+            android:persistent="false"
+            android:title="@string/kcal_sat_title"
+            android:max="383"
+            app:min="128"
+            app:seekBarIncrement="1"
+            app:showSeekBarValue="true"
+            app:updatesContinuously="true" />
+
+        <com.android.settingslib.widget.SliderPreference
+            android:key="kcal_val"
+            android:persistent="false"
+            android:title="@string/kcal_val_title"
+            android:max="383"
+            app:min="128"
+            app:seekBarIncrement="1"
+            app:showSeekBarValue="true"
+            app:updatesContinuously="true" />
+
+        <com.android.settingslib.widget.SliderPreference
+            android:key="kcal_cont"
+            android:persistent="false"
+            android:title="@string/kcal_cont_title"
+            android:max="383"
+            app:min="128"
+            app:seekBarIncrement="1"
+            app:showSeekBarValue="true"
+            app:updatesContinuously="true" />
+
+        <com.android.settingslib.widget.SliderPreference
+            android:key="kcal_hue"
+            android:persistent="false"
+            android:title="@string/kcal_hue_title"
+            android:max="1536"
+            app:min="0"
+            app:seekBarIncrement="1"
+            app:showSeekBarValue="true"
+            app:updatesContinuously="true" />
+    </PreferenceCategory>
+
+    <!-- Modes & Behavior -->
+    <PreferenceCategory
+        android:key="kcal_category_modes"
+        android:title="@string/kcal_category_modes">
+
+        <SwitchPreferenceCompat
+            android:key="kcal_grayscale"
+            android:persistent="false"
+            android:title="@string/kcal_grayscale_title"
+            android:summary="@string/kcal_grayscale_summary" />
+
+        <SwitchPreferenceCompat
+            android:key="kcal_invert"
+            android:persistent="false"
+            android:title="@string/kcal_invert_title"
+            android:summary="@string/kcal_invert_summary" />
+
+        <SwitchPreferenceCompat
+            android:key="kcal_set_on_boot"
+            android:persistent="false"
+            android:title="@string/kcal_set_on_boot_title"
+            android:summary="@string/kcal_set_on_boot_summary" />
+    </PreferenceCategory>
+
+    <!-- Informational Footer -->
+    <com.android.settingslib.widget.FooterPreference
+        android:key="kcal_footer"
+        android:selectable="false"
+        android:title="@string/kcal_footer_note" />
+
+</PreferenceScreen>

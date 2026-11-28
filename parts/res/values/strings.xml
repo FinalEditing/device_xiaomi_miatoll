@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     SPDX-FileCopyrightText: The LineageOS Project
+     SPDX-License-Identifier: Apache-2.0
+-->
+<resources>
+    <string name="app_name">Xiaomi Parts</string>
+
+    <!-- KCAL Display Color Calibration -->
+    <string name="kcal_title">Display color calibration (KCAL)</string>
+    <string name="kcal_summary">Fine-tune RGB channels, saturation, contrast, value, and hue</string>
+    <string name="kcal_keywords">kcal, color calibration, display control, rgb, red, green, blue, saturation, contrast, value, hue, grayscale</string>
+    <string name="kcal_enable_title">Enable color calibration</string>
+    <string name="kcal_preview_description">Live color, skin tone, and grayscale calibration chart</string>
+
+    <!-- Quick Settings Tile -->
+    <string name="kcal_tile_label">Color calibration</string>
+    <string name="kcal_tile_subtitle_on">Active</string>
+    <string name="kcal_tile_subtitle_off">Off</string>
+
+    <!-- Presets -->
+    <string name="kcal_category_presets">Profiles</string>
+    <string name="kcal_preset_title">Color preset</string>
+    <string name="kcal_preset_default">Default (Stock)</string>
+    <string name="kcal_preset_vivid">Vivid (AMOLED-like)</string>
+    <string name="kcal_preset_warm">Warm / Natural (D65)</string>
+    <string name="kcal_preset_cool">Cool / Crisp white</string>
+    <string name="kcal_preset_night_reading">Night reading (Low blue)</string>
+    <string name="kcal_preset_custom">Custom</string>
+
+    <!-- RGB -->
+    <string name="kcal_category_rgb">RGB color balance</string>
+    <string name="kcal_red_title">Red</string>
+    <string name="kcal_green_title">Green</string>
+    <string name="kcal_blue_title">Blue</string>
+    <string name="kcal_min_title">Minimum RGB value</string>
+    <string name="kcal_min_summary">Safety floor: %1$d (prevents black screen)</string>
+
+    <!-- HSIC -->
+    <string name="kcal_category_picture">Picture adjustments</string>
+    <string name="kcal_sat_title">Saturation</string>
+    <string name="kcal_sat_grayscale_summary">128 (Grayscale mode active)</string>
+    <string name="kcal_val_title">Value (Luminance)</string>
+    <string name="kcal_cont_title">Contrast</string>
+    <string name="kcal_hue_title">Hue</string>
+
+    <!-- Modes & Behavior -->
+    <string name="kcal_category_modes">Display modes &amp; behavior</string>
+    <string name="kcal_grayscale_title">Grayscale mode</string>
+    <string name="kcal_grayscale_summary">Desaturate display to monochrome via hardware PA</string>
+    <string name="kcal_invert_title">Invert display colors</string>
+    <string name="kcal_invert_summary">Hardware color inversion via KCAL</string>
+    <string name="kcal_set_on_boot_title">Apply on boot</string>
+    <string name="kcal_set_on_boot_summary">Restore saved KCAL settings automatically when the device starts</string>
+
+    <!-- Reset dialog -->
+    <string name="kcal_reset_title">Reset to defaults</string>
+    <string name="kcal_reset_message">Restore all RGB, saturation, contrast, value, and hue settings to stock defaults?</string>
+    <string name="kcal_reset_confirm">Reset</string>
+    <string name="kcal_reset_done">KCAL settings restored to defaults</string>
+
+    <!-- Value labels -->
+    <string name="kcal_value_default_fmt">%1$d (Default)</string>
+    <string name="kcal_value_fmt">%1$d</string>
+
+    <!-- Footer -->
+    <string name="kcal_footer_note">KCAL operates directly in the kernel display pipeline (SDE PCC &amp; PA HSIC). While enabled, KCAL takes priority over LiveDisplay Picture Adjustment and works alongside Night Light. Disable \"Apply on boot\" if you prefer a third-party kernel manager to control boot profiles.</string>
+</resources>

@@ -3,3 +3,6 @@ allow vendor_init proc_dirty:file w_file_perms;
 set_prop(vendor_init, vendor_camera_remapid_prop)
 
 allow vendor_init vendor_xlat_prop:property_service set;
+
+# Allow vendor_init to chown/chmod KCAL sysfs nodes during boot
+allow vendor_init sysfs_kcal:file setattr;

@@ -1,5 +1,6 @@
 # Display
 genfscon sysfs /devices/platform/soc/ae00000.qcom,mdss_mdp/idle_state                                                             u:object_r:vendor_sysfs_graphics:s0
+genfscon sysfs /devices/platform/kcal_ctrl.0                                                                                       u:object_r:sysfs_kcal:s0
 
 # Health
 genfscon sysfs /class/power_supply/battery/capacity                                                                               u:object_r:vendor_sysfs_battery_supply:s0
