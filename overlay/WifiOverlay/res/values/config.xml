@@ -10,14 +10,8 @@
     <!-- Boolean indicating whether the wifi chipset has 5GHz frequency band support -->
     <bool name="config_wifi5ghzSupport">true</bool>
 
-    <!-- Boolean indicating whether the wifi chipset has dual frequency band support -->
-    <bool name="config_wifi_dual_band_support">true</bool>
-
     <!-- Boolean indicating whether the wifi chipset has background scan support -->
     <bool name="config_wifi_background_scan_support">true</bool>
-
-    <!-- Wifi driver supports batched scan -->
-    <bool name="config_wifi_batched_scan_supported">true</bool>
 
     <!-- Configure wifi tcp buffersizes in the form:
          rmem_min,rmem_def,rmem_max,wmem_min,wmem_def,wmem_max -->
@@ -27,6 +21,11 @@
     <string translatable="false" name="config_wifiSoftap2gChannelList"></string>
     <!-- Channel list for softap 5G band. Empty means all channels -->
     <string translatable="false" name="config_wifiSoftap5gChannelList"></string>
+
+    <!-- Dual-band bridged SoftAP and STA+AP concurrency (matches BoardConfig.mk qca_cld3 flags) -->
+    <bool name="config_wifiBridgedSoftApSupported">true</bool>
+    <bool name="config_wifiStaWithBridgedSoftApConcurrencySupported">true</bool>
+    <bool name="config_wifiSoftApDynamicCountryCodeUpdateSupported">true</bool>
 
     <!-- True if the firmware supports p2p MAC randomization -->
     <bool name="config_wifi_p2p_mac_randomization_supported">true</bool>

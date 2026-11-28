@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     SPDX-FileCopyrightText: The LineageOS Project
+     SPDX-License-Identifier: Apache-2.0
+-->
+<resources>
+    <!-- miatoll (SM6250 / SD720G) is 4G/LTE+ only; hide 5G VoNR toggle in Internet dialog -->
+    <bool name="config_supportsVONR">false</bool>
+
+    <!-- Qualcomm atoll thermal zones report millidegrees Celsius (e.g. 42000 -> 42 C) -->
+    <string name="config_cpuTempSensor" translatable="false">/sys/class/thermal/thermal_zone0/temp</string>
+    <integer name="config_cpuTempDivider" translatable="false">1000</integer>
+
+    <!-- SDE CRTC measured_fps sysfs node (verified in sde_crtc.c) -->
+    <string name="config_fpsInfoSysNode" translatable="false">/sys/class/drm/sde-crtc-0/measured_fps</string>
+
+    <!-- QPNP fuel gauge reports battery current_now in microamperes (uA -> mA) -->
+    <integer name="config_currentInfoDivider" translatable="false">1000</integer>
+</resources>

@@ -1,0 +1,2 @@
+# Allow SystemUI (FPSInfoService) to read sde-crtc measured_fps node
+r_dir_file(platform_app, vendor_sysfs_graphics)

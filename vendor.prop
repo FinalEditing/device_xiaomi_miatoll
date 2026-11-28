@@ -127,6 +127,8 @@ dalvik.vm.image-dex2oat-cpu-set=4,5,6,7
 dalvik.vm.image-dex2oat-threads=4
 
 # Display
+debug.renderengine.blur_algorithm=kawase2
+debug.sf.enable_adpf_cpu_hint=true
 debug.sf.enable_gl_backpressure=1
 debug.sf.frame_rate_multiple_threshold=60
 debug.sf.enable_transaction_tracing=false
@@ -142,6 +144,8 @@ ro.surface_flinger.has_HDR_display=true
 ro.surface_flinger.max_frame_buffer_acquired_buffers=3
 ro.surface_flinger.max_virtual_display_dimension=4096
 ro.surface_flinger.protected_contents=true
+ro.surface_flinger.support_kernel_idle_timer=true
+ro.surface_flinger.uclamp.min=165
 ro.surface_flinger.use_color_management=true
 ro.surface_flinger.wcg_composition_dataspace=143261696
 ro.vendor.display.sensortype=2
@@ -191,6 +195,7 @@ drm.service.enabled=true
 
 # Fingerprint
 persist.vendor.fingerprint.type=side
+persist.vendor.fingerprint.max_enrollments_per_user=25
 persist.vendor.fingerprint.sensor_location=1080|760|100|local:4630946580317548417,1080|760|100|local:4630947024726438529
 
 # FRP
@@ -225,6 +230,7 @@ vendor.video.disable.ubwc=1
 
 # Perf
 ro.vendor.extension_library=libqti-perfd-client.so
+vendor.perf.framepacing.enable=1
 
 # Radio
 persist.radio.multisim.config=dsds

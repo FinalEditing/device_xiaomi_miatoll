@@ -148,7 +148,7 @@
          This array should have size one greater than the size of the config_autoBrightnessLevels
          array. The brightness values must be non-negative and non-decreasing. This must be
          overridden in platform specific overlays -->
-    <integer-array name="config_autoBrightnessDisplayValuesNits">
+    <array name="config_autoBrightnessDisplayValuesNits">
       <item>5</item>     <!--  0 - 1 -->
       <item>10</item>    <!--  1 - 2 -->
       <item>18</item>    <!--  2 - 3 -->
@@ -168,7 +168,7 @@
       <item>265</item>   <!--  1808 - 2981 -->
       <item>328</item>   <!--  2981 - 5000 -->
       <item>450</item>   <!--  5000+ -->
-    </integer-array>
+    </array>
 
     <!-- Array of light sensor lux values to define our levels for auto backlight brightness support.
          The N entries of this array define N + 1 control points as follows:
@@ -215,8 +215,14 @@
     <integer-array name="config_availableColorModes">
         <item>0</item> <!-- COLOR_MODE_NATURAL   -->
         <item>1</item> <!-- COLOR_MODE_BOOSTED   -->
+        <item>2</item> <!-- COLOR_MODE_SATURATED -->
         <item>3</item> <!-- COLOR_MODE_AUTOMATIC -->
     </integer-array>
+
+    <!-- Hardware-accelerated HWC color transforms (enables Night Light, Reality Display Engine,
+         and hardware color correction/inversion in Settings). -->
+    <bool name="config_setColorTransformAccelerated">true</bool>
+    <bool name="config_nightDisplayAvailable">true</bool>
 
     <!-- Flag specifying whether WFC over IMS should be available for carrier: independent of
          carrier provisioning. If false: hard disabled. If true: then depends on carrier
@@ -261,9 +267,11 @@
     <integer-array name="config_displayCompositionColorModes">
         <item>0</item> <!-- COLOR_MODE_NATURAL   -->
         <item>1</item> <!-- COLOR_MODE_BOOSTED   -->
+        <item>2</item> <!-- COLOR_MODE_SATURATED -->
         <item>3</item> <!-- COLOR_MODE_AUTOMATIC -->
     </integer-array>
     <integer-array name="config_displayCompositionColorSpaces">
+        <item>0</item> <!-- COLOR_MODE_DEFAULT    -->
         <item>0</item> <!-- COLOR_MODE_DEFAULT    -->
         <item>0</item> <!-- COLOR_MODE_DEFAULT    -->
         <item>9</item> <!-- COLOR_MODE_DISPLAY_P3 -->
@@ -418,10 +426,10 @@
          Note that this value should *not* reflect the maximum brightness value for any high
          brightness modes but only the maximum brightness value obtainable in a sustainable manner.
          This array should be equal in size to config_screenBrightnessBacklight -->
-    <integer-array name="config_screenBrightnessNits">
+    <array name="config_screenBrightnessNits">
         <item>2</item>
         <item>450</item>
-    </integer-array>
+    </array>
 
     <!-- Default screen brightness setting
          Must be in the range specified by minimum and maximum.
@@ -544,5 +552,39 @@
      <!-- The default value for whether head tracking for
          spatial audio is enabled for a newly connected audio device -->
     <bool name="config_spatial_audio_head_tracking_enabled_default">true</bool>
+
+    <!-- IPS LCD panel overrides (override AMOLED defaults from vendor/lineage/overlay/common) -->
+    <bool name="config_enableBurnInProtection">false</bool>
+    <bool name="config_dozeSupportsAodWallpaper">false</bool>
+
+    <!-- Enable Adaptive / Smart Battery management in Settings -> Battery -->
+    <bool name="config_smart_battery_available">true</bool>
+
+    <!-- Multi-SIM UX & network attributes (includes USB OTG Ethernet support) -->
+    <bool name="config_voice_data_sms_auto_fallback">true</bool>
+    <bool name="config_sms_ask_every_time_support">true</bool>
+    <string-array translatable="false" name="networkAttributes">
+        <item>wifi,1,1,1,-1,true</item>
+        <item>mobile,0,0,0,-1,true</item>
+        <item>mobile_mms,2,0,4,60000,true</item>
+        <item>mobile_supl,3,0,2,60000,true</item>
+        <item>mobile_dun,4,0,2,60000,true</item>
+        <item>mobile_hipri,5,0,3,60000,true</item>
+        <item>mobile_fota,10,0,2,60000,true</item>
+        <item>mobile_ims,11,0,2,60000,true</item>
+        <item>mobile_cbs,12,0,2,60000,true</item>
+        <item>bluetooth,7,7,2,-1,true</item>
+        <item>mobile_emergency,15,0,5,-1,true</item>
+        <item>ethernet,9,9,9,-1,true</item>
+    </string-array>
+
+    <!-- RisingOS 9 UI, Pocket Mode & side-FPS touch-to-unlock -->
+    <bool name="config_deviceSupportsHighPerfTransitions">false</bool>
+    <bool name="config_pocketModeSupported">true</bool>
+    <bool name="config_performantAuthDefault">true</bool>
+
+    <!-- Maximum number of fingerprints and face templates per user -->
+    <integer name="config_fingerprintMaxTemplatesPerUser">25</integer>
+    <integer name="config_faceMaxTemplatesPerUser">20</integer>
 
 </resources>
