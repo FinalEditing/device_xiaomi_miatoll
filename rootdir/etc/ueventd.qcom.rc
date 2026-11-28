@@ -482,8 +482,13 @@ firmware_directories /vendor/firmware_mnt/image/
 # socinfo
 /sys/devices/soc0           serial_number            0000    root    root
 
-# Charger
-/sys/class/power_supply/battery   input_suspend      0660    system  system
+# Charger & Bypass Charging (stock & third-party kernels)
+/sys/class/power_supply/battery   battery_charging_enabled  0660    system  system
+/sys/class/power_supply/battery   charging_enabled          0660    system  system
+/sys/class/power_supply/battery   charge_disable            0660    system  system
+/sys/class/power_supply/battery   input_suspend             0660    system  system
+/sys/class/qcom-battery           charging_enabled          0660    system  system
+/sys/class/qcom-battery           input_suspend             0660    system  system
 
 # KCAL display color calibration
 /sys/devices/platform/kcal_ctrl.0 kcal        0664 system system

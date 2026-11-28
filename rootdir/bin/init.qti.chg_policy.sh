@@ -23,18 +23,15 @@ if [ "$soc_id" -eq 441 ] || [ "$soc_id" -eq 471 ]; then
 	find /sys/class/power_supply/main/ -type f -maxdepth 1 | xargs chown system.system
 	find /sys/class/power_supply/usb/ -type f -maxdepth 1 | xargs chown system.system
 else
-	find /sys/class/power_supply/battery/ -type f -maxdepth 1 | xargs chown system.system
-	find /sys/class/power_supply/bms/ -type f -maxdepth 1 | xargs chown system.system
-	find /sys/class/power_supply/main/ -type f -maxdepth 1 | xargs chown system.system
-	find /sys/class/power_supply/usb/ -type f -maxdepth 1 | xargs chown system.system
-	find /sys/class/power_supply/charge_pump_master/ -type f -maxdepth 1 | xargs chown system.system
-	find /sys/class/power_supply/pc_port/ -type f -maxdepth 1 | xargs chown system.system
-	find /sys/class/power_supply/dc/ -type f -maxdepth 1 | xargs chown system.system
-	find /sys/class/power_supply/parallel/ -type f -maxdepth 1 | xargs chown system.system
-	find /sys/class/usbpd/usbpd0/ -type f -maxdepth 1 | xargs chown system.system
-	find /sys/class/qc-vdm/ -type f -maxdepth 1 | xargs chown system.system
-	find /sys/class/charge_pump/ -type f -maxdepth 1 | xargs chown system.system
-	find /sys/class/qcom-battery/ -type f -maxdepth 1 | xargs chown system.system
+	for psy in /sys/class/power_supply/*; do
+		if [ -d "$psy" ]; then
+			find "$psy/" -maxdepth 1 -type f 2>/dev/null | xargs chown system.system 2>/dev/null
+		fi
+	done
+	find /sys/class/usbpd/usbpd0/ -maxdepth 1 -type f 2>/dev/null | xargs chown system.system 2>/dev/null
+	find /sys/class/qc-vdm/ -maxdepth 1 -type f 2>/dev/null | xargs chown system.system 2>/dev/null
+	find /sys/class/charge_pump/ -maxdepth 1 -type f 2>/dev/null | xargs chown system.system 2>/dev/null
+	find /sys/class/qcom-battery/ -maxdepth 1 -type f 2>/dev/null | xargs chown system.system 2>/dev/null
 
 	for i in 0 1 2 3 4 5 6 7 8 9
 	do

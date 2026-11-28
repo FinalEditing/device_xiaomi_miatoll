@@ -2,9 +2,20 @@
 genfscon sysfs /devices/platform/soc/ae00000.qcom,mdss_mdp/idle_state                                                             u:object_r:vendor_sysfs_graphics:s0
 genfscon sysfs /devices/platform/kcal_ctrl.0                                                                                       u:object_r:sysfs_kcal:s0
 
-# Health
+# Health (stock & third-party miatoll/sm6250 kernels)
 genfscon sysfs /class/power_supply/battery/capacity                                                                               u:object_r:vendor_sysfs_battery_supply:s0
+genfscon sysfs /class/power_supply/battery/charging_enabled                                                                       u:object_r:vendor_sysfs_battery_supply:s0
+genfscon sysfs /class/power_supply/battery/battery_charging_enabled                                                               u:object_r:vendor_sysfs_battery_supply:s0
+genfscon sysfs /class/power_supply/battery/charge_disable                                                                         u:object_r:vendor_sysfs_battery_supply:s0
+genfscon sysfs /class/power_supply/battery/input_suspend                                                                          u:object_r:vendor_sysfs_battery_supply:s0
 genfscon sysfs /devices/platform/soc/soc:maxim_ds28e16/power_supply/batt_verify                                                   u:object_r:vendor_sysfs_battery_supply:s0
+genfscon sysfs /devices/platform/soc/a8c000.i2c/i2c-2/2-0036/a8c000.i2c:qcom,smb1398@36:qcom,pre_regulator                        u:object_r:vendor_sysfs_battery_supply:s0
+genfscon sysfs /devices/platform/soc/c440000.qcom,spmi/spmi-0/spmi0-00/c440000.qcom,spmi:qcom,pmi632@0:qcom,qpnp-smb5/power_supply/battery u:object_r:vendor_sysfs_battery_supply:s0
+genfscon sysfs /devices/platform/soc/c440000.qcom,spmi/spmi-0/spmi0-00/c440000.qcom,spmi:qcom,pmi632@0:qcom,qpnp-smb5/power_supply/usb     u:object_r:vendor_sysfs_usb_supply:s0
+genfscon sysfs /devices/platform/soc/c440000.qcom,spmi/spmi-0/spmi0-00/c440000.qcom,spmi:qcom,pmi632@0:qpnp,qg/power_supply/bms            u:object_r:vendor_sysfs_battery_supply:s0
+genfscon sysfs /devices/platform/soc/soc:qcom,pmic_glink/soc:qcom,pmic_glink:qcom,battery_charger/power_supply/battery            u:object_r:vendor_sysfs_battery_supply:s0
+genfscon sysfs /devices/platform/soc/soc:qcom,pmic_glink/soc:qcom,pmic_glink:qcom,battery_charger/power_supply/usb                u:object_r:vendor_sysfs_usb_supply:s0
+genfscon sysfs /devices/platform/soc/soc:qcom,pmic_glink/soc:qcom,pmic_glink:qcom,battery_charger/power_supply/wireless           u:object_r:vendor_sysfs_battery_supply:s0
 
 # LED
 genfscon sysfs /devices/platform/soc/c440000.qcom,spmi/spmi-0/spmi0-05/c440000.qcom,spmi:qcom,pm6150l@5:qcom,leds@d000/leds/white u:object_r:sysfs_leds:s0

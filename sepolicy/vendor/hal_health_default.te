@@ -1,0 +1,4 @@
+# Allow QTI Health HAL to read power_supply telemetry even on third-party kernels
+allow hal_health_default sysfs:dir r_dir_perms;
+allow hal_health_default sysfs:lnk_file r_file_perms;
+allow hal_health_default sysfs:file r_file_perms;

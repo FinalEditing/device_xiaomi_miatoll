@@ -6,3 +6,8 @@ allow vendor_init vendor_xlat_prop:property_service set;
 
 # Allow vendor_init to chown/chmod KCAL sysfs nodes during boot
 allow vendor_init sysfs_kcal:file setattr;
+
+# Allow vendor_init to chown/chmod battery & USB power_supply nodes during boot
+allow vendor_init vendor_sysfs_battery_supply:file setattr;
+allow vendor_init vendor_sysfs_usb_supply:file setattr;
+allow vendor_init sysfs_batteryinfo:file setattr;
