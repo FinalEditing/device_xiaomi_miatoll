@@ -98,10 +98,11 @@ PRODUCT_PACKAGES += \
 PRODUCT_PROPERTY_OVERRIDES += \
     ro.sf.lcd_density=420
 
-# Dolby
-$(call inherit-product, vendor/dolby/dolby-setup.mk)
 # Dolby Vision
 TARGET_SUPPORTS_DOVI := true
+
+# Dolby
+$(call inherit-product, vendor/dolby/dolby-setup.mk)
 
 # DRM
 PRODUCT_PACKAGES += \
@@ -132,6 +133,9 @@ PRODUCT_PACKAGES += \
     izat.conf
 
 # Health
+PRODUCT_ENABLE_UFFD_GC := true
+PRODUCT_OTA_ENFORCE_VINTF_KERNEL_REQUIREMENTS := false
+
 PRODUCT_PACKAGES += \
     android.hardware.health-service.qti \
     android.hardware.health-service.qti_recovery
@@ -161,14 +165,15 @@ PRODUCT_PACKAGES += \
 PRODUCT_PACKAGES += \
     android.hardware.ir-service.example
 
-# Kernel
-TARGET_KERNEL_DIR ?= $(LOCAL_PATH)/prebuilt-kernel
-LOCAL_KERNEL := $(TARGET_KERNEL_DIR)/Image.gz
-PRODUCT_COPY_FILES += $(LOCAL_KERNEL):kernel
-
 # Lights
 PRODUCT_PACKAGES += \
     android.hardware.light-service.lineage
+
+# LiveDisplay
+PRODUCT_PACKAGES += \
+    vendor.lineage.livedisplay-service.sdm
+
+$(call soong_config_set_bool,livedisplay_sdm,enable_dm,false)
 
 # Media
 PRODUCT_COPY_FILES += \
@@ -268,7 +273,7 @@ PRODUCT_COPY_FILES += \
 
 # QTI fwk-detect
 PRODUCT_PACKAGES += \
-    libvndfwk_detect_jni.qti.vendor # Needed by CNE app
+    libvndfwk_detect_jni.qti_vendor # Needed by CNE app
 
 # Rootdir
 PRODUCT_PACKAGES += \
@@ -306,7 +311,7 @@ PRODUCT_SOONG_NAMESPACES += \
     hardware/google/pixel/pixelstats \
     hardware/google/pixel/power-libperfmgr \
     hardware/google/pixel/thermal \
-    hardware/clover/interfaces/power-libperfmgr \
+    hardware/lineage/interfaces/power-libperfmgr \
     hardware/qcom-caf/common/libqti-perfd-client \
     hardware/xiaomi
 
