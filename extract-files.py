@@ -54,7 +54,6 @@ lib_fixups: lib_fixups_user_type = {
         'libarcsoft_dualcam_refocus_rear_w',
         'libarcsoft_portrait_lighting',
         'libarcsoft_portrait_lighting_c',
-        'libmegface',
     ): lib_fixup_vendor_suffix,
 }
 
@@ -90,6 +89,15 @@ blob_fixups: blob_fixups_user_type = {
         .clear_symbol_version('remote_register_dma_handle')
         .clear_symbol_version('remote_register_buf_attr')
         .clear_symbol_version('remote_register_buf'),
+    'vendor/lib64/hw/camera.qcom.so': blob_fixup()
+        .replace_needed('libmegface.so', 'libfacedet.so')
+        .replace_needed('libMegviiFacepp-0.5.2.so', 'libFaceDetectpp-0.5.2.so')
+        .binary_regex_replace(b'megviifacepp_0_5_2_model', b'facedetectpp_0_5_2_model'),
+    'vendor/lib64/libFaceDetectpp-0.5.2.so': blob_fixup()
+        .fix_soname()
+        .replace_needed('libmegface.so', 'libfacedet.so'),
+    'vendor/lib64/libfacedet.so': blob_fixup()
+        .fix_soname(),
     'vendor/lib64/libgoodixhwfingerprint.so': blob_fixup()
         .replace_needed('libvendor.goodix.hardware.biometrics.fingerprint@2.1.so', 'vendor.goodix.hardware.biometrics.fingerprint@2.1.so'),
     'vendor/lib64/libwvhidl.so': blob_fixup()

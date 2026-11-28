@@ -63,6 +63,7 @@ PRODUCT_PACKAGES += \
     android.hardware.camera.provider@2.4-service_64 \
 
 $(call soong_config_set_bool,camera,override_format_from_reserved,true)
+$(call soong_config_set,libcameraservice,ext_lib,//$(LOCAL_PATH):libcameraservice_extension.miatoll)
 
 # Camera (Shim MiuiCamera libs)
 PRODUCT_PACKAGES += libgui_shim_miuicamera
@@ -164,6 +165,10 @@ PRODUCT_PACKAGES += \
 # IR
 PRODUCT_PACKAGES += \
     android.hardware.ir-service.example
+
+# Libshims
+PRODUCT_PACKAGES += \
+    fakelogprint
 
 # Lights
 PRODUCT_PACKAGES += \
