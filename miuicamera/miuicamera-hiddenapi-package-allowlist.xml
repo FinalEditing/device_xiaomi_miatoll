@@ -1,4 +1,8 @@
 <?xml version="1.0" encoding="utf-8"?>
 <config>
     <hidden-api-whitelisted-app package="com.android.camera" />
+    <hidden-api-whitelisted-app package="com.miui.extraphoto" />
+    <hidden-api-whitelisted-app package="com.miui.gallery" />
+    <hidden-api-whitelisted-app package="com.miui.mediaeditor" />
+    <hidden-api-whitelisted-app package="com.xiaomi.scanner" />
 </config>

@@ -9,3 +9,11 @@ allow platform_app audio_config_prop:file { getattr map open read };
 allow platform_app cgroup:file { open read };
 allow platform_app hal_camera_default:binder { call transfer };
 allow platform_app vendor_default_prop:file { getattr map };
+
+# DSP & camera property access for MIUIGallery / MIUIGalleryEditor / MiuiExtraPhoto
+allow platform_app adsprpcd_file:dir { open read search };
+allow platform_app vendor_qdsp_device:chr_file { ioctl open read write };
+allow platform_app vendor_xdsp_device:chr_file { ioctl open read write };
+allow platform_app vendor_camera_data_file:dir { append map r_dir_perms write };
+allow platform_app vendor_camera_data_file:file { getattr map open read };
+get_prop(platform_app, vendor_camera_prop)

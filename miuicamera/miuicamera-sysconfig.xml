@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<config>
+    <!-- Allow background post-processing, Qigsaw Mimoji/feature downloads, and media rendering in Doze -->
+    <allow-in-power-save package="com.android.camera" />
+    <allow-in-power-save package="com.miui.extraphoto" />
+    <allow-in-power-save package="com.miui.gallery" />
+    <allow-in-power-save package="com.miui.mediaeditor" />
+
+    <!-- Allow on-demand Qigsaw Mimoji/plugin and editor asset downloads in Data Saver -->
+    <allow-in-data-usage-save package="com.android.camera" />
+    <allow-in-data-usage-save package="com.miui.gallery" />
+    <allow-in-data-usage-save package="com.miui.mediaeditor" />
+
+    <!-- Exempt MiuiCamera from App Lock (matches AOSP Camera2 behavior for lockscreen launch) -->
+    <app-lock-exempt package="com.android.camera" />
+
+    <!-- Install MIUI companion apps across standard users and profiles -->
+    <install-in-user-type package="com.miui.extraphoto">
+        <install-in user-type="FULL" />
+        <install-in user-type="PROFILE" />
+        <do-not-install-in user-type="android.os.usertype.profile.CLONE" />
+    </install-in-user-type>
+
+    <install-in-user-type package="com.miui.gallery">
+        <install-in user-type="FULL" />
+        <install-in user-type="PROFILE" />
+        <do-not-install-in user-type="android.os.usertype.profile.CLONE" />
+    </install-in-user-type>
+
+    <install-in-user-type package="com.miui.mediaeditor">
+        <install-in user-type="FULL" />
+        <install-in user-type="PROFILE" />
+        <do-not-install-in user-type="android.os.usertype.profile.CLONE" />
+    </install-in-user-type>
+
+    <install-in-user-type package="com.xiaomi.scanner">
+        <install-in user-type="FULL" />
+        <install-in user-type="PROFILE" />
+        <do-not-install-in user-type="android.os.usertype.profile.CLONE" />
+    </install-in-user-type>
+</config>

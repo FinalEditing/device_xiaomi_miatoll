@@ -68,16 +68,25 @@ $(call soong_config_set,libcameraservice,ext_lib,//$(LOCAL_PATH):libcameraservic
 # Camera (Shim MiuiCamera libs)
 PRODUCT_PACKAGES += libgui_shim_miuicamera
 
-# Camera (MiuiCamera)
-PRODUCT_PACKAGES += MiuiCamera
+# Camera (MiuiCamera & MIUI companion apps)
+PRODUCT_PACKAGES += \
+    MiuiCamera \
+    MIUIGallery \
+    MIUIGalleryEditor \
+    MiuiScanner \
+    miui-gson \
+    miui-stat
 
 PRODUCT_DEXPREOPT_SPEED_APPS += MiuiCamera
 TARGET_USES_MIUI_CAMERA := true
 
 # Camera (MiuiCamera permissions & sysconfig)
 PRODUCT_COPY_FILES += \
+    $(LOCAL_PATH)/miuicamera/default-permissions-miui.xml:$(TARGET_COPY_OUT_SYSTEM)/etc/default-permissions/default-permissions-miui.xml \
+    $(LOCAL_PATH)/miuicamera/miui-shared-libs.xml:$(TARGET_COPY_OUT_SYSTEM)/etc/permissions/miui-shared-libs.xml \
     $(LOCAL_PATH)/miuicamera/privapp-permissions-miui.xml:$(TARGET_COPY_OUT_SYSTEM)/etc/permissions/privapp-permissions-miui.xml \
-    $(LOCAL_PATH)/miuicamera/miuicamera-hiddenapi-package-allowlist.xml:$(TARGET_COPY_OUT_SYSTEM)/etc/sysconfig/miuicamera-hiddenapi-package-allowlist.xml
+    $(LOCAL_PATH)/miuicamera/miuicamera-hiddenapi-package-allowlist.xml:$(TARGET_COPY_OUT_SYSTEM)/etc/sysconfig/miuicamera-hiddenapi-package-allowlist.xml \
+    $(LOCAL_PATH)/miuicamera/miuicamera-sysconfig.xml:$(TARGET_COPY_OUT_SYSTEM)/etc/sysconfig/miuicamera-sysconfig.xml
 
 # DebugFS
 PRODUCT_SET_DEBUGFS_RESTRICTIONS := true
