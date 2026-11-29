@@ -225,6 +225,7 @@ PRODUCT_ENFORCE_RRO_TARGETS := *
 PRODUCT_PACKAGES += \
     ApertureMiatoll \
     CarrierConfigResCommon \
+    DeviceAsWebcamMiatoll \
     LineageSDKMiatoll \
     SettingsOverlayMiatoll \
     SM6250Frameworks \
