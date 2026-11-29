@@ -16,6 +16,7 @@ import org.lineageos.settings.kcal.KcalManager
 import org.lineageos.settings.kcal.KcalSettingsActivity
 import org.lineageos.settings.kcal.KcalTileService
 import org.lineageos.settings.kcal.KcalUtils
+import org.lineageos.settings.resolution.DisplayResolutionManager
 
 /**
  * Probes kernel KCAL support dynamically on every boot (Direct Boot + full boot),
@@ -43,6 +44,10 @@ class BootCompletedReceiver : BroadcastReceiver() {
         }
 
         AntiFlickerManager.getInstance(context).restoreOnBoot()
+
+        if (action != Intent.ACTION_LOCKED_BOOT_COMPLETED) {
+            DisplayResolutionManager.getInstance(context).sanitizeOnBoot()
+        }
     }
 
     companion object {

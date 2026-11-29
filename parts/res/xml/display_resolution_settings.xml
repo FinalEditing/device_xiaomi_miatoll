@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     SPDX-FileCopyrightText: The LineageOS Project
+     SPDX-License-Identifier: Apache-2.0
+-->
+<PreferenceScreen xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:key="display_resolution_screen"
+    android:title="@string/display_resolution_title">
+
+    <com.android.settingslib.widget.LayoutPreference
+        android:key="resolution_preview"
+        android:layout="@layout/display_resolution_preview"
+        android:selectable="false" />
+
+    <PreferenceCategory
+        android:key="resolution_presets_cat"
+        android:title="@string/display_resolution_cat_presets" />
+
+    <PreferenceCategory
+        android:key="resolution_custom_cat"
+        android:title="@string/display_resolution_cat_custom">
+
+        <com.android.settingslib.widget.SliderPreference
+            android:key="resolution_custom_slider"
+            android:persistent="false"
+            android:title="@string/display_resolution_custom_slider_title"
+            android:max="1440"
+            app:min="540"
+            app:seekBarIncrement="36"
+            app:showSeekBarValue="true"
+            app:updatesContinuously="true" />
+
+        <Preference
+            android:key="resolution_custom_apply"
+            android:persistent="false"
+            android:title="@string/display_resolution_custom_apply_title" />
+
+        <SwitchPreferenceCompat
+            android:key="resolution_preserve_zoom"
+            android:persistent="false"
+            android:title="@string/display_resolution_preserve_zoom_title"
+            android:summary="@string/display_resolution_preserve_zoom_summary" />
+    </PreferenceCategory>
+
+    <PreferenceCategory
+        android:key="resolution_vendor_cat"
+        android:title="@string/display_resolution_cat_vendor">
+
+        <Preference
+            android:key="resolution_vendor_inspector"
+            android:persistent="false"
+            android:selectable="false"
+            android:title="@string/display_resolution_inspector_title" />
+    </PreferenceCategory>
+
+    <com.android.settingslib.widget.FooterPreference
+        android:key="resolution_footer"
+        android:selectable="false"
+        android:title="@string/display_resolution_footer_note" />
+
+</PreferenceScreen>

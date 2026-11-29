@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     SPDX-FileCopyrightText: The LineageOS Project
+     SPDX-License-Identifier: Apache-2.0
+-->
+<menu xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+    <item
+        android:id="@+id/action_resolution_reset"
+        android:icon="@drawable/ic_kcal_reset"
+        android:title="@string/display_resolution_reset_action"
+        app:showAsAction="ifRoom" />
+</menu>

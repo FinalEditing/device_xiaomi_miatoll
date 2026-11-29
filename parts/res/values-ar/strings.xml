@@ -136,4 +136,38 @@
     <string name="anti_flicker_bl_basic_fmt">مستوى WLED الفعلي: %1$d / %2$d</string>
     <string name="anti_flicker_footer_note">بما أن شاشة miatoll من نوع IPS LCD مع مشغّل إضاءة خلفية PM6150L WLED5، يقوم وضع الإضاءة المنخفضة بإقفال تعديل CABC المسبب للوميض وتثبيت تيار الإضاءة الخلفية عند حد DC مستقر مع خفض السطوع بصرياً عبر وحدة DSPP PCC بدقة 10-بت، مما يحافظ على دقة الألوان ومعايرة KCAL دون التأثير على شريط السطوع.</string>
 
+    <!-- Display Resolution -->
+    <string name="display_resolution_title">دقة الشاشة (Display resolution)</string>
+    <string name="display_resolution_summary_fallback">تحديد الدقات المتوافقة مع الشاشة والفندور</string>
+    <string name="display_resolution_keywords">دقة الشاشة, قياس الشاشة, dpi, fhd+, hd+, qhd+, qhd, الشاشة, display resolution</string>
+    <string name="display_resolution_tile_label">دقة الشاشة</string>
+    <string name="display_resolution_reset_action">استعادة الدقة الأصلية</string>
+    <string name="display_resolution_reset_done">تمت استعادة الدقة الأصلية 1080 × 2400 (420 dpi)</string>
+    <string name="display_resolution_apply_failed">تعذّر تطبيق الدقة المحددة</string>
+    <string name="display_resolution_confirm_title">الاحتفاظ بالدقة الجديدة؟</string>
+    <string name="display_resolution_confirm_message_fmt">تعمل الشاشة الآن بدقة %1$d × %2$d. سيتم الرجوع تلقائياً للدقة السابقة خلال %3$d ثوانٍ.</string>
+    <string name="display_resolution_confirm_keep">احتفاظ</string>
+    <string name="display_resolution_confirm_revert">استعادة الآن</string>
+    <string name="display_resolution_cat_presets">الدقات المعتمدة والمتوافقة (9:20)</string>
+    <string name="display_resolution_cat_custom">مقياس مخصص بنسبة 9:20</string>
+    <string name="display_resolution_custom_slider_title">ضبط العرض المخصص (نسبة 9:20)</string>
+    <string name="display_resolution_custom_slider_summary_fmt">المختار: %1$d × %2$d (%3$.2f× من الدقة الأصلية)</string>
+    <string name="display_resolution_custom_apply_title">تطبيق الدقة المخصصة</string>
+    <string name="display_resolution_custom_apply_summary_fmt">الهدف: %1$d × %2$d بكثافة %3$d dpi (sw%4$ddp) • %5$s</string>
+    <string name="display_resolution_preserve_zoom_title">حفظ نسبة تكبير العرض</string>
+    <string name="display_resolution_preserve_zoom_summary">الحفاظ على الحجم الفيزيائي للأيقونات والنصوص عند تبديل الدقة</string>
+    <string name="display_resolution_cat_vendor">قدرات الشاشة والفندور المكتشفة</string>
+    <string name="display_resolution_inspector_title">تفاصيل فحص العتاد</string>
+    <string name="display_resolution_inspector_fmt">الشاشة: %1$s\nالتوقيت الأصلي: %2$d × %3$d بكثافة %4$d dpi (%5$s)\nأوضاع Display.Modes: %6$d • أوضاع DRM: %7$s\nحد خلاط SDE: %8$d px • الحد الأقصى للعرض الافتراضي: %9$d px • حد نسيج GL: %10$d px</string>
+    <string name="display_resolution_tag_native">أصلية</string>
+    <string name="display_resolution_preset_summary_fmt">مقياس %1$.2f× • %2$d dpi • ~%3$d PPI • %4$s</string>
+    <string name="display_resolution_path_native_short">أصلي 1:1</string>
+    <string name="display_resolution_path_hw_mode_short">توقيت عتادي</string>
+    <string name="display_resolution_path_mdp_short">عتاد MDP</string>
+    <string name="display_resolution_path_gpu_short">رفع دقة GPU</string>
+    <string name="display_resolution_path_native_long">الدقة الأصلية للشاشة بنسبة 1:1 بدون أي تحجيم إضافي</string>
+    <string name="display_resolution_path_hw_mode_long">تبديل مباشر لتوقيت DSI الفيزيائي للشاشة</string>
+    <string name="display_resolution_path_mdp_long">تكوين عبر SurfaceFlinger ومعالج طبقات MDP (ضمن حد 2560px)</string>
+    <string name="display_resolution_path_gpu_long">معالجة فائقة عبر GPU / VIG (يتجاوز عرض 2560px الأقصى للمزج الأحادي؛ استهلاك طاقة أعلى)</string>
+    <string name="display_resolution_footer_note">تم التحقق من كل الدقات أعلاه لتتوافق تماماً مع شاشة 9:20 وحدود خلاط طبقات SM6250 SDE (2560 px) وسقف SurfaceFlinger البالغ 4096 px، مع تحجيم تلقائي لثقب الكاميرا وحواف الشاشة المنحنية (93 px).</string>
 </resources>

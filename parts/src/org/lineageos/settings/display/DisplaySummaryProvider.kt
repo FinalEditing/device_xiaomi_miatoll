@@ -18,6 +18,7 @@ import com.android.settingslib.drawer.TileUtils.META_DATA_PREFERENCE_SUMMARY
 import org.lineageos.settings.R
 import org.lineageos.settings.antiflicker.AntiFlickerManager
 import org.lineageos.settings.antiflicker.AntiFlickerMode
+import org.lineageos.settings.resolution.VendorDisplayProbe
 
 /**
  * Provides live dynamic summaries to Android's Display Settings screen for injected XiaomiParts items.
@@ -37,6 +38,12 @@ class DisplaySummaryProvider : ContentProvider() {
                 } else {
                     ctx.getString(R.string.anti_flicker_mode_regular)
                 }
+            }
+            method == METHOD_RESOLUTION ||
+                (method == METHOD_GET_DYNAMIC_SUMMARY && keyHint == KEY_RESOLUTION) -> {
+                val quick = VendorDisplayProbe.readQuickMetrics(ctx)
+                val badge = VendorDisplayProbe.badgeForWidth(quick.baseWidth)
+                "$badge (${quick.baseWidth} × ${quick.baseHeight})"
             }
             else -> return null
         }
@@ -70,13 +77,24 @@ class DisplaySummaryProvider : ContentProvider() {
     companion object {
         const val AUTHORITY = "org.lineageos.settings.display.summary"
         private const val METHOD_ANTI_FLICKER = "anti_flicker"
+        private const val METHOD_RESOLUTION = "resolution"
         private const val KEY_ANTI_FLICKER = "anti_flicker_settings_entry"
+        private const val KEY_RESOLUTION = "display_resolution_settings_entry"
 
         fun notifyAntiFlickerChanged(context: Context) {
             val uri = Uri.Builder()
                 .scheme(ContentResolver.SCHEME_CONTENT)
                 .authority(AUTHORITY)
                 .appendPath(METHOD_ANTI_FLICKER)
+                .build()
+            context.contentResolver.notifyChange(uri, null)
+        }
+
+        fun notifyResolutionChanged(context: Context) {
+            val uri = Uri.Builder()
+                .scheme(ContentResolver.SCHEME_CONTENT)
+                .authority(AUTHORITY)
+                .appendPath(METHOD_RESOLUTION)
                 .build()
             context.contentResolver.notifyChange(uri, null)
         }

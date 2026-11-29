@@ -136,4 +136,38 @@
     <string name="anti_flicker_bl_basic_fmt">Hardware WLED level: %1$d / %2$d</string>
     <string name="anti_flicker_footer_note">Because miatoll uses an IPS LCD panel with a PM6150L WLED5 backlight driver, enabling Low light locks CABC modulation off and holds WLED backlight current at a steady DC floor while attenuating luminance smoothly in 10-bit SDE DSPP PCC hardware—preserving color accuracy and KCAL calibration without changing your brightness slider behavior.</string>
 
+    <!-- Display Resolution -->
+    <string name="display_resolution_title">Display resolution</string>
+    <string name="display_resolution_summary_fallback">Select screen and vendor-compatible resolution</string>
+    <string name="display_resolution_keywords">display resolution, screen resolution, fhd+, hd+, qhd+, qhd, density, dpi, scaling, display size</string>
+    <string name="display_resolution_tile_label">Resolution</string>
+    <string name="display_resolution_reset_action">Reset to native</string>
+    <string name="display_resolution_reset_done">Restored native 1080 × 2400 (420 dpi) resolution</string>
+    <string name="display_resolution_apply_failed">Unable to apply the selected resolution</string>
+    <string name="display_resolution_confirm_title">Keep new resolution?</string>
+    <string name="display_resolution_confirm_message_fmt">Display is now %1$d × %2$d. Automatically reverting to your previous resolution in %3$d seconds.</string>
+    <string name="display_resolution_confirm_keep">Keep</string>
+    <string name="display_resolution_confirm_revert">Revert now</string>
+    <string name="display_resolution_cat_presets">Compatible presets (9:20)</string>
+    <string name="display_resolution_cat_custom">Aspect-locked custom scaler</string>
+    <string name="display_resolution_custom_slider_title">Custom width scale (9:20)</string>
+    <string name="display_resolution_custom_slider_summary_fmt">Selected: %1$d × %2$d (%3$.2f× native)</string>
+    <string name="display_resolution_custom_apply_title">Apply custom resolution</string>
+    <string name="display_resolution_custom_apply_summary_fmt">Target: %1$d × %2$d at %3$d dpi (sw%4$ddp) • %5$s</string>
+    <string name="display_resolution_preserve_zoom_title">Preserve display size zoom</string>
+    <string name="display_resolution_preserve_zoom_summary">Keep UI element physical size consistent when switching resolutions</string>
+    <string name="display_resolution_cat_vendor">Panel &amp; vendor capabilities</string>
+    <string name="display_resolution_inspector_title">Hardware probe details</string>
+    <string name="display_resolution_inspector_fmt">Panel: %1$s\nNative timing: %2$d × %3$d @ %4$d dpi (%5$s)\nDisplay.Modes count: %6$d • DRM modes: %7$s\nSDE mixer linewidth: %8$d px • Max virtual display: %9$d px • GL_MAX_TEXTURE_SIZE: %10$d px</string>
+    <string name="display_resolution_tag_native">Native</string>
+    <string name="display_resolution_preset_summary_fmt">%1$.2f× scale • %2$d dpi • ~%3$d PPI • %4$s</string>
+    <string name="display_resolution_path_native_short">Panel 1:1</string>
+    <string name="display_resolution_path_hw_mode_short">HW Timing</string>
+    <string name="display_resolution_path_mdp_short">MDP HW</string>
+    <string name="display_resolution_path_gpu_short">GPU HiDPI</string>
+    <string name="display_resolution_path_native_long">Native panel timing 1:1 with zero scaling overhead</string>
+    <string name="display_resolution_path_hw_mode_long">Direct physical DSI timing mode switch</string>
+    <string name="display_resolution_path_mdp_long">SurfaceFlinger + MDP hardware layer composer (within 2560px mixer)</string>
+    <string name="display_resolution_path_gpu_long">GPU / VIG supersampled buffer (exceeds 2560px LM width; higher power)</string>
+    <string name="display_resolution_footer_note">All listed presets are validated against miatoll\'s physical 9:20 DSI panel timings, SM6250 SDE layer mixer bounds (2560 px), and SurfaceFlinger\'s 4096 px virtual display ceiling. Punch-hole cutouts and 93 px rounded corners scale proportionally across every mode.</string>
 </resources>

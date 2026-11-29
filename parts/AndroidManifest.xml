@@ -14,6 +14,7 @@
     <uses-permission android:name="android.permission.VIBRATE" />
     <uses-permission android:name="android.permission.WRITE_SECURE_SETTINGS" />
     <uses-permission android:name="android.permission.CONTROL_DISPLAY_COLOR_TRANSFORMS" />
+    <uses-permission android:name="android.permission.MODIFY_USER_PREFERRED_DISPLAY_MODE" />
 
     <application
         android:allowBackup="false"
@@ -184,6 +185,44 @@
             android:exported="true"
             android:permission="android.permission.WRITE_SECURE_SETTINGS" />
 
+        <!-- Injected at bottom of Settings -> Display -> Display controls -->
+        <activity
+            android:name=".resolution.DisplayResolutionSettingsActivity"
+            android:configChanges="orientation|screenSize|smallestScreenSize|screenLayout|keyboardHidden|density"
+            android:enabled="true"
+            android:exported="true"
+            android:label="@string/display_resolution_title"
+            android:theme="@style/Theme.SubSettingsBase.Expressive">
+            <intent-filter>
+                <action android:name="com.android.settings.action.IA_SETTINGS" />
+                <action android:name="org.lineageos.settings.DISPLAY_RESOLUTION" />
+                <category android:name="android.intent.category.DEFAULT" />
+            </intent-filter>
+            <meta-data
+                android:name="com.android.settings.category"
+                android:value="com.android.settings.category.ia.display" />
+            <meta-data
+                android:name="com.android.settings.group_key"
+                android:value="category_other" />
+            <meta-data
+                android:name="com.android.settings.keyhint"
+                android:value="display_resolution_settings_entry" />
+            <meta-data
+                android:name="com.android.settings.order"
+                android:value="190" />
+            <meta-data
+                android:name="com.android.settings.icon"
+                android:resource="@drawable/ic_display_resolution" />
+            <meta-data
+                android:name="com.android.settings.icon_tintable"
+                android:value="true" />
+            <meta-data
+                android:name="com.android.settings.profile"
+                android:value="primary_profile_only" />
+            <meta-data
+                android:name="com.android.settings.summary_uri"
+                android:value="content://org.lineageos.settings.display.summary/resolution" />
+        </activity>
 
         <!-- Injected at the very bottom of Settings -> Display -> Display controls -->
         <activity
@@ -240,6 +279,21 @@
                 android:value="false" />
         </service>
 
+        <!-- Quick Settings tile for quick-toggling Display Resolution -->
+        <service
+            android:name=".resolution.DisplayResolutionTileService"
+            android:enabled="true"
+            android:exported="true"
+            android:icon="@drawable/ic_display_resolution"
+            android:label="@string/display_resolution_tile_label"
+            android:permission="android.permission.BIND_QUICK_SETTINGS_TILE">
+            <intent-filter>
+                <action android:name="android.service.quicksettings.action.QS_TILE" />
+            </intent-filter>
+            <meta-data
+                android:name="android.service.quicksettings.ACTIVE_TILE"
+                android:value="false" />
+        </service>
 
         <!-- Settings Search indexing for Anti-Flicker Mode -->
         <provider
@@ -255,6 +309,19 @@
             </intent-filter>
         </provider>
 
+        <!-- Settings Search indexing for Display Resolution -->
+        <provider
+            android:name=".resolution.DisplayResolutionSearchIndexablesProvider"
+            android:authorities="org.lineageos.settings.resolution.search"
+            android:directBootAware="true"
+            android:exported="true"
+            android:grantUriPermissions="true"
+            android:multiprocess="false"
+            android:permission="android.permission.READ_SEARCH_INDEXABLES">
+            <intent-filter>
+                <action android:name="android.content.action.SEARCH_INDEXABLES_PROVIDER" />
+            </intent-filter>
+        </provider>
 
     </application>
 
