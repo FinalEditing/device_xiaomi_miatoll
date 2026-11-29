@@ -21,4 +21,16 @@
         <item>night_reading</item>
         <item>custom</item>
     </string-array>
+
+    <string-array name="clear_speaker_mode_entries">
+        <item>@string/clear_speaker_mode_auto_pro</item>
+        <item>@string/clear_speaker_mode_deep_pulse</item>
+        <item>@string/clear_speaker_mode_full_sweep</item>
+    </string-array>
+
+    <string-array name="clear_speaker_mode_values" translatable="false">
+        <item>auto_pro</item>
+        <item>deep_pulse</item>
+        <item>full_sweep</item>
+    </string-array>
 </resources>

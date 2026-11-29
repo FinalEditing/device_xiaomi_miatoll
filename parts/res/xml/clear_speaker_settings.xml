@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     SPDX-FileCopyrightText: The LineageOS Project
+     SPDX-License-Identifier: Apache-2.0
+-->
+<PreferenceScreen xmlns:android="http://schemas.android.com/apk/res/android"
+    android:key="clear_speaker_screen"
+    android:title="@string/clear_speaker_title">
+
+    <!-- Interactive Acoustic Visualizer & Action Card -->
+    <com.android.settingslib.widget.LayoutPreference
+        android:key="clear_speaker_hero"
+        android:layout="@layout/clear_speaker_hero"
+        android:selectable="false" />
+
+    <!-- Cleaning Profile & Safety Options -->
+    <PreferenceCategory
+        android:key="clear_speaker_category_options"
+        android:title="@string/clear_speaker_category_options">
+
+        <ListPreference
+            android:key="clear_speaker_mode"
+            android:persistent="false"
+            android:title="@string/clear_speaker_mode_title"
+            android:entries="@array/clear_speaker_mode_entries"
+            android:entryValues="@array/clear_speaker_mode_values"
+            android:summary="%s" />
+
+        <SwitchPreferenceCompat
+            android:key="clear_speaker_max_volume"
+            android:persistent="false"
+            android:title="@string/clear_speaker_max_vol_title"
+            android:summary="@string/clear_speaker_max_vol_summary" />
+
+        <SwitchPreferenceCompat
+            android:key="clear_speaker_vibration_assist"
+            android:persistent="false"
+            android:title="@string/clear_speaker_vib_title"
+            android:summary="@string/clear_speaker_vib_summary" />
+    </PreferenceCategory>
+
+    <!-- Best-Practice Usage Tips -->
+    <com.android.settingslib.widget.FooterPreference
+        android:key="clear_speaker_footer"
+        android:selectable="false"
+        android:title="@string/clear_speaker_footer_note" />
+
+</PreferenceScreen>

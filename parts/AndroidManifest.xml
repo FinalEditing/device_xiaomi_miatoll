@@ -10,6 +10,8 @@
     android:sharedUserId="android.uid.system">
 
     <uses-permission android:name="android.permission.RECEIVE_BOOT_COMPLETED" />
+    <uses-permission android:name="android.permission.MODIFY_AUDIO_SETTINGS" />
+    <uses-permission android:name="android.permission.VIBRATE" />
 
     <application
         android:allowBackup="false"
@@ -83,6 +85,85 @@
         <provider
             android:name=".kcal.KcalSearchIndexablesProvider"
             android:authorities="org.lineageos.settings.kcal.search"
+            android:directBootAware="true"
+            android:exported="true"
+            android:grantUriPermissions="true"
+            android:multiprocess="false"
+            android:permission="android.permission.READ_SEARCH_INDEXABLES">
+            <intent-filter>
+                <action android:name="android.content.action.SEARCH_INDEXABLES_PROVIDER" />
+            </intent-filter>
+        </provider>
+
+        <!-- Injected at the bottom of Settings -> Sound & vibration -->
+        <activity
+            android:name=".clearspeaker.ClearSpeakerActivity"
+            android:configChanges="orientation|screenSize|screenLayout|keyboardHidden"
+            android:enabled="true"
+            android:exported="true"
+            android:label="@string/clear_speaker_title"
+            android:theme="@style/Theme.SubSettingsBase.Expressive">
+            <intent-filter>
+                <action android:name="com.android.settings.action.IA_SETTINGS" />
+                <action android:name="org.lineageos.settings.CLEAR_SPEAKER" />
+                <category android:name="android.intent.category.DEFAULT" />
+            </intent-filter>
+            <meta-data
+                android:name="com.android.settings.category"
+                android:value="com.android.settings.category.ia.sound" />
+            <meta-data
+                android:name="com.android.settings.keyhint"
+                android:value="clear_speaker_settings_entry" />
+            <meta-data
+                android:name="com.android.settings.order"
+                android:value="1000" />
+            <meta-data
+                android:name="com.android.settings.icon"
+                android:resource="@drawable/ic_clear_speaker" />
+            <meta-data
+                android:name="com.android.settings.icon_tintable"
+                android:value="true" />
+            <meta-data
+                android:name="com.android.settings.profile"
+                android:value="primary_profile_only" />
+            <meta-data
+                android:name="com.android.settings.summary"
+                android:resource="@string/clear_speaker_summary" />
+        </activity>
+
+        <!-- Quick Settings tile for starting/stopping a 10-second Clear Speaker cycle -->
+        <service
+            android:name=".clearspeaker.ClearSpeakerTileService"
+            android:enabled="true"
+            android:exported="true"
+            android:icon="@drawable/ic_clear_speaker"
+            android:label="@string/clear_speaker_tile_label"
+            android:permission="android.permission.BIND_QUICK_SETTINGS_TILE">
+            <intent-filter>
+                <action android:name="android.service.quicksettings.action.QS_TILE" />
+            </intent-filter>
+            <meta-data
+                android:name="android.service.quicksettings.ACTIVE_TILE"
+                android:value="false" />
+        </service>
+
+        <!-- Routes long-press QS tile preferences to either Clear Speaker or KCAL -->
+        <activity
+            android:name=".TilePreferencesActivity"
+            android:excludeFromRecents="true"
+            android:exported="true"
+            android:noHistory="true"
+            android:theme="@android:style/Theme.NoDisplay">
+            <intent-filter>
+                <action android:name="android.service.quicksettings.action.QS_TILE_PREFERENCES" />
+                <category android:name="android.intent.category.DEFAULT" />
+            </intent-filter>
+        </activity>
+
+        <!-- Static Settings search indexing for Clear Speaker -->
+        <provider
+            android:name=".clearspeaker.ClearSpeakerSearchIndexablesProvider"
+            android:authorities="org.lineageos.settings.clearspeaker.search"
             android:directBootAware="true"
             android:exported="true"
             android:grantUriPermissions="true"

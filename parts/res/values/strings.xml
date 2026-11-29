@@ -65,4 +65,47 @@
 
     <!-- Footer -->
     <string name="kcal_footer_note">KCAL operates directly in the kernel display pipeline (SDE PCC &amp; PA HSIC). While enabled, KCAL takes priority over LiveDisplay Picture Adjustment and works alongside Night Light. Disable \"Apply on boot\" if you prefer a third-party kernel manager to control boot profiles.</string>
+
+    <!-- Clear Speaker -->
+    <string name="clear_speaker_title">Clear speaker</string>
+    <string name="clear_speaker_summary">Play high-power acoustic pulses and 20 Hz–20 kHz sweeps to clear dust and water</string>
+    <string name="clear_speaker_keywords">clear speaker, clean speaker, dust, water, moisture, earpiece, bottom speaker, frequency, 20khz, sound</string>
+    <string name="clear_speaker_tile_label">Clear speaker</string>
+    <string name="clear_speaker_tile_subtitle_idle">10s cycle</string>
+    <string name="clear_speaker_tile_subtitle_running_fmt">%1$ds • %2$s</string>
+    <string name="clear_speaker_tile_subtitle_wired">Unplug headset</string>
+
+    <string name="clear_speaker_target_both">Both (5s+5s)</string>
+    <string name="clear_speaker_target_bottom">Bottom</string>
+    <string name="clear_speaker_target_earpiece">Top earpiece</string>
+    <string name="clear_speaker_short_bottom">Bottom</string>
+    <string name="clear_speaker_short_earpiece">Top</string>
+
+    <string name="clear_speaker_start">Start cleaning (10s)</string>
+    <string name="clear_speaker_stop">Stop cleaning</string>
+    <string name="clear_speaker_countdown_idle">10.0s</string>
+    <string name="clear_speaker_countdown_fmt">%1$ss</string>
+    <string name="clear_speaker_ready_subtitle">20 Hz–20 kHz acoustic cycle • Bottom &amp; top speakers</string>
+    <string name="clear_speaker_done_status">Cleaning cycle finished</string>
+    <string name="clear_speaker_stopped_focus">Stopped because audio focus shifted to another app or call</string>
+    <string name="clear_speaker_wired_blocked">Disconnect wired or USB headphones first to protect your hearing</string>
+    <string name="clear_speaker_bt_bypass_note">Bluetooth audio is active; cleaning plays strictly through phone speakers</string>
+    <string name="clear_speaker_no_hardware">No built-in speaker detected</string>
+    <string name="clear_speaker_badge_max_vol">Auto Max Volume • Dual-Stage</string>
+    <string name="clear_speaker_badge_ready">Current Volume • Dual-Stage</string>
+    <string name="clear_speaker_phase_fmt">%1$s (%2$d/%3$d)</string>
+    <string name="clear_speaker_stage_pulse">Vibration pulse</string>
+    <string name="clear_speaker_stage_sweep">20 Hz–20 kHz sweep</string>
+
+    <string name="clear_speaker_category_options">Cleaning options</string>
+    <string name="clear_speaker_mode_title">Acoustic waveform mode</string>
+    <string name="clear_speaker_mode_auto_pro">Auto Pro (Resonance pulse + 20 Hz–20 kHz sweep)</string>
+    <string name="clear_speaker_mode_deep_pulse">Deep vibration pulse (Water &amp; heavy dust)</string>
+    <string name="clear_speaker_mode_full_sweep">Full spectrum sweep (15 Hz–20 kHz)</string>
+    <string name="clear_speaker_max_vol_title">Boost to maximum volume</string>
+    <string name="clear_speaker_max_vol_summary">Temporarily raise media volume to 100% during cleaning and restore afterward</string>
+    <string name="clear_speaker_vib_title">Haptic vibration assist</string>
+    <string name="clear_speaker_vib_summary">Pulse the vibration motor alongside sound waves to dislodge trapped dust</string>
+    <string name="clear_speaker_footer_note">For best results, place the phone face down or tilt the speakers slightly downward over a dry absorbent cloth during the 10-second cycle. Keep speakers away from your ears while cleaning. Your previous volume level is automatically restored once cleaning ends.</string>
+
 </resources>

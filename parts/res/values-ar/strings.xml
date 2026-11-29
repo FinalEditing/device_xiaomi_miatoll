@@ -65,4 +65,47 @@
 
     <!-- Footer -->
     <string name="kcal_footer_note">يعمل نظام KCAL مباشرة داخل مسار العرض بالكرنل (SDE PCC و PA HSIC). أثناء تفعيله يأخذ الأولوية على ضبط الصورة في LiveDisplay ويعمل بتوافق تام مع الإضاءة الليلية. يمكنك إيقاف «التطبيق عند الإقلاع» إذا كنت تفضل إدارة الإعدادات عبر تطبيق كيرنل خارجي.</string>
+
+    <!-- Clear Speaker -->
+    <string name="clear_speaker_title">تنظيف السماعات (Clear Speaker)</string>
+    <string name="clear_speaker_summary">تشغيل نبضات وذبذبات حتى 20 ألف هرتز لإزالة الأتربة والمياه من السماعات</string>
+    <string name="clear_speaker_keywords">تنظيف السماعة, تنظيف السماعات, ماء, أتربة, غبار, سماعة, السماعة العلوية, السماعة السفلية, ذبذبات, تردد, clear speaker</string>
+    <string name="clear_speaker_tile_label">تنظيف السماعات</string>
+    <string name="clear_speaker_tile_subtitle_idle">دورة 10 ثوانٍ</string>
+    <string name="clear_speaker_tile_subtitle_running_fmt">%1$d ث • %2$s</string>
+    <string name="clear_speaker_tile_subtitle_wired">افصل السماعة السلكية</string>
+
+    <string name="clear_speaker_target_both">كلتاهما (5ث+5ث)</string>
+    <string name="clear_speaker_target_bottom">السفلية</string>
+    <string name="clear_speaker_target_earpiece">العلوية</string>
+    <string name="clear_speaker_short_bottom">السفلية</string>
+    <string name="clear_speaker_short_earpiece">العلوية</string>
+
+    <string name="clear_speaker_start">بدء التنظيف (10 ثوانٍ)</string>
+    <string name="clear_speaker_stop">إيقاف التنظيف</string>
+    <string name="clear_speaker_countdown_idle">10.0s</string>
+    <string name="clear_speaker_countdown_fmt">%1$ss</string>
+    <string name="clear_speaker_ready_subtitle">دورة ذبذبات 20 Hz–20 kHz • السماعة السفلية والعلوية</string>
+    <string name="clear_speaker_done_status">اكتملت دورة التنظيف بنجاح</string>
+    <string name="clear_speaker_stopped_focus">تم الإيقاف لتدخل تطبيق صوتي آخر أو مكالمة</string>
+    <string name="clear_speaker_wired_blocked">يرجى فصل السماعة السلكية أو USB أولاً لحماية الأذن</string>
+    <string name="clear_speaker_bt_bypass_note">البلوتوث متصل؛ سيتم إخراج صوت التنظيف من سماعات الهاتف فقط</string>
+    <string name="clear_speaker_no_hardware">لا تتوفر سماعات داخلية</string>
+    <string name="clear_speaker_badge_max_vol">أقصى صوت تلقائي • مرحلتان</string>
+    <string name="clear_speaker_badge_ready">الصوت الحالي • مرحلتان</string>
+    <string name="clear_speaker_phase_fmt">%1$s (%2$d/%3$d)</string>
+    <string name="clear_speaker_stage_pulse">نبض اهتزازي قوي</string>
+    <string name="clear_speaker_stage_sweep">مسح طيفي حتى 20 kHz</string>
+
+    <string name="clear_speaker_category_options">خيارات التنظيف</string>
+    <string name="clear_speaker_mode_title">نمط الموجات الصوتية</string>
+    <string name="clear_speaker_mode_auto_pro">تلقائي احترافي (نبض رنيني + مسح 20 Hz–20 kHz)</string>
+    <string name="clear_speaker_mode_deep_pulse">نبضات عميقة (لطرد المياه والأتربة الكثيفة)</string>
+    <string name="clear_speaker_mode_full_sweep">مسح ترددي شامل (15 Hz–20 kHz)</string>
+    <string name="clear_speaker_max_vol_title">رفع الصوت لأقصى مستوى</string>
+    <string name="clear_speaker_max_vol_summary">رفع صوت الوسائط إلى 100% مؤقتاً أثناء التنظيف واستعادته تلقائياً عند الانتهاء</string>
+    <string name="clear_speaker_vib_title">مساعدة الاهتزاز (Haptic)</string>
+    <string name="clear_speaker_vib_summary">تشغيل نبضات اهتزاز خفيفة بالتزامن مع الصوت لتحرير الغبار العالق</string>
+    <string name="clear_speaker_footer_note">لأفضل نتيجة، ضع الهاتف مقلوباً على الشاشة أو أمِل السماعات قليلاً للأسفل فوق قطعة قماش جافة خلال الـ 10 ثوانٍ، وتجنب تقريبها من الأذن. يعود مستوى الصوت الأصلي تلقائياً بمجرد انتهاء الدورة.</string>
+
 </resources>
