@@ -11,6 +11,7 @@ android_app {
     platform_apis: true,
     system_ext_specific: true,
     privileged: true,
+    privapp_allowlist: "org.lineageos.settings.xml",
 
     static_libs: [
         "androidx.core_core",

@@ -12,6 +12,8 @@
     <uses-permission android:name="android.permission.RECEIVE_BOOT_COMPLETED" />
     <uses-permission android:name="android.permission.MODIFY_AUDIO_SETTINGS" />
     <uses-permission android:name="android.permission.VIBRATE" />
+    <uses-permission android:name="android.permission.WRITE_SECURE_SETTINGS" />
+    <uses-permission android:name="android.permission.CONTROL_DISPLAY_COLOR_TRANSFORMS" />
 
     <application
         android:allowBackup="false"
@@ -173,6 +175,86 @@
                 <action android:name="android.content.action.SEARCH_INDEXABLES_PROVIDER" />
             </intent-filter>
         </provider>
+
+        <!-- Dynamic summary provider for Display Settings entries -->
+        <provider
+            android:name=".display.DisplaySummaryProvider"
+            android:authorities="org.lineageos.settings.display.summary"
+            android:directBootAware="true"
+            android:exported="true"
+            android:permission="android.permission.WRITE_SECURE_SETTINGS" />
+
+
+        <!-- Injected at the very bottom of Settings -> Display -> Display controls -->
+        <activity
+            android:name=".antiflicker.AntiFlickerSettingsActivity"
+            android:configChanges="orientation|screenSize|screenLayout|keyboardHidden"
+            android:enabled="true"
+            android:exported="true"
+            android:label="@string/anti_flicker_title"
+            android:theme="@style/Theme.SubSettingsBase.Expressive">
+            <intent-filter>
+                <action android:name="com.android.settings.action.IA_SETTINGS" />
+                <action android:name="org.lineageos.settings.ANTI_FLICKER" />
+                <category android:name="android.intent.category.DEFAULT" />
+            </intent-filter>
+            <meta-data
+                android:name="com.android.settings.category"
+                android:value="com.android.settings.category.ia.display" />
+            <meta-data
+                android:name="com.android.settings.group_key"
+                android:value="category_other" />
+            <meta-data
+                android:name="com.android.settings.keyhint"
+                android:value="anti_flicker_settings_entry" />
+            <meta-data
+                android:name="com.android.settings.order"
+                android:value="200" />
+            <meta-data
+                android:name="com.android.settings.icon"
+                android:resource="@drawable/ic_anti_flicker" />
+            <meta-data
+                android:name="com.android.settings.icon_tintable"
+                android:value="true" />
+            <meta-data
+                android:name="com.android.settings.profile"
+                android:value="primary_profile_only" />
+            <meta-data
+                android:name="com.android.settings.summary_uri"
+                android:value="content://org.lineageos.settings.display.summary/anti_flicker" />
+        </activity>
+
+        <!-- Quick Settings tile for toggling Anti-Flicker mode -->
+        <service
+            android:name=".antiflicker.AntiFlickerTileService"
+            android:enabled="true"
+            android:exported="true"
+            android:icon="@drawable/ic_anti_flicker"
+            android:label="@string/anti_flicker_tile_label"
+            android:permission="android.permission.BIND_QUICK_SETTINGS_TILE">
+            <intent-filter>
+                <action android:name="android.service.quicksettings.action.QS_TILE" />
+            </intent-filter>
+            <meta-data
+                android:name="android.service.quicksettings.ACTIVE_TILE"
+                android:value="false" />
+        </service>
+
+
+        <!-- Settings Search indexing for Anti-Flicker Mode -->
+        <provider
+            android:name=".antiflicker.AntiFlickerSearchIndexablesProvider"
+            android:authorities="org.lineageos.settings.antiflicker.search"
+            android:directBootAware="true"
+            android:exported="true"
+            android:grantUriPermissions="true"
+            android:multiprocess="false"
+            android:permission="android.permission.READ_SEARCH_INDEXABLES">
+            <intent-filter>
+                <action android:name="android.content.action.SEARCH_INDEXABLES_PROVIDER" />
+            </intent-filter>
+        </provider>
+
 
     </application>
 

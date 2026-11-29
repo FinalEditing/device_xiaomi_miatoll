@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     SPDX-FileCopyrightText: The LineageOS Project
+     SPDX-License-Identifier: Apache-2.0
+-->
+<PreferenceScreen xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:key="anti_flicker_screen"
+    android:title="@string/anti_flicker_title">
+
+    <com.android.settingslib.widget.LayoutPreference
+        android:key="anti_flicker_preview"
+        android:layout="@layout/anti_flicker_preview"
+        android:selectable="false" />
+
+    <PreferenceCategory
+        android:key="anti_flicker_cat_mode"
+        android:title="@string/anti_flicker_category_mode">
+
+        <com.android.settingslib.widget.SelectorWithWidgetPreference
+            android:key="anti_flicker_regular"
+            android:persistent="false"
+            android:title="@string/anti_flicker_mode_regular"
+            android:summary="@string/anti_flicker_mode_regular_summary" />
+
+        <com.android.settingslib.widget.SelectorWithWidgetPreference
+            android:key="anti_flicker_low_light"
+            android:persistent="false"
+            android:title="@string/anti_flicker_mode_low_light"
+            android:summary="@string/anti_flicker_mode_low_light_summary" />
+    </PreferenceCategory>
+
+    <PreferenceCategory
+        android:key="anti_flicker_cat_calibration"
+        android:title="@string/anti_flicker_category_calibration">
+
+        <com.android.settingslib.widget.SliderPreference
+            android:key="anti_flicker_threshold"
+            android:persistent="false"
+            android:title="@string/anti_flicker_threshold_title"
+            android:max="50"
+            app:min="10"
+            app:seekBarIncrement="1"
+            app:showSeekBarValue="true"
+            app:updatesContinuously="true" />
+
+        <Preference
+            android:key="anti_flicker_telemetry"
+            android:persistent="false"
+            android:selectable="false"
+            android:title="@string/anti_flicker_telemetry_title" />
+    </PreferenceCategory>
+
+    <com.android.settingslib.widget.FooterPreference
+        android:key="anti_flicker_footer"
+        android:selectable="false"
+        android:title="@string/anti_flicker_footer_note" />
+
+</PreferenceScreen>

@@ -108,4 +108,32 @@
     <string name="clear_speaker_vib_summary">تشغيل نبضات اهتزاز خفيفة بالتزامن مع الصوت لتحرير الغبار العالق</string>
     <string name="clear_speaker_footer_note">لأفضل نتيجة، ضع الهاتف مقلوباً على الشاشة أو أمِل السماعات قليلاً للأسفل فوق قطعة قماش جافة خلال الـ 10 ثوانٍ، وتجنب تقريبها من الأذن. يعود مستوى الصوت الأصلي تلقائياً بمجرد انتهاء الدورة.</string>
 
+    <!-- Anti-Flicker Mode -->
+    <string name="anti_flicker_title">وضع منع الوميض (Anti-flicker)</string>
+    <string name="anti_flicker_keywords">منع الوميض, مانع الوميض, تعتيم dc, الإضاءة المنخفضة, إجهاد العين, pwm, cabc, anti-flicker, dc dimming</string>
+    <string name="anti_flicker_tile_label">منع الوميض</string>
+    <string name="anti_flicker_summary_low_light">الإضاءة المنخفضة (تعتيم DC)</string>
+    <string name="anti_flicker_badge_regular">عادي • المنحنى القياسي</string>
+    <string name="anti_flicker_badge_active">تعتيم DC في الإضاءة المنخفضة • نشط الآن</string>
+    <string name="anti_flicker_badge_standby_fmt">تعتيم DC في الإضاءة المنخفضة • وضع الاستعداد (&lt; %1$d%%)</string>
+    <string name="anti_flicker_preview_caption_regular">منحنى WLED5 القياسي مع تعديل CABC التلقائي (%1$s)</string>
+    <string name="anti_flicker_preview_caption_low_light">تثبيت تيار WLED5 عند مستوى DC آمن وإيقاف CABC في الإضاءة المنخفضة (%1$s)</string>
+    <string name="anti_flicker_category_mode">نمط التعتيم</string>
+    <string name="anti_flicker_mode_regular">عادي (Regular)</string>
+    <string name="anti_flicker_mode_regular_summary">استخدام منحنى الإضاءة القياسي للمصنع وتعديل CABC الموفر للطاقة</string>
+    <string name="anti_flicker_mode_low_light">الإضاءة المنخفضة (Low light)</string>
+    <string name="anti_flicker_mode_low_light_summary">استخدام تعتيم DC في الإضاءة المنخفضة لتقليل إجهاد العين</string>
+    <string name="anti_flicker_category_calibration">المعايرة والحالة المباشرة</string>
+    <string name="anti_flicker_threshold_title">حد تفعيل الإضاءة المنخفضة</string>
+    <string name="anti_flicker_threshold_summary_fmt">تفعيل تثبيت DC أسفل %1$d%% (المستوى %2$d / %3$d في WLED)</string>
+    <string name="anti_flicker_telemetry_title">حالة مسار العرض بالعتاد</string>
+    <string name="anti_flicker_backend_wled_pcc">المحرك: PM6150L WLED5 المُعاير + معالج DSPP PCC</string>
+    <string name="anti_flicker_backend_kernel_dc">المحرك: عقدة DC داخل الكرنل</string>
+    <string name="anti_flicker_backend_sw_fallback">المحرك: وضع برمجي بديل (الكرنل لا يحتوي على عقدة DC)</string>
+    <string name="anti_flicker_cabc_locked_off">CABC مغلق تماماً</string>
+    <string name="anti_flicker_cabc_dynamic">CABC قياسي</string>
+    <string name="anti_flicker_bl_metrics_fmt">المطلوب: %1$d • تيار WLED الفعلي: %2$d / %3$d • مقياس PCC البصري: %4$d%%</string>
+    <string name="anti_flicker_bl_basic_fmt">مستوى WLED الفعلي: %1$d / %2$d</string>
+    <string name="anti_flicker_footer_note">بما أن شاشة miatoll من نوع IPS LCD مع مشغّل إضاءة خلفية PM6150L WLED5، يقوم وضع الإضاءة المنخفضة بإقفال تعديل CABC المسبب للوميض وتثبيت تيار الإضاءة الخلفية عند حد DC مستقر مع خفض السطوع بصرياً عبر وحدة DSPP PCC بدقة 10-بت، مما يحافظ على دقة الألوان ومعايرة KCAL دون التأثير على شريط السطوع.</string>
+
 </resources>

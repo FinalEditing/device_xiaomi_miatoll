@@ -11,5 +11,8 @@ type vendor_thermal_data_file, file_type, data_file_type;
 # KCAL
 type sysfs_kcal, fs_type, sysfs_type;
 
+# Anti-Flicker / DC Dimming
+type sysfs_anti_flicker, fs_type, sysfs_type;
+
 # Torch
 type sysfs_torch, fs_type, sysfs_type;

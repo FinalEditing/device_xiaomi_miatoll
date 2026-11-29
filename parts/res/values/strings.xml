@@ -108,4 +108,32 @@
     <string name="clear_speaker_vib_summary">Pulse the vibration motor alongside sound waves to dislodge trapped dust</string>
     <string name="clear_speaker_footer_note">For best results, place the phone face down or tilt the speakers slightly downward over a dry absorbent cloth during the 10-second cycle. Keep speakers away from your ears while cleaning. Your previous volume level is automatically restored once cleaning ends.</string>
 
+    <!-- Anti-Flicker Mode -->
+    <string name="anti_flicker_title">Anti-flicker mode</string>
+    <string name="anti_flicker_keywords">anti flicker, dc dimming, low light, eye strain, cabc, pwm, wled, display flicker</string>
+    <string name="anti_flicker_tile_label">Anti-flicker</string>
+    <string name="anti_flicker_summary_low_light">Low light (DC dimming)</string>
+    <string name="anti_flicker_badge_regular">Regular · Standard Backlight</string>
+    <string name="anti_flicker_badge_active">Low Light DC Dimming · Active</string>
+    <string name="anti_flicker_badge_standby_fmt">Low Light DC Dimming · Standby (&lt; %1$d%%)</string>
+    <string name="anti_flicker_preview_caption_regular">Standard hardware WLED5 curve with adaptive CABC (%1$s)</string>
+    <string name="anti_flicker_preview_caption_low_light">Holds WLED5 DC floor constant and disables CABC in dim light (%1$s)</string>
+    <string name="anti_flicker_category_mode">Dimming mode</string>
+    <string name="anti_flicker_mode_regular">Regular</string>
+    <string name="anti_flicker_mode_regular_summary">Use the factory backlight dimming curve and adaptive CABC</string>
+    <string name="anti_flicker_mode_low_light">Low light</string>
+    <string name="anti_flicker_mode_low_light_summary">Use DC dimming in low light to reduce eye strain</string>
+    <string name="anti_flicker_category_calibration">Calibration &amp; diagnostics</string>
+    <string name="anti_flicker_threshold_title">Activation threshold</string>
+    <string name="anti_flicker_threshold_summary_fmt">Engages DC floor below %1$d%% (%2$d / %3$d WLED level)</string>
+    <string name="anti_flicker_telemetry_title">Hardware pipeline status</string>
+    <string name="anti_flicker_backend_wled_pcc">Backend: Calibrated PM6150L WLED5 + DSPP PCC</string>
+    <string name="anti_flicker_backend_kernel_dc">Backend: Kernel DC sysfs node</string>
+    <string name="anti_flicker_backend_sw_fallback">Backend: Software low-light fallback (kernel DC node unavailable)</string>
+    <string name="anti_flicker_cabc_locked_off">CABC Locked Off</string>
+    <string name="anti_flicker_cabc_dynamic">CABC Stock</string>
+    <string name="anti_flicker_bl_metrics_fmt">Requested BL: %1$d • Hardware WLED: %2$d / %3$d • PCC optical scale: %4$d%%</string>
+    <string name="anti_flicker_bl_basic_fmt">Hardware WLED level: %1$d / %2$d</string>
+    <string name="anti_flicker_footer_note">Because miatoll uses an IPS LCD panel with a PM6150L WLED5 backlight driver, enabling Low light locks CABC modulation off and holds WLED backlight current at a steady DC floor while attenuating luminance smoothly in 10-bit SDE DSPP PCC hardware—preserving color accuracy and KCAL calibration without changing your brightness slider behavior.</string>
+
 </resources>

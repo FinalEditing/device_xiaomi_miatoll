@@ -9,6 +9,8 @@ import android.app.Activity
 import android.content.ComponentName
 import android.content.Intent
 import android.os.Bundle
+import org.lineageos.settings.antiflicker.AntiFlickerSettingsActivity
+import org.lineageos.settings.antiflicker.AntiFlickerTileService
 import org.lineageos.settings.clearspeaker.ClearSpeakerActivity
 import org.lineageos.settings.clearspeaker.ClearSpeakerTileService
 import org.lineageos.settings.kcal.KcalSettingsActivity
@@ -30,10 +32,11 @@ class TilePreferencesActivity : Activity() {
 
         val targetClass = when (tileComponent?.className) {
             ClearSpeakerTileService::class.java.name -> ClearSpeakerActivity::class.java
+            AntiFlickerTileService::class.java.name -> AntiFlickerSettingsActivity::class.java
             else -> if (KcalUtils.isKcalSupported()) {
                 KcalSettingsActivity::class.java
             } else {
-                ClearSpeakerActivity::class.java
+                AntiFlickerSettingsActivity::class.java
             }
         }
 

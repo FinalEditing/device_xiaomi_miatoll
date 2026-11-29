@@ -11,6 +11,7 @@ import android.content.Context
 import android.content.Intent
 import android.content.pm.PackageManager
 import android.util.Log
+import org.lineageos.settings.antiflicker.AntiFlickerManager
 import org.lineageos.settings.kcal.KcalManager
 import org.lineageos.settings.kcal.KcalSettingsActivity
 import org.lineageos.settings.kcal.KcalTileService
@@ -18,7 +19,7 @@ import org.lineageos.settings.kcal.KcalUtils
 
 /**
  * Probes kernel KCAL support dynamically on every boot (Direct Boot + full boot),
- * toggling KCAL Settings & Quick Settings Tile visibility and restoring saved profiles.
+ * toggling KCAL Settings & Quick Settings Tile visibility and restoring saved display states.
  */
 class BootCompletedReceiver : BroadcastReceiver() {
 
@@ -40,6 +41,8 @@ class BootCompletedReceiver : BroadcastReceiver() {
         if (kcalSupported) {
             KcalManager.getInstance(context).restoreOnBoot()
         }
+
+        AntiFlickerManager.getInstance(context).restoreOnBoot()
     }
 
     companion object {

@@ -504,3 +504,9 @@ firmware_directories /vendor/firmware_mnt/image/
 /sys/devices/platform/kcal_ctrl.0 kcal_val    0664 system system
 /sys/devices/platform/kcal_ctrl.0 kcal_cont   0664 system system
 /sys/devices/platform/kcal_ctrl.0 kcal_invert 0664 system system
+
+# Anti-Flicker / DC Dimming display control
+/sys/devices/platform/anti_flicker mode      0664 system system
+/sys/devices/platform/anti_flicker dc        0664 system system
+/sys/devices/platform/anti_flicker threshold 0664 system system
+/sys/devices/platform/anti_flicker status    0444 system system

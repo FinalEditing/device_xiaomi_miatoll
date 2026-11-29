@@ -5,25 +5,15 @@
 
 package org.lineageos.settings.kcal
 
-import android.util.Log
 import java.io.File
-import java.io.IOException
+import org.lineageos.settings.utils.SysfsUtils
 
 /**
  * Safe low-level sysfs I/O and dynamic kernel capability probing for KCAL.
  */
 object KcalUtils {
-    private const val TAG = "XiaomiParts.KcalUtils"
 
-    fun isNodeReadable(path: String): Boolean {
-        val file = File(path)
-        return file.exists() && file.isFile && file.canRead()
-    }
-
-    fun isNodeWritable(path: String): Boolean {
-        val file = File(path)
-        return file.exists() && file.isFile && file.canRead() && file.canWrite()
-    }
+    fun isNodeWritable(path: String): Boolean = SysfsUtils.isNodeWritable(path)
 
     /**
      * Returns true only if the running kernel exposes /sys/devices/platform/kcal_ctrl.0
@@ -63,26 +53,9 @@ object KcalUtils {
         )
     }
 
-    fun readLine(path: String): String? {
-        val file = File(path)
-        if (!file.exists() || !file.canRead()) {
-            return null
-        }
-        return try {
-            file.bufferedReader().use { it.readLine()?.trim() }
-        } catch (e: IOException) {
-            Log.w(TAG, "Failed to read $path: ${e.message}")
-            null
-        } catch (e: SecurityException) {
-            Log.w(TAG, "Permission denied reading $path: ${e.message}")
-            null
-        }
-    }
+    fun readLine(path: String): String? = SysfsUtils.readLine(path)
 
-    fun readInt(path: String, fallback: Int): Int {
-        val raw = readLine(path) ?: return fallback
-        return raw.toIntOrNull() ?: fallback
-    }
+    fun readInt(path: String, fallback: Int): Int = SysfsUtils.readInt(path, fallback)
 
     fun readRgb(): Triple<Int, Int, Int>? {
         val raw = readLine(KcalNode.KCAL) ?: return null
@@ -96,20 +69,5 @@ object KcalUtils {
         return Triple(r, g, b)
     }
 
-    fun writeLine(path: String, value: String): Boolean {
-        val file = File(path)
-        if (!file.exists() || !file.canWrite()) {
-            return false
-        }
-        return try {
-            file.writeText(value)
-            true
-        } catch (e: IOException) {
-            Log.w(TAG, "Failed to write '$value' to $path: ${e.message}")
-            false
-        } catch (e: SecurityException) {
-            Log.w(TAG, "Permission denied writing to $path: ${e.message}")
-            false
-        }
-    }
+    fun writeLine(path: String, value: String): Boolean = SysfsUtils.writeLine(path, value)
 }
