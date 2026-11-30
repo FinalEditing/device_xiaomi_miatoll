@@ -59,7 +59,7 @@ RISING_DISPLAY := 1080x2400
 # ==============================================================================
 
 # Ship Google Mobile Services (true = GAPPS, false = VANILLA)
-WITH_GMS := false
+WITH_GMS := true
 
 # Ship Mini GAPPS instead of Full GAPPS (only used when WITH_GMS := true)
 # TARGET_USES_MINI_GAPPS := true
