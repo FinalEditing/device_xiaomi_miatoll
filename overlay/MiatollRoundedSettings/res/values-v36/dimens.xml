@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     SPDX-FileCopyrightText: The LineageOS Project
+     SPDX-License-Identifier: Apache-2.0
+-->
+<resources>
+    <dimen name="settingslib_preference_corner_radius">24dp</dimen>
+    <dimen name="settingslib_expressive_radius_extrasmall1">4dp</dimen>
+    <dimen name="settingslib_expressive_radius_extrasmall2">8dp</dimen>
+    <dimen name="settingslib_expressive_radius_small">12dp</dimen>
+    <dimen name="settingslib_expressive_radius_medium">16dp</dimen>
+    <dimen name="settingslib_expressive_radius_large1">20dp</dimen>
+    <dimen name="settingslib_expressive_radius_large2">24dp</dimen>
+    <dimen name="settingslib_expressive_radius_large3">28dp</dimen>
+</resources>

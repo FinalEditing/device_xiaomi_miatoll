@@ -216,6 +216,12 @@ PRODUCT_PACKAGES += \
     CarrierConfigResCommon \
     DeviceAsWebcamMiatoll \
     LineageSDKMiatoll \
+    MiatollRoundedFrameworks \
+    MiatollRoundedLauncher \
+    MiatollRoundedLawnchair \
+    MiatollRoundedNexusLauncher \
+    MiatollRoundedSettings \
+    MiatollRoundedSystemUI \
     SettingsOverlayMiatoll \
     SM6250Frameworks \
     SM6250SystemUI \

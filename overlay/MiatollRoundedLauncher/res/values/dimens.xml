@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     SPDX-FileCopyrightText: The LineageOS Project
+     SPDX-License-Identifier: Apache-2.0
+-->
+<resources>
+    <dimen name="all_apps_header_pill_corner_radius">20dp</dimen>
+    <dimen name="all_apps_recycler_view_decorator_result_radius">12dp</dimen>
+    <dimen name="arrow_toast_corner_radius">4dp</dimen>
+    <dimen name="bottom_sheet_handle_corner_radius">4dp</dimen>
+    <dimen name="bubblebar_flyout_triangle_radius">4dp</dimen>
+    <dimen name="bubblebar_pointer_radius">4dp</dimen>
+    <dimen name="popup_smaller_radius">10dp</dimen>
+    <dimen name="popup_arrow_corner_radius">4dp</dimen>
+    <dimen name="default_dialog_corner_radius">28dp</dimen>
+    <dimen name="work_fab_radius">20dp</dimen>
+    <dimen name="work_edu_card_radius">24dp</dimen>
+    <dimen name="task_corner_radius_small">12dp</dimen>
+    <dimen name="task_menu_item_corner_radius">14dp</dimen>
+    <dimen name="widget_reconfigure_button_corner_radius">18dp</dimen>
+
+    <!-- Shared Material & AppCompat UI tokens -->
+    <dimen name="abc_control_corner_material">12dp</dimen>
+    <dimen name="abc_dialog_corner_radius_material">28dp</dimen>
+    <dimen name="cardview_default_radius">20dp</dimen>
+    <dimen name="design_snackbar_background_corner_radius">16dp</dimen>
+    <dimen name="m3_sys_shape_corner_value_extra_small">8dp</dimen>
+    <dimen name="m3_sys_shape_corner_value_small">12dp</dimen>
+    <dimen name="m3_sys_shape_corner_value_medium">16dp</dimen>
+    <dimen name="mtrl_shape_corner_size_small_component">12dp</dimen>
+    <dimen name="mtrl_shape_corner_size_medium_component">16dp</dimen>
+    <dimen name="tooltip_corner_radius">14dp</dimen>
+</resources>

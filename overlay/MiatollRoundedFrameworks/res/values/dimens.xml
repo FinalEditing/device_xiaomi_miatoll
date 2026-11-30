@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     SPDX-FileCopyrightText: The LineageOS Project
+     SPDX-License-Identifier: Apache-2.0
+-->
+<resources>
+    <!-- Display rounded corner defaults -->
+    <dimen name="rounded_corner_radius">93px</dimen>
+    <dimen name="rounded_corner_radius_top">93px</dimen>
+    <dimen name="rounded_corner_radius_bottom">93px</dimen>
+    <dimen name="rounded_corner_content_padding">16dp</dimen>
+
+    <!-- Framework dialogs, sheets, and buttons (overrides PixelConfigOverlayCommonGMS) -->
+    <dimen name="config_buttonCornerRadius">20.0dip</dimen>
+    <dimen name="config_dialogCornerRadius">28.0dip</dimen>
+    <dimen name="config_bottomDialogCornerRadius">28.0dip</dimen>
+    <dimen name="config_progressBarCornerRadius">1000.0dip</dimen>
+    <dimen name="dialog_corner_radius">28.0dip</dimen>
+    <dimen name="control_corner_material">12.0dip</dimen>
+    <dimen name="progress_bar_corner_material">1000.0dip</dimen>
+    <dimen name="autofill_dialog_corner_radius">28.0dip</dimen>
+
+    <!-- Tooltips, magnifier, subtitles, notifications, activity embedding -->
+    <dimen name="tooltip_corner_radius">14.0dip</dimen>
+    <dimen name="tooltip_corner_radius_material">14.0dip</dimen>
+    <dimen name="default_magnifier_corner_radius">16.0dip</dimen>
+    <dimen name="subtitle_corner_radius">12.0dip</dimen>
+    <dimen name="notification_progress_points_corner_radius">8.0dip</dimen>
+    <dimen name="activity_embedding_divider_handle_radius">4.0dip</dimen>
+    <dimen name="activity_embedding_divider_handle_radius_pressed">8.0dip</dimen>
+
+    <!-- Framework shape corner tokens -->
+    <dimen name="config_shapeCornerRadiusXsmall">8.0dip</dimen>
+    <dimen name="config_shapeCornerRadiusSmall">12.0dip</dimen>
+    <dimen name="config_shapeCornerRadiusMedium">16.0dip</dimen>
+    <dimen name="config_shapeCornerRadiusLarge">22.0dip</dimen>
+    <dimen name="config_shapeCornerRadiusXlarge">28.0dip</dimen>
+</resources>

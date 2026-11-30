@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     SPDX-FileCopyrightText: The LineageOS Project
+     SPDX-License-Identifier: Apache-2.0
+-->
+<resources>
+    <!-- Settings cards, chips, buttons & previews -->
+    <dimen name="rect_button_radius">16dp</dimen>
+    <dimen name="battery_tips_card_corner_radius_small">12dp</dimen>
+    <dimen name="battery_hints_chip_corner_radius">14dp</dimen>
+    <dimen name="display_block_corner_radius">16dp</dimen>
+    <dimen name="hdr_brightness_preview_corner_radius">20dp</dimen>
+    <dimen name="pointer_fill_style_circle_background_corner_radius">16dp</dimen>
+    <dimen name="pointer_fill_style_circle_background_corner_inner_radius">14dp</dimen>
+    <dimen name="setup_design_items_group_corner_radius">24dp</dimen>
+
+    <!-- RisingOS Personalizations card radii (compiled into com.android.settings) -->
+    <dimen name="top_card_radius">12dp</dimen>
+    <dimen name="mid_card_radius">12dp</dimen>
+    <dimen name="bot_card_radius">12dp</dimen>
+    <dimen name="card_radius_highlight">24dp</dimen>
+    <dimen name="card_radius_oos">24dp</dimen>
+    <dimen name="sound_engine_profile_card_radius">24dp</dimen>
+
+    <!-- Shared Material, AppCompat & SetupDesign UI tokens inside SettingsGoogle -->
+    <dimen name="abc_control_corner_material">12dp</dimen>
+    <dimen name="abc_dialog_corner_radius_material">28dp</dimen>
+    <dimen name="cardview_default_radius">20dp</dimen>
+    <dimen name="compat_control_corner_material">12dp</dimen>
+    <dimen name="design_snackbar_background_corner_radius">16dp</dimen>
+    <dimen name="m3_chip_corner_size">14dp</dimen>
+    <dimen name="m3_sys_shape_corner_value_extra_small">8dp</dimen>
+    <dimen name="m3_sys_shape_corner_value_small">12dp</dimen>
+    <dimen name="m3_sys_shape_corner_value_medium">16dp</dimen>
+    <dimen name="mtrl_btn_corner_radius">20dp</dimen>
+    <dimen name="mtrl_card_corner_radius">20dp</dimen>
+    <dimen name="mtrl_shape_corner_size_small_component">12dp</dimen>
+    <dimen name="mtrl_shape_corner_size_medium_component">16dp</dimen>
+    <dimen name="mtrl_snackbar_background_corner_radius">16dp</dimen>
+    <dimen name="mtrl_textinput_box_corner_radius_medium">12dp</dimen>
+    <dimen name="mtrl_tooltip_cornerSize">14dp</dimen>
+    <dimen name="tooltip_corner_radius">14dp</dimen>
+    <dimen name="sud_card_corner_radius">20dp</dimen>
+    <dimen name="sud_glif_alert_dialog_corner_radius">28dp</dimen>
+    <dimen name="sud_glif_button_corner_radius">20dp</dimen>
+    <dimen name="sud_glif_expressive_item_corner_radius">12dp</dimen>
+    <dimen name="sud_glif_v3_button_corner_radius">20dp</dimen>
+</resources>
