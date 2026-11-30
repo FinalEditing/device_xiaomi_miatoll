@@ -65,6 +65,8 @@ blob_fixups: blob_fixups_user_type = {
     'vendor/etc/camera/camxoverridesettings.txt': blob_fixup()
         .regex_replace('0x10082', '0')
         .regex_replace('0x1F', '0x0'),
+    'vendor/lib/hw/audio.primary.atoll.so': blob_fixup()
+        .add_needed('fakelogprint.so'),
     'vendor/lib64/camera/components/com.qti.node.watermark.so': blob_fixup()
         .add_needed('libpiex_shim.so'),
     'vendor/lib64/camera/components/com.vidhance.node.eis.so': blob_fixup()
