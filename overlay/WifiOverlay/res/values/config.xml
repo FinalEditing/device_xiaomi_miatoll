@@ -22,9 +22,9 @@
     <!-- Channel list for softap 5G band. Empty means all channels -->
     <string translatable="false" name="config_wifiSoftap5gChannelList"></string>
 
-    <!-- Dual-band bridged SoftAP and STA+AP concurrency (matches BoardConfig.mk qca_cld3 flags) -->
-    <bool name="config_wifiBridgedSoftApSupported">true</bool>
-    <bool name="config_wifiStaWithBridgedSoftApConcurrencySupported">true</bool>
+    <!-- WCN3990 (sm6250) is non-DBS; qcacld-3.0 disallows concurrent dual-AP (SAP+SAP) -->
+    <bool name="config_wifiBridgedSoftApSupported">false</bool>
+    <bool name="config_wifiStaWithBridgedSoftApConcurrencySupported">false</bool>
     <bool name="config_wifiSoftApDynamicCountryCodeUpdateSupported">true</bool>
 
     <!-- True if the firmware supports p2p MAC randomization -->
