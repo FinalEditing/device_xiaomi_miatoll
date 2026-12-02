@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     SPDX-FileCopyrightText: The LineageOS Project
+     SPDX-License-Identifier: Apache-2.0
+-->
+<config>
+    <!-- Keep IMS, IWLAN, and CNE services active in Doze/power-save for Wi-Fi Calling -->
+    <allow-in-power-save package="org.codeaurora.ims" />
+    <allow-in-power-save package="vendor.qti.iwlan" />
+    <allow-in-power-save package="com.qualcomm.qti.cne" />
+</config>
