@@ -510,3 +510,21 @@ firmware_directories /vendor/firmware_mnt/image/
 /sys/devices/platform/anti_flicker dc        0664 system system
 /sys/devices/platform/anti_flicker threshold 0664 system system
 /sys/devices/platform/anti_flicker status    0444 system system
+
+# Haptics LRA controller (AW8624 / DRV2624)
+/sys/devices/platform/soc/890000.i2c/i2c-1/1-005a ulevel         0664 system system
+/sys/devices/platform/soc/890000.i2c/i2c-1/1-005a gain           0664 system system
+/sys/devices/platform/soc/890000.i2c/i2c-1/1-005a ram_vbat_comp  0664 system system
+/sys/devices/platform/soc/890000.i2c/i2c-1/1-005a cont_num_brk   0664 system system
+/sys/devices/platform/soc/890000.i2c/i2c-1/1-005a cont_drv       0664 system system
+/sys/devices/platform/soc/890000.i2c/i2c-1/1-005a cali           0664 system system
+/sys/devices/platform/soc/890000.i2c/i2c-1/1-005a cali_save      0664 system system
+/sys/devices/platform/soc/890000.i2c/i2c-1/1-005a f0             0664 system system
+/sys/devices/platform/soc/890000.i2c/i2c-1/1-005a f0_save        0664 system system
+/sys/devices/platform/soc/890000.i2c/i2c-1/1-005a osc_save       0664 system system
+/sys/devices/platform/soc/890000.i2c/i2c-1/1-005a osc_cali       0664 system system
+/sys/devices/platform/soc/890000.i2c/i2c-1/1-005a cont           0444 system system
+/sys/devices/platform/soc/890000.i2c/i2c-1/1-005a vbat_monitor   0444 system system
+/sys/devices/platform/soc/890000.i2c/i2c-1/1-005a lra_resistance 0444 system system
+/sys/devices/platform/soc/890000.i2c/i2c-1/1-005a recover        0664 system system
+/sys/devices/platform/soc/890000.i2c/i2c-1/1-005a NAME           0444 system system

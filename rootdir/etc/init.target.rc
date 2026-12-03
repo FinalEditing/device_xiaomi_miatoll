@@ -169,11 +169,39 @@ on boot
     start rmt_storage
     start rfs_access
 
-    chmod 0666 sys/devices/platform/soc/890000.i2c/i2c-1/1-005a/cali
-    chmod 0666 sys/devices/platform/soc/890000.i2c/i2c-1/1-005a/cali_save
-    chmod 0666 sys/devices/platform/soc/890000.i2c/i2c-1/1-005a/f0_save
-    chmod 0666 sys/devices/platform/soc/890000.i2c/i2c-1/1-005a/osc_save
-    chmod 0666 sys/devices/platform/soc/890000.i2c/i2c-1/1-005a/osc_cali
+    # Haptics LRA controller (AW8624 / DRV2624 on qupv3_se4_i2c @ 0x5A)
+    chown system system /sys/devices/platform/soc/890000.i2c/i2c-1/1-005a/ulevel
+    chown system system /sys/devices/platform/soc/890000.i2c/i2c-1/1-005a/gain
+    chown system system /sys/devices/platform/soc/890000.i2c/i2c-1/1-005a/ram_vbat_comp
+    chown system system /sys/devices/platform/soc/890000.i2c/i2c-1/1-005a/cont_num_brk
+    chown system system /sys/devices/platform/soc/890000.i2c/i2c-1/1-005a/cont_drv
+    chown system system /sys/devices/platform/soc/890000.i2c/i2c-1/1-005a/cali
+    chown system system /sys/devices/platform/soc/890000.i2c/i2c-1/1-005a/cali_save
+    chown system system /sys/devices/platform/soc/890000.i2c/i2c-1/1-005a/f0
+    chown system system /sys/devices/platform/soc/890000.i2c/i2c-1/1-005a/f0_save
+    chown system system /sys/devices/platform/soc/890000.i2c/i2c-1/1-005a/osc_save
+    chown system system /sys/devices/platform/soc/890000.i2c/i2c-1/1-005a/osc_cali
+    chown system system /sys/devices/platform/soc/890000.i2c/i2c-1/1-005a/cont
+    chown system system /sys/devices/platform/soc/890000.i2c/i2c-1/1-005a/vbat_monitor
+    chown system system /sys/devices/platform/soc/890000.i2c/i2c-1/1-005a/lra_resistance
+    chown system system /sys/devices/platform/soc/890000.i2c/i2c-1/1-005a/recover
+    chown system system /sys/devices/platform/soc/890000.i2c/i2c-1/1-005a/NAME
+    chmod 0664 /sys/devices/platform/soc/890000.i2c/i2c-1/1-005a/ulevel
+    chmod 0664 /sys/devices/platform/soc/890000.i2c/i2c-1/1-005a/gain
+    chmod 0664 /sys/devices/platform/soc/890000.i2c/i2c-1/1-005a/ram_vbat_comp
+    chmod 0664 /sys/devices/platform/soc/890000.i2c/i2c-1/1-005a/cont_num_brk
+    chmod 0664 /sys/devices/platform/soc/890000.i2c/i2c-1/1-005a/cont_drv
+    chmod 0664 /sys/devices/platform/soc/890000.i2c/i2c-1/1-005a/cali
+    chmod 0664 /sys/devices/platform/soc/890000.i2c/i2c-1/1-005a/cali_save
+    chmod 0664 /sys/devices/platform/soc/890000.i2c/i2c-1/1-005a/f0
+    chmod 0664 /sys/devices/platform/soc/890000.i2c/i2c-1/1-005a/f0_save
+    chmod 0664 /sys/devices/platform/soc/890000.i2c/i2c-1/1-005a/osc_save
+    chmod 0664 /sys/devices/platform/soc/890000.i2c/i2c-1/1-005a/osc_cali
+    chmod 0444 /sys/devices/platform/soc/890000.i2c/i2c-1/1-005a/cont
+    chmod 0444 /sys/devices/platform/soc/890000.i2c/i2c-1/1-005a/vbat_monitor
+    chmod 0444 /sys/devices/platform/soc/890000.i2c/i2c-1/1-005a/lra_resistance
+    chmod 0664 /sys/devices/platform/soc/890000.i2c/i2c-1/1-005a/recover
+    chmod 0444 /sys/devices/platform/soc/890000.i2c/i2c-1/1-005a/NAME
 
 # access permissions for fingerprint
     chown system system /sys/bus/platform/devices/soc/soc:fpc1020/irq

@@ -7,6 +7,10 @@ allow system_app sysfs_anti_flicker:dir r_dir_perms;
 allow system_app sysfs_anti_flicker:file rw_file_perms;
 r_dir_file(system_app, vendor_sysfs_graphics)
 
+# Allow XiaomiParts (system_app) to control AW8624/DRV2624 LRA haptic nodes
+allow system_app sysfs_haptics:dir r_dir_perms;
+allow system_app sysfs_haptics:file rw_file_perms;
+
 # Allow Settings (system_app) to read real-time battery & charger telemetry across any kernel
 r_dir_file(system_app, vendor_sysfs_battery_supply)
 r_dir_file(system_app, vendor_sysfs_usb_supply)

@@ -18,3 +18,6 @@ type sysfs_anti_flicker, fs_type, sysfs_type;
 
 # Torch
 type sysfs_torch, fs_type, sysfs_type;
+
+# Haptics (AW8624 / DRV2624 LRA controller)
+type sysfs_haptics, fs_type, sysfs_type;

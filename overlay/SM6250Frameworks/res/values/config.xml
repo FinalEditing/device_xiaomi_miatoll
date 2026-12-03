@@ -591,4 +591,13 @@
     <integer name="config_fingerprintMaxTemplatesPerUser">25</integer>
     <integer name="config_faceMaxTemplatesPerUser">20</integer>
 
+    <!-- Miatoll LRA Vibration & Haptics Studio framework support -->
+    <bool name="config_keyboardVibrationSettingsSupported">true</bool>
+    <bool name="config_keyboardVibrationSettingsIntensitySupported">true</bool>
+    <string-array name="config_vibrationIntensityScaleFactors" translatable="false">
+        <item>0.45</item>
+        <item>0.75</item>
+        <item>1.0</item>
+    </string-array>
+
 </resources>

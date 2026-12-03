@@ -6,4 +6,7 @@
 <resources>
     <!-- Enable "Cool color temperature" toggle in Developer Options -->
     <bool name="config_enableColorTemperature">true</bool>
+
+    <!-- Miatoll LRA (AW8624/DRV2624) supports full amplitude & effect-strength scaling -->
+    <integer name="config_vibration_supported_intensity_levels">3</integer>
 </resources>
