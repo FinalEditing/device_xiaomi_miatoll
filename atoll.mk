@@ -33,6 +33,7 @@ PRODUCT_PACKAGES += \
     libqcompostprocbundle \
     libqcomvisualizer \
     libqcomvoiceprocessing \
+    libqti_vndfwk_detect.vendor \
     libvolumelistener \
     sound_trigger.primary.atoll:32 \
     tinymix
