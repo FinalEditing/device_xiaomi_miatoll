@@ -170,4 +170,166 @@
     <string name="display_resolution_path_mdp_long">تكوين عبر SurfaceFlinger ومعالج طبقات MDP (ضمن حد 2560px)</string>
     <string name="display_resolution_path_gpu_long">معالجة فائقة عبر GPU / VIG (يتجاوز عرض 2560px الأقصى للمزج الأحادي؛ استهلاك طاقة أعلى)</string>
     <string name="display_resolution_footer_note">تم التحقق من كل الدقات أعلاه لتتوافق تماماً مع شاشة 9:20 وحدود خلاط طبقات SM6250 SDE (2560 px) وسقف SurfaceFlinger البالغ 4096 px، مع تحجيم تلقائي لثقب الكاميرا وحواف الشاشة المنحنية (93 px).</string>
+
+    <!-- Vibration & Haptics Control Studio -->
+    <string name="haptics_title">التحكم المتقدم في الاهتزاز</string>
+    <string name="haptics_summary">ضبط دقيق لكل قناة اهتزاز على حدة وأنماط الرنين وأحداث النظام ومحرك LRA</string>
+    <string name="haptics_keywords">اهتزاز, الاهتزاز, موتور, محرك الاهتزاز, استجابة لمسية, قوة الاهتزاز, شدة الاهتزاز, كيبورد, رنين, إشعارات, منبه, معايرة, vibration, haptics, lra, aw8624, drv2624</string>
+    <string name="haptics_summary_off">الاهتزاز متوقف</string>
+    <string name="haptics_summary_active_hw_fmt">%1$s • المحرك %2$d%%</string>
+
+    <!-- QS Tile -->
+    <string name="haptics_tile_label">وضع الاهتزاز</string>
+    <string name="haptics_tile_muted">مكتوم</string>
+    <string name="haptics_tile_subtitle_fmt">%1$s • %2$d%%</string>
+
+    <!-- Hero & Test Lab -->
+    <string name="haptics_waveform_description">معاينة حية لموجة تذبذب محرك الاهتزاز الخطي</string>
+    <string name="haptics_hero_badge_active_fmt">%1$s • %2$s • القوة %3$d%%</string>
+    <string name="haptics_hero_badge_muted">%1$s • مكتوم</string>
+    <string name="haptics_hero_subtitle_continuous">التحكم المستمر لكل قناة + محرك الهاردوير LRA نشطان</string>
+    <string name="haptics_hero_subtitle_standard">التدرّج القياسي ذو 3 مستويات + محرك الهاردوير LRA نشطان</string>
+    <string name="haptics_test_lab_label">مختبر الاختبار اللمسي الفوري</string>
+    <string name="haptics_test_click">نقرة</string>
+    <string name="haptics_test_double">مزدوجة</string>
+    <string name="haptics_test_tick">تكة</string>
+    <string name="haptics_test_heavy">قوية</string>
+    <string name="haptics_test_ring">رنين</string>
+    <string name="haptics_test_notif">إشعار</string>
+    <string name="haptics_test_alarm">منبّه</string>
+    <string name="haptics_master_off_toast">قم بتفعيل الاهتزاز الرئيسي أولاً لاختبار المؤثرات</string>
+    <string name="haptics_f0_nominal">205.0 Hz</string>
+
+    <!-- Master & Profiles -->
+    <string name="haptics_master_title">استخدام الاهتزاز والاستجابة اللمسية</string>
+    <string name="haptics_category_profiles">الأوضاع الجاهزة</string>
+    <string name="haptics_profile_title">وضع الاهتزاز النشط</string>
+    <string name="haptics_profile_balanced">متوازن (افتراضي)</string>
+    <string name="haptics_profile_crisp">احترافي حاد (شبيه Pixel)</string>
+    <string name="haptics_profile_strong">قوي / للجيب</string>
+    <string name="haptics_profile_gentle">ناعم / هادئ للمكتب</string>
+    <string name="haptics_profile_minimal">توفير الطاقة / أساسي</string>
+    <string name="haptics_profile_custom">مخصص</string>
+
+    <!-- Per-Channel Intensities -->
+    <string name="haptics_category_channels">شدة الاهتزاز لكل قناة على حدة</string>
+    <string name="haptics_ring_title">المكالمات الواردة (الرنين)</string>
+    <string name="haptics_notification_title">الإشعارات والرسائل</string>
+    <string name="haptics_alarm_title">المنبّه والمؤقتات</string>
+    <string name="haptics_touch_title">استجابة اللمس والواجهة</string>
+    <string name="haptics_media_title">الوسائط والألعاب</string>
+    <string name="haptics_keyboard_title">اهتزاز لوحة المفاتيح</string>
+    <string name="haptics_hardware_title">أزرار وحساسات الجهاز</string>
+    <string name="haptics_gesture_title">إيماءات التنقل</string>
+
+    <string name="haptics_level_off">متوقف</string>
+    <string name="haptics_level_low">منخفض</string>
+    <string name="haptics_level_medium">متوسط</string>
+    <string name="haptics_level_high">عالٍ</string>
+    <string name="haptics_channel_pct_tier_fmt">%1$d%% (%2$s)</string>
+    <string name="haptics_channel_pct_boost_fmt">%1$d%% (تعزيز)</string>
+
+    <!-- Calls & Ringtone Patterns -->
+    <string name="haptics_category_calls">اهتزاز المكالمات وأنماط الرنين</string>
+    <string name="haptics_ringtone_pattern_title">نمط اهتزاز الرنين</string>
+    <string name="haptics_pattern_default">افتراضي (قياسي)</string>
+    <string name="haptics_pattern_dzzz_da">طويل ثم قصير (dzzz-da)</string>
+    <string name="haptics_pattern_mm_mm_mm">ثلاث نبضات (mm-mm-mm)</string>
+    <string name="haptics_pattern_da_da_dzzz">قصيرتان ثم طويل (da-da-dzzz)</string>
+    <string name="haptics_pattern_da_dzzz_da">نبض القلب (da-dzzz-da)</string>
+    <string name="haptics_pattern_custom">نمط مخصص</string>
+    <string name="haptics_custom_pulse_1_title">مدة النبضة الأولى (مخصص)</string>
+    <string name="haptics_custom_pulse_2_title">مدة النبضة الثانية (مخصص)</string>
+    <string name="haptics_custom_pulse_3_title">مدة النبضة الثالثة (مخصص)</string>
+    <string name="haptics_ms_fmt">%1$d مللي ثانية</string>
+    <string name="haptics_test_custom_pattern_title">اختبار النمط المخصص</string>
+    <string name="haptics_test_custom_pattern_summary">تجربة إيقاع النبضات الثلاث التي قمت بضبطها فوراً</string>
+    <string name="haptics_ramping_ringer_title">الاهتزاز أولاً ثم تصاعد الرنين تدريجياً</string>
+    <string name="haptics_ramping_ringer_summary">بدء المكالمة الواردة بالاهتزاز ثم رفع صوت النغمة تدريجياً</string>
+    <string name="haptics_call_connect_title">الاهتزاز عند الرد على المكالمة</string>
+    <string name="haptics_call_connect_summary">نبضة خفيفة فور رد الطرف الآخر على مكالمتك الصادرة</string>
+    <string name="haptics_call_waiting_title">الاهتزاز عند انتظار المكالمات</string>
+    <string name="haptics_call_waiting_summary">تنبيه لمسي لطيف عند ورود مكالمة أخرى أثناء التحدث</string>
+    <string name="haptics_call_disconnect_title">الاهتزاز عند إنهاء المكالمة</string>
+    <string name="haptics_call_disconnect_summary">نبضة قصيرة عند إغلاق أو انقطاع المكالمة</string>
+
+    <!-- System Events -->
+    <string name="haptics_category_events">أحداث النظام والتنبيهات التفصيلية</string>
+    <string name="haptics_fp_success_title">نجاح فتح القفل بالبصمة</string>
+    <string name="haptics_fp_success_summary">الاهتزاز عند مطابقة بصمة الإصبع بنجاح</string>
+    <string name="haptics_fp_error_title">فشل التعرف على البصمة</string>
+    <string name="haptics_fp_error_summary">الاهتزاز عند عدم التعرف على بصمة الإصبع</string>
+    <string name="haptics_back_gesture_title">اهتزاز إيماءة الرجوع</string>
+    <string name="haptics_back_gesture_summary">تكة لمسية عند السحب من حافة الشاشة للرجوع</string>
+    <string name="haptics_volume_slider_title">اهتزاز شريط الصوت</string>
+    <string name="haptics_volume_slider_summary">استجابة لمسية دقيقة أثناء تحريك أشرطة مستوى الصوت</string>
+    <string name="haptics_charging_title">الاهتزاز عند توصيل الشاحن</string>
+    <string name="haptics_charging_summary">نبضة تأكيد فور توصيل كابل الشحن</string>
+    <string name="haptics_doze_tap_title">اهتزاز النقرة الواحدة بالشاشة الخاملة</string>
+    <string name="haptics_doze_tap_summary">الاهتزاز عند النقر مرة واحدة على شاشة العرض المحيطة</string>
+    <string name="haptics_doze_double_tap_title">اهتزاز النقرة المزدوجة للإيقاظ</string>
+    <string name="haptics_doze_double_tap_summary">الاهتزاز عند النقر المزدوج لإيقاظ الشاشة</string>
+    <string name="haptics_doze_pickup_title">اهتزاز رفع الهاتف</string>
+    <string name="haptics_doze_pickup_summary">الاهتزاز الخفيف عند رفع الهاتف لعرض الإشعارات</string>
+    <string name="haptics_input_devices_title">اهتزاز وحدات التحكم الخارجية</string>
+    <string name="haptics_input_devices_summary">توجيه الاهتزازات المدعومة إلى أذرع الألعاب وأجهزة الإدخال المتصلة</string>
+    <string name="haptics_vibrate_icon_title">إظهار أيقونة الاهتزاز بشريط الحالة</string>
+    <string name="haptics_vibrate_icon_summary">عرض رمز وضع الاهتزاز في شريط الحالة العلوي</string>
+
+    <!-- LRA Hardware Motor Engine -->
+    <string name="haptics_category_hardware">محرك الهاردوير الخطي (LRA Motor)</string>
+    <string name="haptics_motor_master_title">القوة الرئيسية للمحرك</string>
+    <string name="haptics_motor_master_summary_fmt">%1$d%% (سجل ulevel %2$d / %3$d — يضبط جميع النقرات والموجات)</string>
+    <string name="haptics_waveform_drive_title">تعزيز دفع الموجات</string>
+    <string name="haptics_waveform_drive_summary_fmt">%1$d%% (سجل gain 0x%2$02X — نطاق آمن لرفع قوة الرنين والتنبيهات)</string>
+    <string name="haptics_active_brake_title">حدة الكبح النشط (Active Braking)</string>
+    <string name="haptics_brake_soft">ناعم / رنيني</string>
+    <string name="haptics_brake_balanced">متوازن</string>
+    <string name="haptics_brake_crisp">حاد فائق الدقة</string>
+    <string name="haptics_brake_summary_fmt">%1$d دورات كبح (%2$s)</string>
+    <string name="haptics_vbat_comp_title">تعويض جهد البطارية</string>
+    <string name="haptics_vbat_comp_summary">الحفاظ على ثبات قوة وحدة الاهتزاز حتى مع انخفاض شحن البطارية</string>
+    <string name="haptics_cont_drv_lvl_title">مستوى الدفع المستمر</string>
+    <string name="haptics_cont_drv_ov_title">حد الدفع الفائق (Overdrive Clamp)</string>
+    <string name="haptics_cont_drv_val_fmt">قيمة السجل %1$d / 127</string>
+    <string name="haptics_apply_on_boot_title">تطبيق ضبط الهاردوير عند الإقلاع</string>
+    <string name="haptics_apply_on_boot_summary">استعادة إعدادات محرك LRA ومعاملات القنوات تلقائياً عند تشغيل الهاتف</string>
+
+    <!-- Calibration & Diagnostics -->
+    <string name="haptics_category_diagnostics">المعايرة وتشخيصات المحرك</string>
+    <string name="haptics_cali_f0_title">معايرة التردد الرنيني التلقائية (F0)</string>
+    <string name="haptics_cali_f0_summary">ضبط تردد الرنين الميكانيكي بدقة لتكون النقرات في أعلى كفاءة وحدة</string>
+    <string name="haptics_cali_f0_confirm_msg">ضع الهاتف مسطحاً على سطح ثابت لمدة ثانيتين أثناء قيام محرك LRA بمعايرة تردد الرنين الدقيق.</string>
+    <string name="haptics_cali_start">بدء المعايرة</string>
+    <string name="haptics_cali_running">جاري معايرة هاردوير المحرك…</string>
+    <string name="haptics_cali_f0_done_fmt">تمت معايرة التردد F0: %1$s Hz</string>
+    <string name="haptics_cali_done_generic">اكتملت المعايرة التلقائية بنجاح</string>
+    <string name="haptics_cali_failed">تعذّر إتمام المعايرة أو القراءة</string>
+    <string name="haptics_cali_osc_title">معايرة المذبذب الداخلي</string>
+    <string name="haptics_cali_osc_summary">موازنة ساعة الشريحة الداخلية باستخدام موجة معايرة RTP</string>
+    <string name="haptics_cali_osc_done_fmt">تم حفظ معايرة المذبذب: %1$s</string>
+    <string name="haptics_measure_resistance_title">فحص مقاومة ملف المحرك</string>
+    <string name="haptics_measure_resistance_summary">قياس المقاومة الكهربائية لملف محرك LRA عند الطلب</string>
+    <string name="haptics_diag_measuring">جاري قياس مقاومة ملف المحرك…</string>
+    <string name="haptics_diag_coil_result_fmt">مقاومة الملف: %1$s أوم (%2$d ملي أوم)</string>
+
+    <string name="haptics_telemetry_title">بيانات الهاردوير والنظام الحية</string>
+    <string name="haptics_chip_aw8624">Awinic AW8624 LRA</string>
+    <string name="haptics_chip_drv2624">TI DRV2624 LRA</string>
+    <string name="haptics_chip_generic">مشغل اهتزاز HAL قياسي</string>
+    <string name="haptics_bridge_active">التدرّج المستمر نشط</string>
+    <string name="haptics_bridge_fallback">وضع 3 مستويات قياسي</string>
+    <string name="haptics_diag_f0_fmt">التردد F0: %1$s Hz</string>
+    <string name="haptics_diag_vbat_fmt">جهد البطارية: %1$d mV</string>
+    <string name="haptics_diag_coil_fmt">المقاومة: %1$s Ω</string>
+    <string name="haptics_diag_recover_fmt">مرات الاسترداد: %1$d</string>
+    <string name="haptics_hal_amp">تحكم السعة HAL</string>
+    <string name="haptics_hal_effects">مؤثرات جاهزة</string>
+
+    <!-- Reset & Footer -->
+    <string name="haptics_reset_title">إعادة الضبط الافتراضي</string>
+    <string name="haptics_reset_message">هل تريد إعادة جميع قنوات الاهتزاز وأنماط الرنين وأحداث النظام وإعدادات محرك LRA إلى القيم الافتراضية؟</string>
+    <string name="haptics_reset_confirm">إعادة الضبط</string>
+    <string name="haptics_reset_done">تمت استعادة جميع إعدادات الاهتزاز إلى الوضع الافتراضي</string>
+    <string name="haptics_footer_note">تُطبّق هذه الإعدادات بشكل شامل على مستوى النظام بالكامل عبر VibratorManagerService (مع تدرّج مستمر لكل قناة عبر IVibratorControlService) وإعدادات النظام ومتحكم محرك LRA الفعلي على ناقل I2C 0x5A، مع مزامنة كاملة مع شاشة الاهتزاز الأصلية وحفظ دائم بعد إعادة التشغيل.</string>
 </resources>

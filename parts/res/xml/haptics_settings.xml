@@ -1,0 +1,361 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     SPDX-FileCopyrightText: The LineageOS Project
+     SPDX-License-Identifier: Apache-2.0
+-->
+<PreferenceScreen xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:key="haptics_settings_screen"
+    android:title="@string/haptics_title">
+
+    <!-- Interactive LRA Waveform Visualizer & Live Tactile Test Lab -->
+    <com.android.settingslib.widget.LayoutPreference
+        android:key="haptics_hero"
+        android:layout="@layout/haptics_studio_hero"
+        android:selectable="false" />
+
+    <!-- Master Vibration Switch -->
+    <com.android.settingslib.widget.MainSwitchPreference
+        android:key="haptics_master"
+        android:persistent="false"
+        android:title="@string/haptics_master_title" />
+
+    <!-- Curated Profiles -->
+    <PreferenceCategory
+        android:key="haptics_category_profiles"
+        android:title="@string/haptics_category_profiles">
+
+        <ListPreference
+            android:key="haptics_profile"
+            android:persistent="false"
+            android:title="@string/haptics_profile_title"
+            android:entries="@array/haptics_profile_entries"
+            android:entryValues="@array/haptics_profile_values"
+            android:summary="%s" />
+    </PreferenceCategory>
+
+    <!-- Per-Channel Precision Intensity Controls (Continuous 0-150% + Independent Tiers) -->
+    <PreferenceCategory
+        android:key="haptics_category_channels"
+        android:title="@string/haptics_category_channels">
+
+        <com.android.settingslib.widget.SliderPreference
+            android:key="haptics_ring"
+            android:persistent="false"
+            android:title="@string/haptics_ring_title"
+            android:max="150"
+            app:min="0"
+            app:seekBarIncrement="1"
+            app:showSeekBarValue="true"
+            app:updatesContinuously="true" />
+
+        <com.android.settingslib.widget.SliderPreference
+            android:key="haptics_notification"
+            android:persistent="false"
+            android:title="@string/haptics_notification_title"
+            android:max="150"
+            app:min="0"
+            app:seekBarIncrement="1"
+            app:showSeekBarValue="true"
+            app:updatesContinuously="true" />
+
+        <com.android.settingslib.widget.SliderPreference
+            android:key="haptics_alarm"
+            android:persistent="false"
+            android:title="@string/haptics_alarm_title"
+            android:max="150"
+            app:min="0"
+            app:seekBarIncrement="1"
+            app:showSeekBarValue="true"
+            app:updatesContinuously="true" />
+
+        <com.android.settingslib.widget.SliderPreference
+            android:key="haptics_touch"
+            android:persistent="false"
+            android:title="@string/haptics_touch_title"
+            android:max="150"
+            app:min="0"
+            app:seekBarIncrement="1"
+            app:showSeekBarValue="true"
+            app:updatesContinuously="true" />
+
+        <com.android.settingslib.widget.SliderPreference
+            android:key="haptics_media"
+            android:persistent="false"
+            android:title="@string/haptics_media_title"
+            android:max="150"
+            app:min="0"
+            app:seekBarIncrement="1"
+            app:showSeekBarValue="true"
+            app:updatesContinuously="true" />
+
+        <com.android.settingslib.widget.SliderPreference
+            android:key="haptics_keyboard"
+            android:persistent="false"
+            android:title="@string/haptics_keyboard_title"
+            android:max="3"
+            app:min="0"
+            app:seekBarIncrement="1" />
+
+        <com.android.settingslib.widget.SliderPreference
+            android:key="haptics_hardware"
+            android:persistent="false"
+            android:title="@string/haptics_hardware_title"
+            android:max="3"
+            app:min="0"
+            app:seekBarIncrement="1" />
+
+        <com.android.settingslib.widget.SliderPreference
+            android:key="haptics_gesture"
+            android:persistent="false"
+            android:title="@string/haptics_gesture_title"
+            android:max="3"
+            app:min="0"
+            app:seekBarIncrement="1" />
+    </PreferenceCategory>
+
+    <!-- Calls & Ringtone Vibration Studio -->
+    <PreferenceCategory
+        android:key="haptics_category_calls"
+        android:title="@string/haptics_category_calls">
+
+        <ListPreference
+            android:key="haptics_ringtone_pattern"
+            android:persistent="false"
+            android:title="@string/haptics_ringtone_pattern_title"
+            android:entries="@array/haptics_ringtone_pattern_entries"
+            android:entryValues="@array/haptics_ringtone_pattern_values"
+            android:summary="%s" />
+
+        <com.android.settingslib.widget.SliderPreference
+            android:key="haptics_custom_pulse_1"
+            android:persistent="false"
+            android:title="@string/haptics_custom_pulse_1_title"
+            android:max="1000"
+            app:min="0"
+            app:seekBarIncrement="50"
+            app:showSeekBarValue="true"
+            app:updatesContinuously="true" />
+
+        <com.android.settingslib.widget.SliderPreference
+            android:key="haptics_custom_pulse_2"
+            android:persistent="false"
+            android:title="@string/haptics_custom_pulse_2_title"
+            android:max="1000"
+            app:min="0"
+            app:seekBarIncrement="50"
+            app:showSeekBarValue="true"
+            app:updatesContinuously="true" />
+
+        <com.android.settingslib.widget.SliderPreference
+            android:key="haptics_custom_pulse_3"
+            android:persistent="false"
+            android:title="@string/haptics_custom_pulse_3_title"
+            android:max="1000"
+            app:min="0"
+            app:seekBarIncrement="50"
+            app:showSeekBarValue="true"
+            app:updatesContinuously="true" />
+
+        <Preference
+            android:key="haptics_test_custom_pattern"
+            android:persistent="false"
+            android:title="@string/haptics_test_custom_pattern_title"
+            android:summary="@string/haptics_test_custom_pattern_summary" />
+
+        <SwitchPreferenceCompat
+            android:key="haptics_ramping_ringer"
+            android:persistent="false"
+            android:title="@string/haptics_ramping_ringer_title"
+            android:summary="@string/haptics_ramping_ringer_summary" />
+
+        <SwitchPreferenceCompat
+            android:key="haptics_call_connect"
+            android:persistent="false"
+            android:title="@string/haptics_call_connect_title"
+            android:summary="@string/haptics_call_connect_summary" />
+
+        <SwitchPreferenceCompat
+            android:key="haptics_call_waiting"
+            android:persistent="false"
+            android:title="@string/haptics_call_waiting_title"
+            android:summary="@string/haptics_call_waiting_summary" />
+
+        <SwitchPreferenceCompat
+            android:key="haptics_call_disconnect"
+            android:persistent="false"
+            android:title="@string/haptics_call_disconnect_title"
+            android:summary="@string/haptics_call_disconnect_summary" />
+    </PreferenceCategory>
+
+    <!-- System Events & Granular Feedback -->
+    <PreferenceCategory
+        android:key="haptics_category_events"
+        android:title="@string/haptics_category_events">
+
+        <SwitchPreferenceCompat
+            android:key="haptics_fp_success"
+            android:persistent="false"
+            android:title="@string/haptics_fp_success_title"
+            android:summary="@string/haptics_fp_success_summary" />
+
+        <SwitchPreferenceCompat
+            android:key="haptics_fp_error"
+            android:persistent="false"
+            android:title="@string/haptics_fp_error_title"
+            android:summary="@string/haptics_fp_error_summary" />
+
+        <SwitchPreferenceCompat
+            android:key="haptics_back_gesture"
+            android:persistent="false"
+            android:title="@string/haptics_back_gesture_title"
+            android:summary="@string/haptics_back_gesture_summary" />
+
+        <SwitchPreferenceCompat
+            android:key="haptics_volume_slider"
+            android:persistent="false"
+            android:title="@string/haptics_volume_slider_title"
+            android:summary="@string/haptics_volume_slider_summary" />
+
+        <SwitchPreferenceCompat
+            android:key="haptics_charging"
+            android:persistent="false"
+            android:title="@string/haptics_charging_title"
+            android:summary="@string/haptics_charging_summary" />
+
+        <SwitchPreferenceCompat
+            android:key="haptics_doze_tap"
+            android:persistent="false"
+            android:title="@string/haptics_doze_tap_title"
+            android:summary="@string/haptics_doze_tap_summary" />
+
+        <SwitchPreferenceCompat
+            android:key="haptics_doze_double_tap"
+            android:persistent="false"
+            android:title="@string/haptics_doze_double_tap_title"
+            android:summary="@string/haptics_doze_double_tap_summary" />
+
+        <SwitchPreferenceCompat
+            android:key="haptics_doze_pickup"
+            android:persistent="false"
+            android:title="@string/haptics_doze_pickup_title"
+            android:summary="@string/haptics_doze_pickup_summary" />
+
+        <SwitchPreferenceCompat
+            android:key="haptics_input_devices"
+            android:persistent="false"
+            android:title="@string/haptics_input_devices_title"
+            android:summary="@string/haptics_input_devices_summary" />
+
+        <SwitchPreferenceCompat
+            android:key="haptics_vibrate_icon"
+            android:persistent="false"
+            android:title="@string/haptics_vibrate_icon_title"
+            android:summary="@string/haptics_vibrate_icon_summary" />
+    </PreferenceCategory>
+
+    <!-- LRA Hardware Motor Engine (Dynamically Probed AW8624 / DRV2624) -->
+    <PreferenceCategory
+        android:key="haptics_category_hardware"
+        android:title="@string/haptics_category_hardware">
+
+        <com.android.settingslib.widget.SliderPreference
+            android:key="haptics_motor_master"
+            android:persistent="false"
+            android:title="@string/haptics_motor_master_title"
+            android:max="100"
+            app:min="10"
+            app:seekBarIncrement="1"
+            app:showSeekBarValue="true"
+            app:updatesContinuously="true" />
+
+        <com.android.settingslib.widget.SliderPreference
+            android:key="haptics_waveform_drive"
+            android:persistent="false"
+            android:title="@string/haptics_waveform_drive_title"
+            android:max="200"
+            app:min="25"
+            app:seekBarIncrement="5"
+            app:showSeekBarValue="true"
+            app:updatesContinuously="true" />
+
+        <com.android.settingslib.widget.SliderPreference
+            android:key="haptics_active_brake"
+            android:persistent="false"
+            android:title="@string/haptics_active_brake_title"
+            android:max="7"
+            app:min="0"
+            app:seekBarIncrement="1"
+            app:showSeekBarValue="true"
+            app:updatesContinuously="true" />
+
+        <SwitchPreferenceCompat
+            android:key="haptics_vbat_comp"
+            android:persistent="false"
+            android:title="@string/haptics_vbat_comp_title"
+            android:summary="@string/haptics_vbat_comp_summary" />
+
+        <com.android.settingslib.widget.SliderPreference
+            android:key="haptics_cont_drv_lvl"
+            android:persistent="false"
+            android:title="@string/haptics_cont_drv_lvl_title"
+            android:max="127"
+            app:min="40"
+            app:seekBarIncrement="1"
+            app:showSeekBarValue="true"
+            app:updatesContinuously="true" />
+
+        <com.android.settingslib.widget.SliderPreference
+            android:key="haptics_cont_drv_ov"
+            android:persistent="false"
+            android:title="@string/haptics_cont_drv_ov_title"
+            android:max="127"
+            app:min="40"
+            app:seekBarIncrement="1"
+            app:showSeekBarValue="true"
+            app:updatesContinuously="true" />
+
+        <SwitchPreferenceCompat
+            android:key="haptics_apply_on_boot"
+            android:persistent="false"
+            android:title="@string/haptics_apply_on_boot_title"
+            android:summary="@string/haptics_apply_on_boot_summary" />
+    </PreferenceCategory>
+
+    <!-- Calibration & Live Motor Diagnostics -->
+    <PreferenceCategory
+        android:key="haptics_category_diagnostics"
+        android:title="@string/haptics_category_diagnostics">
+
+        <Preference
+            android:key="haptics_cali_f0"
+            android:persistent="false"
+            android:title="@string/haptics_cali_f0_title"
+            android:summary="@string/haptics_cali_f0_summary" />
+
+        <Preference
+            android:key="haptics_cali_osc"
+            android:persistent="false"
+            android:title="@string/haptics_cali_osc_title"
+            android:summary="@string/haptics_cali_osc_summary" />
+
+        <Preference
+            android:key="haptics_measure_resistance"
+            android:persistent="false"
+            android:title="@string/haptics_measure_resistance_title"
+            android:summary="@string/haptics_measure_resistance_summary" />
+
+        <Preference
+            android:key="haptics_telemetry"
+            android:persistent="false"
+            android:selectable="false"
+            android:title="@string/haptics_telemetry_title" />
+    </PreferenceCategory>
+
+    <!-- Footer -->
+    <com.android.settingslib.widget.FooterPreference
+        android:key="haptics_footer"
+        android:selectable="false"
+        android:title="@string/haptics_footer_note" />
+
+</PreferenceScreen>

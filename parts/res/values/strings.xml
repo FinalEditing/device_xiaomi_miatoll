@@ -170,4 +170,166 @@
     <string name="display_resolution_path_mdp_long">SurfaceFlinger + MDP hardware layer composer (within 2560px mixer)</string>
     <string name="display_resolution_path_gpu_long">GPU / VIG supersampled buffer (exceeds 2560px LM width; higher power)</string>
     <string name="display_resolution_footer_note">All listed presets are validated against miatoll\'s physical 9:20 DSI panel timings, SM6250 SDE layer mixer bounds (2560 px), and SurfaceFlinger\'s 4096 px virtual display ceiling. Punch-hole cutouts and 93 px rounded corners scale proportionally across every mode.</string>
+
+    <!-- Vibration & Haptics Control Studio -->
+    <string name="haptics_title">Vibration &amp; haptics control</string>
+    <string name="haptics_summary">Fine-tune every vibration channel, ringtone pattern, system event, and LRA motor hardware</string>
+    <string name="haptics_keywords">vibration, haptics, motor, lra, aw8624, drv2624, intensity, strength, touch, ringtone, notification, alarm, keyboard, brake, calibration, f0, vibrate</string>
+    <string name="haptics_summary_off">Vibration off</string>
+    <string name="haptics_summary_active_hw_fmt">%1$s • Motor %2$d%%</string>
+
+    <!-- QS Tile -->
+    <string name="haptics_tile_label">Vibration profile</string>
+    <string name="haptics_tile_muted">Muted</string>
+    <string name="haptics_tile_subtitle_fmt">%1$s • %2$d%%</string>
+
+    <!-- Hero & Test Lab -->
+    <string name="haptics_waveform_description">Live damped LRA vibration waveform preview</string>
+    <string name="haptics_hero_badge_active_fmt">%1$s • %2$s • Master %3$d%%</string>
+    <string name="haptics_hero_badge_muted">%1$s • Muted</string>
+    <string name="haptics_hero_subtitle_continuous">Continuous per-channel scaling + LRA hardware engine active</string>
+    <string name="haptics_hero_subtitle_standard">System 3-tier scaling + LRA hardware engine active</string>
+    <string name="haptics_test_lab_label">Interactive tactile test lab</string>
+    <string name="haptics_test_click">Click</string>
+    <string name="haptics_test_double">Double</string>
+    <string name="haptics_test_tick">Tick</string>
+    <string name="haptics_test_heavy">Heavy</string>
+    <string name="haptics_test_ring">Ring</string>
+    <string name="haptics_test_notif">Notif</string>
+    <string name="haptics_test_alarm">Alarm</string>
+    <string name="haptics_master_off_toast">Enable master vibration first to test effects</string>
+    <string name="haptics_f0_nominal">205.0 Hz</string>
+
+    <!-- Master & Profiles -->
+    <string name="haptics_master_title">Use vibration &amp; haptics</string>
+    <string name="haptics_category_profiles">Haptic profiles</string>
+    <string name="haptics_profile_title">Active profile</string>
+    <string name="haptics_profile_balanced">Balanced (Stock)</string>
+    <string name="haptics_profile_crisp">Flagship Crisp</string>
+    <string name="haptics_profile_strong">Strong / Pocket</string>
+    <string name="haptics_profile_gentle">Gentle / Quiet Desk</string>
+    <string name="haptics_profile_minimal">Battery Saver / Minimal</string>
+    <string name="haptics_profile_custom">Custom</string>
+
+    <!-- Per-Channel Intensities -->
+    <string name="haptics_category_channels">Per-channel vibration intensity</string>
+    <string name="haptics_ring_title">Incoming calls (Ringtone)</string>
+    <string name="haptics_notification_title">Notifications &amp; messages</string>
+    <string name="haptics_alarm_title">Alarms &amp; timers</string>
+    <string name="haptics_touch_title">Touch &amp; UI feedback</string>
+    <string name="haptics_media_title">Media &amp; games</string>
+    <string name="haptics_keyboard_title">Keyboard typing haptics</string>
+    <string name="haptics_hardware_title">Hardware &amp; sensor feedback</string>
+    <string name="haptics_gesture_title">Navigation gestures</string>
+
+    <string name="haptics_level_off">Off</string>
+    <string name="haptics_level_low">Low</string>
+    <string name="haptics_level_medium">Medium</string>
+    <string name="haptics_level_high">High</string>
+    <string name="haptics_channel_pct_tier_fmt">%1$d%% (%2$s)</string>
+    <string name="haptics_channel_pct_boost_fmt">%1$d%% (Boost)</string>
+
+    <!-- Calls & Ringtone Patterns -->
+    <string name="haptics_category_calls">Calls &amp; ringtone vibration</string>
+    <string name="haptics_ringtone_pattern_title">Ringtone vibration pattern</string>
+    <string name="haptics_pattern_default">Default (Standard)</string>
+    <string name="haptics_pattern_dzzz_da">dzzz-da (Long-short)</string>
+    <string name="haptics_pattern_mm_mm_mm">mm-mm-mm (Triple pulse)</string>
+    <string name="haptics_pattern_da_da_dzzz">da-da-dzzz (Double-long)</string>
+    <string name="haptics_pattern_da_dzzz_da">da-dzzz-da (Heartbeat)</string>
+    <string name="haptics_pattern_custom">Custom pattern</string>
+    <string name="haptics_custom_pulse_1_title">Custom pulse 1 duration</string>
+    <string name="haptics_custom_pulse_2_title">Custom pulse 2 duration</string>
+    <string name="haptics_custom_pulse_3_title">Custom pulse 3 duration</string>
+    <string name="haptics_ms_fmt">%1$d ms</string>
+    <string name="haptics_test_custom_pattern_title">Test custom pattern</string>
+    <string name="haptics_test_custom_pattern_summary">Feel your configured 3-pulse ringtone waveform</string>
+    <string name="haptics_ramping_ringer_title">Vibrate first then ring gradually</string>
+    <string name="haptics_ramping_ringer_summary">Start incoming calls with vibration before gradually raising ringtone volume</string>
+    <string name="haptics_call_connect_title">Vibrate on answer</string>
+    <string name="haptics_call_connect_summary">Short haptic pulse when an outgoing call is answered</string>
+    <string name="haptics_call_waiting_title">Vibrate on call waiting</string>
+    <string name="haptics_call_waiting_summary">Pulse gently when another call arrives during an active call</string>
+    <string name="haptics_call_disconnect_title">Vibrate on hang up</string>
+    <string name="haptics_call_disconnect_summary">Short pulse when a call ends or drops</string>
+
+    <!-- System Events -->
+    <string name="haptics_category_events">System events &amp; granular haptics</string>
+    <string name="haptics_fp_success_title">Fingerprint unlock success</string>
+    <string name="haptics_fp_success_summary">Vibrate when fingerprint authentication succeeds</string>
+    <string name="haptics_fp_error_title">Fingerprint unlock error</string>
+    <string name="haptics_fp_error_summary">Vibrate when a fingerprint scan is not recognized</string>
+    <string name="haptics_back_gesture_title">Back edge gesture haptic</string>
+    <string name="haptics_back_gesture_summary">Tactile tick when triggering the edge back swipe</string>
+    <string name="haptics_volume_slider_title">Volume slider haptics</string>
+    <string name="haptics_volume_slider_summary">Tactile feedback while adjusting volume sliders</string>
+    <string name="haptics_charging_title">Charging connected vibration</string>
+    <string name="haptics_charging_summary">Vibrate when plugging in a charger</string>
+    <string name="haptics_doze_tap_title">Ambient single-tap haptic</string>
+    <string name="haptics_doze_tap_summary">Vibrate when single-tapping the ambient screen</string>
+    <string name="haptics_doze_double_tap_title">Ambient double-tap haptic</string>
+    <string name="haptics_doze_double_tap_summary">Vibrate when double-tapping to wake the screen</string>
+    <string name="haptics_doze_pickup_title">Pick-up wake haptic</string>
+    <string name="haptics_doze_pickup_summary">Vibrate when picking up the device to check ambient display</string>
+    <string name="haptics_input_devices_title">Vibrate external controllers</string>
+    <string name="haptics_input_devices_summary">Route supported vibrations to connected gamepads and input devices</string>
+    <string name="haptics_vibrate_icon_title">Status bar vibrate icon</string>
+    <string name="haptics_vibrate_icon_summary">Show vibrate mode indicator icon in the status bar</string>
+
+    <!-- LRA Hardware Motor Engine -->
+    <string name="haptics_category_hardware">LRA hardware motor engine</string>
+    <string name="haptics_motor_master_title">Master motor strength</string>
+    <string name="haptics_motor_master_summary_fmt">%1$d%% (Hardware ulevel %2$d / %3$d — scales all clicks &amp; waveforms)</string>
+    <string name="haptics_waveform_drive_title">Waveform drive boost</string>
+    <string name="haptics_waveform_drive_summary_fmt">%1$d%% (IC gain 0x%2$02X — safe rated headroom for calls &amp; alerts)</string>
+    <string name="haptics_active_brake_title">Active LRA braking crispness</string>
+    <string name="haptics_brake_soft">Soft / Resonant</string>
+    <string name="haptics_brake_balanced">Balanced</string>
+    <string name="haptics_brake_crisp">Ultra-Crisp Snap</string>
+    <string name="haptics_brake_summary_fmt">%1$d cycles (%2$s)</string>
+    <string name="haptics_vbat_comp_title">Battery voltage compensation</string>
+    <string name="haptics_vbat_comp_summary">Keep vibration crispness consistent even when battery voltage drops</string>
+    <string name="haptics_cont_drv_lvl_title">Continuous drive level</string>
+    <string name="haptics_cont_drv_ov_title">Continuous overdrive clamp</string>
+    <string name="haptics_cont_drv_val_fmt">Register level %1$d / 127</string>
+    <string name="haptics_apply_on_boot_title">Apply hardware tuning on boot</string>
+    <string name="haptics_apply_on_boot_summary">Restore saved LRA motor settings and per-channel scales automatically on startup</string>
+
+    <!-- Calibration & Diagnostics -->
+    <string name="haptics_category_diagnostics">Calibration &amp; motor diagnostics</string>
+    <string name="haptics_cali_f0_title">Auto-calibrate LRA resonant frequency (F0)</string>
+    <string name="haptics_cali_f0_summary">Run hardware F0 auto-tuning so clicks hit exact mechanical resonance</string>
+    <string name="haptics_cali_f0_confirm_msg">Place the phone flat on a stable surface for 2 seconds while the LRA motor calibrates its exact resonant frequency.</string>
+    <string name="haptics_cali_start">Calibrate now</string>
+    <string name="haptics_cali_running">Calibrating LRA hardware…</string>
+    <string name="haptics_cali_f0_done_fmt">Calibrated F0: %1$s Hz</string>
+    <string name="haptics_cali_done_generic">Hardware auto-calibration completed</string>
+    <string name="haptics_cali_failed">Calibration or diagnostic read failed</string>
+    <string name="haptics_cali_osc_title">Oscillator trim calibration</string>
+    <string name="haptics_cali_osc_summary">Trim internal IC clock using RTP calibration waveform</string>
+    <string name="haptics_cali_osc_done_fmt">Oscillator trim saved: %1$s</string>
+    <string name="haptics_measure_resistance_title">Measure LRA coil resistance</string>
+    <string name="haptics_measure_resistance_summary">Run an on-demand electrical impedance check on the actuator coil</string>
+    <string name="haptics_diag_measuring">Measuring LRA coil impedance…</string>
+    <string name="haptics_diag_coil_result_fmt">Coil impedance: %1$s Ω (%2$d mΩ)</string>
+
+    <string name="haptics_telemetry_title">Hardware &amp; framework telemetry</string>
+    <string name="haptics_chip_aw8624">Awinic AW8624 LRA</string>
+    <string name="haptics_chip_drv2624">TI DRV2624 LRA</string>
+    <string name="haptics_chip_generic">Standard Vibrator HAL</string>
+    <string name="haptics_bridge_active">Continuous Scaling Active</string>
+    <string name="haptics_bridge_fallback">Standard 3-Tier Mode</string>
+    <string name="haptics_diag_f0_fmt">F0: %1$s Hz</string>
+    <string name="haptics_diag_vbat_fmt">VBAT: %1$d mV</string>
+    <string name="haptics_diag_coil_fmt">Coil: %1$s Ω</string>
+    <string name="haptics_diag_recover_fmt">Recoveries: %1$d</string>
+    <string name="haptics_hal_amp">Amplitude HAL</string>
+    <string name="haptics_hal_effects">Prebaked Effects</string>
+
+    <!-- Reset & Footer -->
+    <string name="haptics_reset_title">Reset to defaults</string>
+    <string name="haptics_reset_message">Restore all vibration channels, ringtone patterns, event toggles, and LRA motor hardware parameters to stock defaults?</string>
+    <string name="haptics_reset_confirm">Reset</string>
+    <string name="haptics_reset_done">All vibration &amp; haptics settings restored to defaults</string>
+    <string name="haptics_footer_note">Controls operate system-wide across Android VibratorManagerService (continuous per-channel scaling via IVibratorControlService), System/Secure Settings, and the physical LRA haptic controller on I2C bus 0x5A. Settings stay synchronized with Android\'s native Vibration &amp; haptics screen and persist across reboots.</string>
 </resources>

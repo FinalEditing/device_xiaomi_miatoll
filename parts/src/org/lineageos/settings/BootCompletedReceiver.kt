@@ -12,6 +12,7 @@ import android.content.Intent
 import android.content.pm.PackageManager
 import android.util.Log
 import org.lineageos.settings.antiflicker.AntiFlickerManager
+import org.lineageos.settings.haptics.HapticsManager
 import org.lineageos.settings.kcal.KcalManager
 import org.lineageos.settings.kcal.KcalSettingsActivity
 import org.lineageos.settings.kcal.KcalTileService
@@ -44,6 +45,7 @@ class BootCompletedReceiver : BroadcastReceiver() {
         }
 
         AntiFlickerManager.getInstance(context).restoreOnBoot()
+        HapticsManager.getInstance(context).restoreOnBoot()
 
         if (action != Intent.ACTION_LOCKED_BOOT_COMPLETED) {
             DisplayResolutionManager.getInstance(context).sanitizeOnBoot()

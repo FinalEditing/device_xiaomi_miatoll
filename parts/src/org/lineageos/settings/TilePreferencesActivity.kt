@@ -13,6 +13,8 @@ import org.lineageos.settings.antiflicker.AntiFlickerSettingsActivity
 import org.lineageos.settings.antiflicker.AntiFlickerTileService
 import org.lineageos.settings.clearspeaker.ClearSpeakerActivity
 import org.lineageos.settings.clearspeaker.ClearSpeakerTileService
+import org.lineageos.settings.haptics.HapticsSettingsActivity
+import org.lineageos.settings.haptics.HapticsTileService
 import org.lineageos.settings.kcal.KcalSettingsActivity
 import org.lineageos.settings.kcal.KcalUtils
 import org.lineageos.settings.resolution.DisplayResolutionSettingsActivity
@@ -34,6 +36,7 @@ class TilePreferencesActivity : Activity() {
 
         val targetClass = when (tileComponent?.className) {
             ClearSpeakerTileService::class.java.name -> ClearSpeakerActivity::class.java
+            HapticsTileService::class.java.name -> HapticsSettingsActivity::class.java
             AntiFlickerTileService::class.java.name -> AntiFlickerSettingsActivity::class.java
             DisplayResolutionTileService::class.java.name -> DisplayResolutionSettingsActivity::class.java
             else -> if (KcalUtils.isKcalSupported()) {

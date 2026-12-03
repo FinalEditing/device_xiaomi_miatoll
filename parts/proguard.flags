@@ -1,1 +1,2 @@
 -keep class org.lineageos.settings.** { *; }
+-keep class android.frameworks.vibrator.** { *; }

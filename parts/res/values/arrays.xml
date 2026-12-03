@@ -33,4 +33,41 @@
         <item>deep_pulse</item>
         <item>full_sweep</item>
     </string-array>
+
+    <!-- Vibration & Haptics Control Studio -->
+    <string-array name="haptics_profile_entries">
+        <item>@string/haptics_profile_balanced</item>
+        <item>@string/haptics_profile_crisp</item>
+        <item>@string/haptics_profile_strong</item>
+        <item>@string/haptics_profile_gentle</item>
+        <item>@string/haptics_profile_minimal</item>
+        <item>@string/haptics_profile_custom</item>
+    </string-array>
+
+    <string-array name="haptics_profile_values" translatable="false">
+        <item>balanced</item>
+        <item>flagship_crisp</item>
+        <item>strong_pocket</item>
+        <item>gentle_desk</item>
+        <item>battery_minimal</item>
+        <item>custom</item>
+    </string-array>
+
+    <string-array name="haptics_ringtone_pattern_entries">
+        <item>@string/haptics_pattern_default</item>
+        <item>@string/haptics_pattern_dzzz_da</item>
+        <item>@string/haptics_pattern_mm_mm_mm</item>
+        <item>@string/haptics_pattern_da_da_dzzz</item>
+        <item>@string/haptics_pattern_da_dzzz_da</item>
+        <item>@string/haptics_pattern_custom</item>
+    </string-array>
+
+    <string-array name="haptics_ringtone_pattern_values" translatable="false">
+        <item>0</item>
+        <item>1</item>
+        <item>2</item>
+        <item>3</item>
+        <item>4</item>
+        <item>5</item>
+    </string-array>
 </resources>
