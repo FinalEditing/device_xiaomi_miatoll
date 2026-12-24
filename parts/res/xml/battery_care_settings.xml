@@ -1,0 +1,118 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     SPDX-FileCopyrightText: The LineageOS Project
+     SPDX-License-Identifier: Apache-2.0
+-->
+<PreferenceScreen xmlns:android="http://schemas.android.com/apk/res/android"
+    android:key="battery_care_settings_screen"
+    android:title="@string/battery_care_title">
+
+    <!-- Interactive Live Battery & Charger Diagnostic Hero -->
+    <com.android.settingslib.widget.LayoutPreference
+        android:key="battery_care_hero"
+        android:layout="@layout/battery_care_hero"
+        android:selectable="false" />
+
+    <!-- Section 1: Fake Charging Detection & Charger/Cable Quality -->
+    <PreferenceCategory
+        android:key="battery_care_category_fake_charge"
+        android:title="@string/battery_care_cat_fake_charge">
+
+        <SwitchPreferenceCompat
+            android:key="battery_care_fake_charge_guard"
+            android:persistent="false"
+            android:title="@string/battery_care_guard_title"
+            android:summary="@string/battery_care_guard_summary" />
+
+        <Preference
+            android:key="battery_care_charger_benchmark"
+            android:persistent="false"
+            android:title="@string/battery_care_charger_bench_title"
+            android:summary="@string/battery_care_charger_bench_summary" />
+
+        <Preference
+            android:key="battery_care_live_charger_status"
+            android:persistent="false"
+            android:selectable="false"
+            android:title="@string/battery_care_live_charger_title" />
+    </PreferenceCategory>
+
+    <!-- Section 2: Charging Recalibration & Path Recovery -->
+    <PreferenceCategory
+        android:key="battery_care_category_charging_recal"
+        android:title="@string/battery_care_cat_charging_recal">
+
+        <Preference
+            android:key="battery_care_renegotiate_charger"
+            android:persistent="false"
+            android:title="@string/battery_care_renegotiate_title"
+            android:summary="@string/battery_care_renegotiate_summary" />
+
+        <Preference
+            android:key="battery_care_soft_reset_path"
+            android:persistent="false"
+            android:title="@string/battery_care_soft_reset_title"
+            android:summary="@string/battery_care_soft_reset_summary" />
+    </PreferenceCategory>
+
+    <!-- Section 3: Fuel Gauge Recalibration & Percentage Fix -->
+    <PreferenceCategory
+        android:key="battery_care_category_calibration"
+        android:title="@string/battery_care_cat_calibration">
+
+        <Preference
+            android:key="battery_care_soc_drift"
+            android:persistent="false"
+            android:selectable="false"
+            android:title="@string/battery_care_soc_drift_title" />
+
+        <Preference
+            android:key="battery_care_fg_reset"
+            android:persistent="false"
+            android:title="@string/battery_care_fg_reset_title"
+            android:summary="@string/battery_care_fg_reset_summary" />
+
+        <Preference
+            android:key="battery_care_guided_calibration"
+            android:persistent="false"
+            android:title="@string/battery_care_guided_title"
+            android:summary="@string/battery_care_guided_summary" />
+
+        <Preference
+            android:key="battery_care_reset_stats"
+            android:persistent="false"
+            android:title="@string/battery_care_reset_stats_title"
+            android:summary="@string/battery_care_reset_stats_summary" />
+
+        <Preference
+            android:key="battery_care_reset_learned_cap"
+            android:persistent="false"
+            android:title="@string/battery_care_reset_cap_title"
+            android:summary="@string/battery_care_reset_cap_summary" />
+    </PreferenceCategory>
+
+    <!-- Section 4: Comprehensive Battery Health Audit -->
+    <PreferenceCategory
+        android:key="battery_care_category_health"
+        android:title="@string/battery_care_cat_health">
+
+        <Preference
+            android:key="battery_care_health_audit"
+            android:persistent="false"
+            android:title="@string/battery_care_health_audit_title"
+            android:summary="@string/battery_care_health_audit_summary" />
+
+        <Preference
+            android:key="battery_care_health_details"
+            android:persistent="false"
+            android:selectable="false"
+            android:title="@string/battery_care_health_details_title" />
+    </PreferenceCategory>
+
+    <!-- Footer Note -->
+    <com.android.settingslib.widget.FooterPreference
+        android:key="battery_care_footer"
+        android:selectable="false"
+        android:title="@string/battery_care_footer_note" />
+
+</PreferenceScreen>

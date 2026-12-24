@@ -11,6 +11,8 @@ import android.content.Intent
 import android.os.Bundle
 import org.lineageos.settings.antiflicker.AntiFlickerSettingsActivity
 import org.lineageos.settings.antiflicker.AntiFlickerTileService
+import org.lineageos.settings.batterycare.BatteryCareActivity
+import org.lineageos.settings.batterycare.BatteryCareTileService
 import org.lineageos.settings.clearspeaker.ClearSpeakerActivity
 import org.lineageos.settings.clearspeaker.ClearSpeakerTileService
 import org.lineageos.settings.haptics.HapticsSettingsActivity
@@ -38,6 +40,7 @@ class TilePreferencesActivity : Activity() {
             ClearSpeakerTileService::class.java.name -> ClearSpeakerActivity::class.java
             HapticsTileService::class.java.name -> HapticsSettingsActivity::class.java
             AntiFlickerTileService::class.java.name -> AntiFlickerSettingsActivity::class.java
+            BatteryCareTileService::class.java.name -> BatteryCareActivity::class.java
             DisplayResolutionTileService::class.java.name -> DisplayResolutionSettingsActivity::class.java
             else -> if (KcalUtils.isKcalSupported()) {
                 KcalSettingsActivity::class.java

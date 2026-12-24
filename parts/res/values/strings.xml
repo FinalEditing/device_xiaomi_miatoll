@@ -332,4 +332,206 @@
     <string name="haptics_reset_confirm">Reset</string>
     <string name="haptics_reset_done">All vibration &amp; haptics settings restored to defaults</string>
     <string name="haptics_footer_note">Controls operate system-wide across Android VibratorManagerService (continuous per-channel scaling via IVibratorControlService), System/Secure Settings, and the physical LRA haptic controller on I2C bus 0x5A. Settings stay synchronized with Android\'s native Vibration &amp; haptics screen and persist across reboots.</string>
+
+    <!-- Battery Calibration & Diagnostics (Battery Care) -->
+    <string name="battery_care_title">Battery calibration &amp; diagnostics</string>
+    <string name="battery_care_summary_default">Recalibrate fuel gauge, re-check battery health, fix percentage drift &amp; detect fake charging</string>
+    <string name="battery_care_keywords">battery calibration, recalibrate battery, battery health, fake charging, phantom charging, slow charging, charger test, cable test, fuel gauge reset, fg_reset, apsd, aicl, percentage fix, soc drift, esr, soh, batterystats</string>
+    <string name="battery_care_tile_label">Battery Diagnostics</string>
+    <string name="battery_care_tile_fake_alert">Fake charge alert!</string>
+    <string name="battery_care_tile_charging_fmt">%1$sW • %2$d mA</string>
+    <string name="battery_care_tile_health_fmt">Health %1$d%%</string>
+    <string name="battery_care_tile_idle">Tap to diagnose</string>
+
+    <string name="battery_care_summary_fake_alert">Alert: Fake or unstable charging detected</string>
+    <string name="battery_care_summary_calibrating_fmt">Full calibration in progress (Step %1$d/%2$d)</string>
+    <string name="battery_care_summary_health_fmt">Health: %1$s (%2$d/100) • Tap for tools</string>
+    <string name="battery_care_summary_drift_detected">Battery percentage drift detected — recalibration advised</string>
+    <string name="battery_care_summary_soh_fmt">Hardware health %1$d%% • Calibration &amp; charger check</string>
+
+    <string name="battery_care_grade_excellent">Excellent</string>
+    <string name="battery_care_grade_good">Good</string>
+    <string name="battery_care_grade_fair">Fair</string>
+    <string name="battery_care_grade_degraded">Degraded</string>
+
+    <!-- Hero & Visualizer -->
+    <string name="battery_care_visualizer_desc">Live battery health gauge and real-time current waveform</string>
+    <string name="battery_care_hero_idle_subtitle">Live fuel gauge &amp; power-path telemetry • Plug in charger for charging diagnostics</string>
+    <string name="battery_care_hero_plugged_fmt">VBUS: %1$s  •  AICL Settled: %2$s</string>
+    <string name="battery_care_metric_current_power">Current / Power</string>
+    <string name="battery_care_metric_voltage_ocv">Voltage / OCV</string>
+    <string name="battery_care_metric_health_temp">Health / Temp</string>
+    <string name="battery_care_chip_health_check">Health Check</string>
+    <string name="battery_care_chip_charger_test">Charger Test</string>
+    <string name="battery_care_chip_fg_reset">FG Reset</string>
+    <string name="battery_care_chip_renegotiate">Re-negotiate</string>
+
+    <string name="battery_care_badge_fake_charge">Warning • Fake / unstable charging</string>
+    <string name="battery_care_badge_drift">Notice • Percentage drift detected</string>
+    <string name="battery_care_badge_bypass">Bypass charging active</string>
+    <string name="battery_care_badge_draining_plugged">Alert • Draining while plugged in</string>
+    <string name="battery_care_badge_charging_fmt">Charging • %1$s</string>
+    <string name="battery_care_badge_health_fmt">Health: %1$s • %2$d/100</string>
+    <string name="battery_care_badge_soh_fmt">Battery SoH • %1$d%%</string>
+    <string name="battery_care_badge_ready">Ready • Hardware monitor active</string>
+    <string name="battery_care_ring_scanning">Scanning</string>
+    <string name="battery_care_ring_alert">Alert</string>
+    <string name="battery_care_ring_drift">Drift</string>
+    <string name="battery_care_ring_health">Health</string>
+    <string name="battery_care_ring_level">Level</string>
+
+    <!-- Section 1: Fake Charging & Charger Quality -->
+    <string name="battery_care_cat_fake_charge">Fake charging detection &amp; charger quality</string>
+    <string name="battery_care_guard_title">Automatic fake-charging guard</string>
+    <string name="battery_care_guard_summary">Checks plugged-in charging stability after 25s (zero idle drain) and alerts on draining, USB Floating, or voltage collapse</string>
+    <string name="battery_care_charger_bench_title">Charger &amp; cable quality test (15s)</string>
+    <string name="battery_care_charger_bench_summary">Sample live VBUS voltage, AICL current, stability &amp; efficiency to detect fake chargers or faulty cables</string>
+    <string name="battery_care_charger_bench_last_fmt">Last test: %1$s • %2$sW • Stability %3$d%% (%4$s)</string>
+    <string name="battery_care_live_charger_title">Live charger &amp; USB-C port status</string>
+    <string name="battery_care_live_charger_unplugged">No charger connected — plug in to inspect protocol, VBUS, AICL &amp; port health</string>
+    <string name="battery_care_live_proto_fmt">Protocol: %1$s</string>
+    <string name="battery_care_live_aicl_fmt">AICL settled: %1$d mA (max %2$d mA)</string>
+    <string name="battery_care_live_moisture_warn">Warning: Moisture or debris detected in USB-C port!</string>
+    <string name="battery_care_live_connector_fmt">Connector health: %1$s</string>
+
+    <!-- Section 2: Charging Recalibration -->
+    <string name="battery_care_cat_charging_recal">Charging recalibration &amp; recovery</string>
+    <string name="battery_care_renegotiate_title">Re-detect charger &amp; calibrate input (APSD + AICL)</string>
+    <string name="battery_care_renegotiate_summary">Re-run hardware charger protocol detection and input current limit probing to fix slow or misidentified charging</string>
+    <string name="battery_care_renegotiate_last_fmt">Last recalibration: %1$s</string>
+    <string name="battery_care_renegotiate_running">Re-running APSD &amp; AICL negotiation…</string>
+    <string name="battery_care_renegotiate_toast_done_fmt">Charger recalibrated: %1$s • %2$d mA (%3$sW)</string>
+    <string name="battery_care_soft_reset_title">Soft charger power-path reset</string>
+    <string name="battery_care_soft_reset_summary">Briefly suspend and re-engage the charging path (1.5s) to unstick frozen charging or failed fast-charge handshakes</string>
+    <string name="battery_care_soft_reset_confirm_msg">Charging will pause for 1.5 seconds, then automatically resume and re-negotiate APSD/AICL. Keep the charger connected during the reset.</string>
+    <string name="battery_care_soft_reset_running">Resetting charger power path…</string>
+    <string name="battery_care_charger_compare_fmt">Protocol: %1$s → %2$s\nBattery current: %3$d mA → %4$d mA\nPower: %5$sW → %6$sW\nAICL settled: %7$s → %8$s</string>
+
+    <!-- Section 3: Fuel Gauge Recalibration & Percentage Fix -->
+    <string name="battery_care_cat_calibration">Battery calibration &amp; percentage repair</string>
+    <string name="battery_care_soc_drift_title">Live percentage alignment (SOC drift check)</string>
+    <string name="battery_care_soc_drift_fmt">%1$s\nDrift: Δ%2$s%% • %3$s</string>
+    <string name="battery_care_drift_normal">Aligned (Normal)</string>
+    <string name="battery_care_drift_moderate">Minor drift</string>
+    <string name="battery_care_drift_high">Noticeable drift — recalibration recommended</string>
+    <string name="battery_care_fg_reset_title">Instant hardware fuel-gauge reset (S7 OCV)</string>
+    <string name="battery_care_fg_reset_summary">Flush QGauge FIFO, trigger fresh Open-Circuit Voltage measurement &amp; resync reported battery percentage</string>
+    <string name="battery_care_fg_reset_last_fmt">Last hardware reset: %1$s</string>
+    <string name="battery_care_fg_reset_confirm_msg">This triggers a hardware QGauge S7 OCV sample and clears stale learned SOC cache so the percentage matches real cell voltage.</string>
+    <string name="battery_care_fg_reset_confirm_plugged_msg">For the most accurate Open-Circuit Voltage (OCV) calibration, unplug the charger and keep the phone idle for 30 seconds first.\n\nYou can still run the reset now if desired.</string>
+    <string name="battery_care_fg_reset_running">Resetting hardware fuel gauge (S7 OCV)…</string>
+    <string name="battery_care_fg_compare_fmt">UI Percentage: %1$d%% → %2$d%%\nBMS Raw SOC: %3$s → %4$s\nOpen-Circuit Voltage (OCV): %5$s → %6$s</string>
+
+    <string name="battery_care_guided_title" formatted="false">Guided full capacity calibration (15% → 100%)</string>
+    <string name="battery_care_guided_summary">Step-by-step assistant to let hardware Capacity Learning measure true full capacity without unsafe 0% drain</string>
+    <string name="battery_care_guided_intro_msg" formatted="false">This guided cycle helps the hardware BMS learn your cell\'s true capacity safely:\n\n1. Use your phone normally down to ≤15% (avoid draining to 0%).\n2. Charge uninterrupted to 100% and leave plugged in ~5 minutes until charging current settles below 130 mA.\n3. Unplug, let the phone rest 2 minutes for OCV stabilization, then tap Finalize to run hardware FG reset &amp; clear Android battery stats.</string>
+    <string name="battery_care_guided_start">Start guided cycle</string>
+    <string name="battery_care_guided_started_toast">Guided calibration cycle started</string>
+    <string name="battery_care_guided_step1_detail_fmt">Step 1/3 — Discharge normally to ≤15%%.\nCurrent level: %1$d%%.\n\nDo not let the phone shut down at 0%%.</string>
+    <string name="battery_care_guided_step2_detail_fmt">Step 2/3 — Charge continuously to 100%% and wait for full current saturation (&lt;130 mA for 5 min).\nCurrent level: %1$d%% • Current: %2$d mA.</string>
+    <string name="battery_care_guided_step3_detail">Step 3/3 — Saturation complete! Unplug the charger and let the device rest for 2 minutes so Open-Circuit Voltage stabilizes, then tap Finalize.</string>
+    <string name="battery_care_guided_ready_detail">Ready to finalize! Tap Finalize Calibration to trigger hardware QGauge S7 OCV reset and clear Android BatteryStats.</string>
+    <string name="battery_care_guided_finalize">Finalize calibration</string>
+    <string name="battery_care_guided_cancel_cycle">Cancel cycle</string>
+    <string name="battery_care_cal_stage1_short_fmt">Active (Step 1/3): Use down to ≤15%% (now %1$d%%)</string>
+    <string name="battery_care_cal_stage2_short_fmt">Active (Step 2/3): Charge to 100%% saturation (now %1$d%%)</string>
+    <string name="battery_care_cal_stage2_sat_fmt">Active (Step 2/3): Saturating at 100%% (~%1$d min remaining)</string>
+    <string name="battery_care_cal_stage3_short">Active (Step 3/3): Unplug &amp; rest 2 min, then tap to finalize</string>
+    <string name="battery_care_cal_stage_ready_short">Ready to finalize! Tap to complete hardware calibration</string>
+    <string name="battery_care_cal_completed_fmt">Last full calibration completed %1$s</string>
+
+    <string name="battery_care_reset_stats_title">Reset Android battery usage stats</string>
+    <string name="battery_care_reset_stats_summary">Clear corrupted battery usage history and inaccurate time-remaining estimates</string>
+    <string name="battery_care_reset_stats_last_fmt">Last stats reset: %1$s</string>
+    <string name="battery_care_reset_stats_confirm_msg">This resets Android\'s battery usage graph and remaining-time history without touching your apps or data.</string>
+    <string name="battery_care_reset_stats_running">Resetting Android BatteryStats…</string>
+    <string name="battery_care_reset_stats_done">Android battery usage stats cleared</string>
+
+    <string name="battery_care_reset_cap_title">Reset learned capacity (after battery replacement)</string>
+    <string name="battery_care_reset_cap_summary">Reset BMS SDAM learned full capacity back to design capacity — use only if stuck or after replacing the physical battery</string>
+    <string name="battery_care_reset_cap_confirm_msg_fmt">Current learned capacity: %1$d mAh\nDesign capacity: %2$d mAh\n\nOnly reset learned capacity if you installed a new battery cell or the learned capacity became corrupted. On an aged battery, resetting it temporarily overestimates capacity until re-learned.</string>
+
+    <!-- Section 4: Health Audit -->
+    <string name="battery_care_cat_health">Battery health re-check &amp; hardware audit</string>
+    <string name="battery_care_health_audit_title">Re-check battery health now (10s)</string>
+    <string name="battery_care_health_audit_summary">Multi-point audit of real capacity (SoH), internal resistance (ESR), live load voltage sag, cycles &amp; cell authenticity</string>
+    <string name="battery_care_health_audit_last_fmt">Last check: %1$s (%2$d/100) • %3$s</string>
+    <string name="battery_care_health_running_fmt">Checking battery health (%1$d/%2$d s)…</string>
+    <string name="battery_care_health_dialog_title">Battery health audit report</string>
+    <string name="battery_care_health_dialog_score_fmt">Overall Health Score: %1$d / 100 (%2$s)</string>
+    <string name="battery_care_health_no_issues">All hardware battery checks look healthy.</string>
+    <string name="battery_care_health_details_title">Hardware health telemetry</string>
+    <string name="battery_care_detail_capacity_fmt">Capacity: %1$d / %2$d mAh (%3$s%%)</string>
+    <string name="battery_care_detail_esr_fmt">Internal resistance (ESR): %1$d mΩ (nominal %2$s)</string>
+    <string name="battery_care_detail_dyn_imp_fmt">Dynamic load impedance: %1$d mΩ</string>
+    <string name="battery_care_detail_cycles_fmt">Charge cycles: %1$d</string>
+    <string name="battery_care_detail_auth_fmt">Cell verification (DS28E16): %1$s</string>
+    <string name="battery_care_auth_genuine">Genuine Xiaomi cell</string>
+    <string name="battery_care_auth_unverified">Unverified / aftermarket cell</string>
+    <string name="battery_care_detail_temp_fmt">Battery temp: %1$s°C</string>
+    <string name="battery_care_detail_unavailable">Telemetry unavailable on this kernel</string>
+    <string name="battery_care_findings_header">Findings &amp; Diagnostics:</string>
+
+    <!-- Charger Benchmark Dialog & Verdicts -->
+    <string name="battery_care_charger_running_fmt">Testing charger &amp; cable (%1$d/%2$d s)…</string>
+    <string name="battery_care_charger_unplugged_aborted">Charger disconnected — test cancelled</string>
+    <string name="battery_care_chg_dialog_title">Charger &amp; cable diagnostic report</string>
+    <string name="battery_care_chg_dialog_verdict_fmt">Verdict: %1$s</string>
+    <string name="battery_care_chg_dialog_power_fmt">Battery power: avg %1$sW (peak %2$sW)</string>
+    <string name="battery_care_chg_dialog_current_fmt">Net current: avg %1$d mA (min %2$d / max %3$d mA)</string>
+    <string name="battery_care_chg_dialog_vbus_fmt">USB VBUS: avg %1$sV (min %2$sV)</string>
+    <string name="battery_care_chg_dialog_stability_fmt">Current stability score: %1$d%%</string>
+    <string name="battery_care_chg_dialog_eff_fmt">Charging path efficiency: %1$d%%</string>
+
+    <string name="battery_care_verdict_fast_healthy">Healthy fast charging</string>
+    <string name="battery_care_verdict_normal_healthy">Healthy standard charging</string>
+    <string name="battery_care_verdict_slow_weak">Slow — weak charger or high-resistance cable</string>
+    <string name="battery_care_verdict_fake_unstable">Fake / unstable charging detected!</string>
+    <string name="battery_care_verdict_limited">Limited by bypass, thermal, or high battery level</string>
+
+    <!-- Diagnostic Reasons & Issues -->
+    <string name="battery_care_reason_draining_plugged">Battery is losing charge while plugged in</string>
+    <string name="battery_care_reason_net_zero">Near-zero charging current reaching battery</string>
+    <string name="battery_care_reason_usb_floating">USB Floating detected (faulty cable data lines or uncertified adapter)</string>
+    <string name="battery_care_reason_vbus_collapse">Charger voltage (VBUS) collapsed below 4.5V under load</string>
+    <string name="battery_care_reason_aicl_collapse">AICL throttled input current due to voltage drop in cable/adapter</string>
+    <string name="battery_care_reason_unstable_jitter">Severe current instability or intermittent drops</string>
+    <string name="battery_care_reason_poor_efficiency">Unusually high power loss between USB input and battery</string>
+    <string name="battery_care_reason_moisture">USB-C port moisture or contamination alert</string>
+    <string name="battery_care_reason_thermal">Thermal throttling is actively limiting charge speed</string>
+    <string name="battery_care_reason_high_soc">Battery ≥95% — normal CV saturation tapering</string>
+    <string name="battery_care_reason_bypass">Bypass charging or input suspend is active</string>
+
+    <string name="battery_care_issue_low_soh">Effective capacity has degraded below 80% of design capacity</string>
+    <string name="battery_care_issue_high_esr">Elevated internal resistance (ESR) — may cause faster drain or sudden drops under load</string>
+    <string name="battery_care_issue_voltage_sag">Significant voltage sag measured under load</string>
+    <string name="battery_care_issue_high_cycles">High accumulated charge cycle count</string>
+    <string name="battery_care_issue_soc_drift">Reported percentage diverges from BMS/OCV — run Fuel Gauge Reset</string>
+    <string name="battery_care_issue_thermal">Battery temperature is elevated — allow cooling before calibration</string>
+    <string name="battery_care_issue_moisture">USB-C port reported moisture or connector fault</string>
+    <string name="battery_care_issue_unverified">Battery cell failed hardware DS28E16 authenticity verification</string>
+
+    <!-- Notifications -->
+    <string name="battery_care_notif_channel_alerts">Fake charging alerts</string>
+    <string name="battery_care_notif_channel_alerts_desc">Warns when plugged-in charging is unstable, draining, or using a faulty cable/adapter</string>
+    <string name="battery_care_notif_channel_calibration">Battery calibration assistant</string>
+    <string name="battery_care_notif_channel_calibration_desc">Milestones for the guided full capacity calibration cycle</string>
+    <string name="battery_care_notif_fake_title">Fake or unstable charging detected</string>
+    <string name="battery_care_notif_fake_body_fmt">%1$s (%2$d mA • VBUS %3$sV). Try re-negotiating or inspect your cable &amp; adapter.</string>
+    <string name="battery_care_notif_action_renegotiate">Recalibrate charger</string>
+    <string name="battery_care_cal_notif_unplug_title">Battery saturated at 100%</string>
+    <string name="battery_care_cal_notif_unplug_body">Unplug the charger and let the phone rest for 2 minutes so Open-Circuit Voltage stabilizes.</string>
+    <string name="battery_care_cal_notif_ready_title">Ready to finalize battery calibration</string>
+    <string name="battery_care_cal_notif_ready_body">OCV rest complete. Tap to open Battery Diagnostics and finalize fuel-gauge reset.</string>
+
+    <!-- Menu, Common & Footer -->
+    <string name="battery_care_clear_history_title">Clear diagnostic history</string>
+    <string name="battery_care_clear_history_msg">Clear saved health audit reports, charger test results, and timestamps?</string>
+    <string name="battery_care_clear_confirm">Clear</string>
+    <string name="battery_care_clear_done">Diagnostic history cleared</string>
+    <string name="battery_care_busy_toast">A diagnostic or calibration task is already running</string>
+    <string name="battery_care_plug_charger_first">Please connect a charger first</string>
+    <string name="battery_care_proceed">Proceed</string>
+    <string name="battery_care_action_failed">Operation could not be completed on this kernel or hardware state</string>
+    <string name="battery_care_footer_note">Hardware fuel-gauge calibration directly triggers PMI632 QGauge S7 OCV resampling and SMB5 APSD/AICL charger re-negotiation without modifying system partitions. Always prefer real hardware calibration over draining lithium cells to 0%.</string>
 </resources>

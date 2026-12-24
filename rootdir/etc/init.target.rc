@@ -166,6 +166,16 @@ on boot
     chown system system /sys/class/qcom-battery/input_suspend
     chmod 0660 /sys/class/qcom-battery/input_suspend
 
+    # Battery calibration & charger re-negotiation nodes (safe no-op on kernels without node)
+    chown system system /sys/class/power_supply/bms/fg_reset
+    chmod 0664 /sys/class/power_supply/bms/fg_reset
+    chown system system /sys/class/power_supply/bms/charge_full
+    chmod 0664 /sys/class/power_supply/bms/charge_full
+    chown system system /sys/class/power_supply/usb/apsd_rerun
+    chmod 0664 /sys/class/power_supply/usb/apsd_rerun
+    chown system system /sys/class/power_supply/battery/rerun_aicl
+    chmod 0664 /sys/class/power_supply/battery/rerun_aicl
+
     start rmt_storage
     start rfs_access
 

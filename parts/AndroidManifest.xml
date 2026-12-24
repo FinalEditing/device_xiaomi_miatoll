@@ -16,6 +16,9 @@
     <uses-permission android:name="android.permission.WRITE_SECURE_SETTINGS" />
     <uses-permission android:name="android.permission.CONTROL_DISPLAY_COLOR_TRANSFORMS" />
     <uses-permission android:name="android.permission.MODIFY_USER_PREFERRED_DISPLAY_MODE" />
+    <uses-permission android:name="android.permission.DUMP" />
+    <uses-permission android:name="android.permission.PACKAGE_USAGE_STATS" />
+    <uses-permission android:name="android.permission.POST_NOTIFICATIONS" />
 
     <application
         android:name=".XiaomiPartsApplication"
@@ -398,6 +401,86 @@
                 <action android:name="android.content.action.SEARCH_INDEXABLES_PROVIDER" />
             </intent-filter>
         </provider>
+
+        <!-- Injected into Settings -> Battery (below Battery information) -->
+        <activity
+            android:name=".batterycare.BatteryCareActivity"
+            android:configChanges="orientation|screenSize|screenLayout|keyboardHidden"
+            android:enabled="true"
+            android:exported="true"
+            android:label="@string/battery_care_title"
+            android:theme="@style/Theme.SubSettingsBase.Expressive">
+            <intent-filter>
+                <action android:name="com.android.settings.action.IA_SETTINGS" />
+                <action android:name="org.lineageos.settings.BATTERY_CARE" />
+                <category android:name="android.intent.category.DEFAULT" />
+            </intent-filter>
+            <meta-data
+                android:name="com.android.settings.category"
+                android:value="com.android.settings.category.ia.battery" />
+            <meta-data
+                android:name="com.android.settings.keyhint"
+                android:value="battery_care_settings_entry" />
+            <meta-data
+                android:name="com.android.settings.order"
+                android:value="990" />
+            <meta-data
+                android:name="com.android.settings.icon"
+                android:resource="@drawable/ic_battery_care" />
+            <meta-data
+                android:name="com.android.settings.icon_tintable"
+                android:value="true" />
+            <meta-data
+                android:name="com.android.settings.profile"
+                android:value="primary_profile_only" />
+            <meta-data
+                android:name="com.android.settings.summary_uri"
+                android:value="content://org.lineageos.settings.batterycare.summary/battery_care" />
+        </activity>
+
+        <!-- Dynamic live summary provider for Battery Calibration & Diagnostics -->
+        <provider
+            android:name=".batterycare.BatteryCareSummaryProvider"
+            android:authorities="org.lineageos.settings.batterycare.summary"
+            android:directBootAware="true"
+            android:exported="true"
+            android:permission="android.permission.WRITE_SECURE_SETTINGS" />
+
+        <!-- Settings Search indexing for Battery Calibration & Diagnostics -->
+        <provider
+            android:name=".batterycare.BatteryCareSearchIndexablesProvider"
+            android:authorities="org.lineageos.settings.batterycare.search"
+            android:directBootAware="true"
+            android:exported="true"
+            android:grantUriPermissions="true"
+            android:multiprocess="false"
+            android:permission="android.permission.READ_SEARCH_INDEXABLES">
+            <intent-filter>
+                <action android:name="android.content.action.SEARCH_INDEXABLES_PROVIDER" />
+            </intent-filter>
+        </provider>
+
+        <!-- Quick Settings tile for live battery health / charging status & diagnostics -->
+        <service
+            android:name=".batterycare.BatteryCareTileService"
+            android:enabled="true"
+            android:exported="true"
+            android:icon="@drawable/ic_battery_care"
+            android:label="@string/battery_care_tile_label"
+            android:permission="android.permission.BIND_QUICK_SETTINGS_TILE">
+            <intent-filter>
+                <action android:name="android.service.quicksettings.action.QS_TILE" />
+            </intent-filter>
+            <meta-data
+                android:name="android.service.quicksettings.ACTIVE_TILE"
+                android:value="false" />
+        </service>
+
+        <!-- Internal receiver for direct notification actions (e.g. re-negotiate charger) -->
+        <receiver
+            android:name=".batterycare.BatteryCareActionReceiver"
+            android:directBootAware="true"
+            android:exported="false" />
 
     </application>
 

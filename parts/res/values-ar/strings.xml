@@ -332,4 +332,206 @@
     <string name="haptics_reset_confirm">إعادة الضبط</string>
     <string name="haptics_reset_done">تمت استعادة جميع إعدادات الاهتزاز إلى الوضع الافتراضي</string>
     <string name="haptics_footer_note">تُطبّق هذه الإعدادات بشكل شامل على مستوى النظام بالكامل عبر VibratorManagerService (مع تدرّج مستمر لكل قناة عبر IVibratorControlService) وإعدادات النظام ومتحكم محرك LRA الفعلي على ناقل I2C 0x5A، مع مزامنة كاملة مع شاشة الاهتزاز الأصلية وحفظ دائم بعد إعادة التشغيل.</string>
+
+    <!-- معايرة وفحص البطارية والشحن -->
+    <string name="battery_care_title">معايرة وفحص البطارية والشحن</string>
+    <string name="battery_care_summary_default">إعادة معايرة مقياس البطارية، فحص الصحة، إصلاح انحراف النسبة واكتشاف الشحن الوهمي</string>
+    <string name="battery_care_keywords">معايرة البطارية, إعادة معايرة البطارية, فحص صحة البطارية, الشحن الوهمي, اكتشاف الشحن الوهمي, إصلاح نسبة البطارية, إعادة تعيير الشحن, الشحن البطيء, فحص الشاحن, فحص الكابل, المقاومة الداخلية, battery calibration, fake charging, fuel gauge, apsd, aicl</string>
+    <string name="battery_care_tile_label">فحص البطارية والشحن</string>
+    <string name="battery_care_tile_fake_alert">تحذير: شحن وهمي!</string>
+    <string name="battery_care_tile_charging_fmt">%1$s واط • %2$d mA</string>
+    <string name="battery_care_tile_health_fmt">الصحة %1$d%%</string>
+    <string name="battery_care_tile_idle">اضغط للفحص</string>
+
+    <string name="battery_care_summary_fake_alert">تحذير: تم اكتشاف شحن وهمي أو غير مستقر</string>
+    <string name="battery_care_summary_calibrating_fmt">جارٍ المعايرة الكاملة (المرحلة %1$d/%2$d)</string>
+    <string name="battery_care_summary_health_fmt">الصحة: %1$s (%2$d/100) • أدوات المعايرة والفحص</string>
+    <string name="battery_care_summary_drift_detected">تم رصد انحراف في نسبة البطارية — يُنصح بالمعايرة</string>
+    <string name="battery_care_summary_soh_fmt">صحة الهاردوير %1$d%% • المعايرة وفحص الشحن</string>
+
+    <string name="battery_care_grade_excellent">ممتازة</string>
+    <string name="battery_care_grade_good">جيدة</string>
+    <string name="battery_care_grade_fair">متوسطة</string>
+    <string name="battery_care_grade_degraded">ضعيفة</string>
+
+    <!-- بطاقة العرض الحية -->
+    <string name="battery_care_visualizer_desc">مؤشر حي لصحة البطارية وموجة تيار الشحن والتفريغ المباشرة</string>
+    <string name="battery_care_hero_idle_subtitle">مراقبة حية لمقياس الوقود ومسار الطاقة • وصّل الشاحن لفحص جودة الشحن</string>
+    <string name="battery_care_hero_plugged_fmt">جهد الشاحن VBUS: %1$s  •  تيار AICL: %2$s</string>
+    <string name="battery_care_metric_current_power">التيار / القدرة</string>
+    <string name="battery_care_metric_voltage_ocv">الجهد / OCV</string>
+    <string name="battery_care_metric_health_temp">الصحة / الحرارة</string>
+    <string name="battery_care_chip_health_check">فحص الصحة</string>
+    <string name="battery_care_chip_charger_test">فحص الشاحن</string>
+    <string name="battery_care_chip_fg_reset">معايرة فورية</string>
+    <string name="battery_care_chip_renegotiate">تعيير الشحن</string>
+
+    <string name="battery_care_badge_fake_charge">تحذير • شحن وهمي أو غير مستقر</string>
+    <string name="battery_care_badge_drift">تنبيه • انحراف في نسبة البطارية</string>
+    <string name="battery_care_badge_bypass">الشحن المباشر (Bypass) نشط</string>
+    <string name="battery_care_badge_draining_plugged">تحذير • تفريغ أثناء توصيل الشاحن</string>
+    <string name="battery_care_badge_charging_fmt">جاري الشحن • %1$s</string>
+    <string name="battery_care_badge_health_fmt">الصحة: %1$s • %2$d/100</string>
+    <string name="battery_care_badge_soh_fmt">صحة البطارية SoH • %1$d%%</string>
+    <string name="battery_care_badge_ready">جاهز • المراقبة الحية نشطة</string>
+    <string name="battery_care_ring_scanning">فحص</string>
+    <string name="battery_care_ring_alert">تحذير</string>
+    <string name="battery_care_ring_drift">انحراف</string>
+    <string name="battery_care_ring_health">الصحة</string>
+    <string name="battery_care_ring_level">النسبة</string>
+
+    <!-- القسم 1: اكتشاف الشحن الوهمي وفحص الشاحن والكابل -->
+    <string name="battery_care_cat_fake_charge">اكتشاف الشحن الوهمي وفحص الشاحن والكابل</string>
+    <string name="battery_care_guard_title">حارس الشحن الوهمي التلقائي</string>
+    <string name="battery_care_guard_summary">يفحص استقرار الشحن تلقائياً بعد 25 ثانية من التوصيل (دون أي استهلاك بالخلفية) وينبهك عند التفريغ أو الشاحن المقلّد أو هبوط الجهد</string>
+    <string name="battery_care_charger_bench_title">اختبار الشاحن والكابل المباشر (15 ثانية)</string>
+    <string name="battery_care_charger_bench_summary">قياس حيّ لجهد الشاحن وتيار AICL وثبات التيار وكفاءة التحويل لاكتشاف الشحن الوهمي أو ضعف الكابل</string>
+    <string name="battery_care_charger_bench_last_fmt">آخر اختبار: %1$s • %2$s واط • الثبات %3$d%% (%4$s)</string>
+    <string name="battery_care_live_charger_title">حالة الشاحن ومنفذ USB-C المباشرة</string>
+    <string name="battery_care_live_charger_unplugged">الشاحن غير متصل — وصّل الشاحن لعرض البروتوكول والجهد وتيار AICL وحالة المنفذ</string>
+    <string name="battery_care_live_proto_fmt">البروتوكول: %1$s</string>
+    <string name="battery_care_live_aicl_fmt">تيار AICL المستقر: %1$d mA (الحد الأقصى %2$d mA)</string>
+    <string name="battery_care_live_moisture_warn">تحذير: تم رصد رطوبة أو شوائب داخل منفذ الشحن USB-C!</string>
+    <string name="battery_care_live_connector_fmt">حالة منفذ الشحن: %1$s</string>
+
+    <!-- القسم 2: إعادة تعيير الشحن -->
+    <string name="battery_care_cat_charging_recal">إعادة تعيير الشحن وإصلاح مسار الطاقة</string>
+    <string name="battery_care_renegotiate_title">إعادة فحص الشاحن وتعيير التيار (APSD + AICL)</string>
+    <string name="battery_care_renegotiate_summary">إعادة التفاوض على بروتوكول الشاحن وإعادة معايرة حد تيار الدخل لحل الشحن البطيء أو التعرف الخاطئ على الشاحن</string>
+    <string name="battery_care_renegotiate_last_fmt">آخر تعيير: %1$s</string>
+    <string name="battery_care_renegotiate_running">جاري إعادة فحص الشاحن وتعيير APSD و AICL…</string>
+    <string name="battery_care_renegotiate_toast_done_fmt">تم تعيير الشحن: %1$s • %2$d mA (%3$s واط)</string>
+    <string name="battery_care_soft_reset_title">إعادة تشغيل مسار الشحن (Soft Power-Path Reset)</string>
+    <string name="battery_care_soft_reset_summary">فصل مؤقت آمن لمسار الشحن (1.5 ثانية) ثم إعادة الوصل والتفاوض لفك تعليق الشحن أو فشل الشحن السريع</string>
+    <string name="battery_care_soft_reset_confirm_msg">سيتوقف الشحن لمدة 1.5 ثانية ثم يُستأنف تلقائياً مع إعادة تفاوض APSD و AICL. أبقِ الشاحن متصلاً أثناء العملية.</string>
+    <string name="battery_care_soft_reset_running">جاري إعادة تشغيل مسار الشحن…</string>
+    <string name="battery_care_charger_compare_fmt">البروتوكول: %1$s ← %2$s\nتيار البطارية: %3$d mA ← %4$d mA\nالقدرة: %5$s واط ← %6$s واط\nتيار AICL المستقر: %7$s ← %8$s</string>
+
+    <!-- القسم 3: معايرة البطارية وإصلاح النسبة المئوية -->
+    <string name="battery_care_cat_calibration">معايرة البطارية وإصلاح النسبة المئوية</string>
+    <string name="battery_care_soc_drift_title">فحص تطابق وانحراف نسبة البطارية</string>
+    <string name="battery_care_soc_drift_fmt">%1$s\nالانحراف: Δ%2$s%% • %3$s</string>
+    <string name="battery_care_drift_normal">متطابقة (طبيعي)</string>
+    <string name="battery_care_drift_moderate">انحراف طفيف</string>
+    <string name="battery_care_drift_high">انحراف ملحوظ — يُنصح بالمعايرة</string>
+    <string name="battery_care_fg_reset_title">إعادة معايرة مقياس البطارية الفورية (S7 OCV)</string>
+    <string name="battery_care_fg_reset_summary">تصفير ذاكرة QGauge FIFO وإعادة قياس جهد الدائرة المفتوحة الحقيقي ومزامنة نسبة البطارية فوراً</string>
+    <string name="battery_care_fg_reset_last_fmt">آخر معايرة هاردوير: %1$s</string>
+    <string name="battery_care_fg_reset_confirm_msg">سيقوم هذا الإجراء بتشغيل قياس جهد الدائرة المفتوحة (S7 OCV) على شريحة PMI632 ومسح بيانات SOC العالقة لمطابقة النسبة مع الجهد الحقيقي للخلية.</string>
+    <string name="battery_care_fg_reset_confirm_plugged_msg">للحصول على أدق معايرة لجهد الدائرة المفتوحة (OCV)، يُنصح بفصل الشاحن وترك الهاتف خاملاً لـ 30 ثانية أولاً.\n\nيمكنك المتابعة الآن إذا أردت.</string>
+    <string name="battery_care_fg_reset_running">جاري إعادة معايرة مقياس الوقود (S7 OCV)…</string>
+    <string name="battery_care_fg_compare_fmt">نسبة الواجهة: %1$d%% ← %2$d%%\nنسبة BMS الخام: %3$s ← %4$s\nجهد الدائرة المفتوحة (OCV): %5$s ← %6$s</string>
+
+    <string name="battery_care_guided_title" formatted="false">معالج المعايرة الكاملة (15% ← 100% تشبع)</string>
+    <string name="battery_care_guided_summary">مرشد خطوة بخطوة لتعلّم السعة الحقيقية للخلية (Capacity Learning) بأمان دون تفريغ مضر لـ 0%</string>
+    <string name="battery_care_guided_intro_msg" formatted="false">تساعد هذه الدورة المُرشَدة شريحة BMS على تعلّم السعة الحقيقية للبطارية بأمان:\n\n1. استخدم الهاتف بشكل طبيعي حتى ≤15% (تجنّب التفريغ حتى 0%).\n2. اشحن الهاتف دون انقطاع حتى 100% واتركه متصلاً ~5 دقائق حتى ينخفض التيار تحت 130 mA.\n3. افصل الشاحن واترك الهاتف يرتاح دقيقتين لاستقرار الجهد، ثم اضغط «إنهاء المعايرة» لتنفيذ ضبط الهاردوير وتصفير إحصائيات النظام.</string>
+    <string name="battery_care_guided_start">بدء دورة المعايرة</string>
+    <string name="battery_care_guided_started_toast">تم بدء دورة المعايرة الكاملة</string>
+    <string name="battery_care_guided_step1_detail_fmt">المرحلة 1/3 — استخدم الهاتف بشكل طبيعي حتى ≤15%%.\nالنسبة الحالية: %1$d%%.\n\nلا تترك الهاتف ينطفئ عند 0%%.</string>
+    <string name="battery_care_guided_step2_detail_fmt">المرحلة 2/3 — اشحن الهاتف باستمرار حتى 100%% وانتظر اكتمال التشبع (تيار أقل من 130 mA لمدة 5 دقائق).\nالنسبة الحالية: %1$d%% • التيار: %2$d mA.</string>
+    <string name="battery_care_guided_step3_detail">المرحلة 3/3 — اكتمل التشبع! افصل الشاحن واترك الهاتف يرتاح دقيقتين لاستقرار جهد الدائرة المفتوحة، ثم اضغط «إنهاء المعايرة».</string>
+    <string name="battery_care_guided_ready_detail">جاهز للإنهاء! اضغط «إنهاء المعايرة» لتنفيذ إعادة معايرة مقياس الوقود وتصفير إحصائيات أندرويد.</string>
+    <string name="battery_care_guided_finalize">إنهاء المعايرة الآن</string>
+    <string name="battery_care_guided_cancel_cycle">إلغاء الدورة</string>
+    <string name="battery_care_cal_stage1_short_fmt">نشط (المرحلة 1/3): استخدم حتى ≤15%% (حالياً %1$d%%)</string>
+    <string name="battery_care_cal_stage2_short_fmt">نشط (المرحلة 2/3): اشحن حتى 100%% والتشبع (حالياً %1$d%%)</string>
+    <string name="battery_care_cal_stage2_sat_fmt">نشط (المرحلة 2/3): مرحلة التشبع عند 100%% (متبقي ~%1$d د)</string>
+    <string name="battery_care_cal_stage3_short">نشط (المرحلة 3/3): افصل الشاحن وانتظر دقيقتين ثم اضغط للإنهاء</string>
+    <string name="battery_care_cal_stage_ready_short">جاهز للإنهاء! اضغط لإتمام معايرة الهاردوير</string>
+    <string name="battery_care_cal_completed_fmt">آخر معايرة كاملة: %1$s</string>
+
+    <string name="battery_care_reset_stats_title">تصفير إحصائيات استهلاك أندرويد (BatteryStats)</string>
+    <string name="battery_care_reset_stats_summary">مسح سجل الاستهلاك التالف وإصلاح تقديرات الوقت المتبقي غير الدقيقة</string>
+    <string name="battery_care_reset_stats_last_fmt">آخر تصفير للإحصائيات: %1$s</string>
+    <string name="battery_care_reset_stats_confirm_msg">سيتم مسح رسم استهلاك البطارية وسجل تقدير الوقت المتبقي في أندرويد دون التأثير على أي تطبيقات أو بيانات.</string>
+    <string name="battery_care_reset_stats_running">جاري تصفير إحصائيات BatteryStats…</string>
+    <string name="battery_care_reset_stats_done">تم تصفير إحصائيات استهلاك البطارية بنجاح</string>
+
+    <string name="battery_care_reset_cap_title">إعادة ضبط السعة المتعلّمة (بعد تغيير البطارية)</string>
+    <string name="battery_care_reset_cap_summary">إرجاع السعة المتعلّمة في ذاكرة BMS إلى السعة التصميمية — يُستخدم فقط بعد تركيب بطارية جديدة أو عند تعليق القراءة</string>
+    <string name="battery_care_reset_cap_confirm_msg_fmt">السعة المتعلّمة الحالية: %1$d mAh\nالسعة التصميمية: %2$d mAh\n\nلا تقم بهذا الإجراء إلا إذا ركّبت بطارية جديدة أو كانت السعة المتعلّمة عالقة بقيمة خاطئة. في البطارية القديمة قد يعطي ذلك تقديراً أعلى مؤقتاً حتى يُعاد تعلّمها.</string>
+
+    <!-- القسم 4: فحص صحة البطارية -->
+    <string name="battery_care_cat_health">إعادة فحص صحة البطارية الشامل</string>
+    <string name="battery_care_health_audit_title">إعادة فحص صحة البطارية الآن (10 ثوانٍ)</string>
+    <string name="battery_care_health_audit_summary">فحص متعدد النقاط للسعة الفعلية (SoH)، المقاومة الداخلية (ESR)، هبوط الجهد تحت الحمل، الدورات وأصالة الخلية</string>
+    <string name="battery_care_health_audit_last_fmt">آخر فحص: %1$s (%2$d/100) • %3$s</string>
+    <string name="battery_care_health_running_fmt">جاري فحص صحة البطارية (%1$d/%2$d ث)…</string>
+    <string name="battery_care_health_dialog_title">تقرير فحص صحة البطارية</string>
+    <string name="battery_care_health_dialog_score_fmt">تقييم الصحة الإجمالي: %1$d / 100 (%2$s)</string>
+    <string name="battery_care_health_no_issues">جميع فحوصات هاردوير البطارية سليمة تماماً.</string>
+    <string name="battery_care_health_details_title">تفاصيل صحة الهاردوير</string>
+    <string name="battery_care_detail_capacity_fmt">السعة الفعلية: %1$d / %2$d mAh (%3$s%%)</string>
+    <string name="battery_care_detail_esr_fmt">المقاومة الداخلية (ESR): %1$d mΩ (القياسية %2$s)</string>
+    <string name="battery_care_detail_dyn_imp_fmt">المعاوقة الديناميكية تحت الحمل: %1$d mΩ</string>
+    <string name="battery_care_detail_cycles_fmt">عدد دورات الشحن: %1$d</string>
+    <string name="battery_care_detail_auth_fmt">شريحة التحقق من الأصالة (DS28E16): %1$s</string>
+    <string name="battery_care_auth_genuine">بطارية شاومي أصلية</string>
+    <string name="battery_care_auth_unverified">بطارية غير موثّقة / بديلة</string>
+    <string name="battery_care_detail_temp_fmt">حرارة البطارية: %1$s°C</string>
+    <string name="battery_care_detail_unavailable">قراءات الهاردوير غير متوفرة على هذه النواة</string>
+    <string name="battery_care_findings_header">النتائج والتشخيص:</string>
+
+    <!-- نافذة تقرير اختبار الشاحن -->
+    <string name="battery_care_charger_running_fmt">جاري فحص الشاحن والكابل (%1$d/%2$d ث)…</string>
+    <string name="battery_care_charger_unplugged_aborted">تم فصل الشاحن — أُلغي الاختبار</string>
+    <string name="battery_care_chg_dialog_title">تقرير فحص الشاحن والكابل</string>
+    <string name="battery_care_chg_dialog_verdict_fmt">النتيجة: %1$s</string>
+    <string name="battery_care_chg_dialog_power_fmt">قدرة الشحن: متوسط %1$s واط (ذروة %2$s واط)</string>
+    <string name="battery_care_chg_dialog_current_fmt">التيار الصافي: متوسط %1$d mA (أدنى %2$d / أعلى %3$d mA)</string>
+    <string name="battery_care_chg_dialog_vbus_fmt">جهد الشاحن VBUS: متوسط %1$sV (أدنى %2$sV)</string>
+    <string name="battery_care_chg_dialog_stability_fmt">درجة ثبات التيار: %1$d%%</string>
+    <string name="battery_care_chg_dialog_eff_fmt">كفاءة مسار الشحن: %1$d%%</string>
+
+    <string name="battery_care_verdict_fast_healthy">شحن سريع سليم</string>
+    <string name="battery_care_verdict_normal_healthy">شحن قياسي سليم</string>
+    <string name="battery_care_verdict_slow_weak">شحن بطيء — شاحن ضعيف أو كابل مقاومته عالية</string>
+    <string name="battery_care_verdict_fake_unstable">تم اكتشاف شحن وهمي أو غير مستقر!</string>
+    <string name="battery_care_verdict_limited">الشحن محدود حالياً بسبب Bypass أو الحرارة أو امتلاء البطارية</string>
+
+    <!-- أسباب التشخيص والمشاكل -->
+    <string name="battery_care_reason_draining_plugged">البطارية تفرغ فعلياً رغم توصيل الشاحن</string>
+    <string name="battery_care_reason_net_zero">تيار الشحن الواصل للبطارية شبه معدوم</string>
+    <string name="battery_care_reason_usb_floating">وضع USB Floating (خطوط بيانات الكابل تالفة أو شاحن غير أصلي)</string>
+    <string name="battery_care_reason_vbus_collapse">هبوط جهد الشاحن (VBUS) تحت 4.5V أثناء التحميل</string>
+    <string name="battery_care_reason_aicl_collapse">قام AICL بخفض التيار بسبب هبوط الجهد في الكابل أو الشاحن</string>
+    <string name="battery_care_reason_unstable_jitter">تذبذب حاد في تيار الشحن أو انقطاعات متكررة</string>
+    <string name="battery_care_reason_poor_efficiency">فقد طاقة مرتفع غير طبيعي بين مدخل USB والبطارية</string>
+    <string name="battery_care_reason_moisture">تنبيه بوجود رطوبة أو اتساخ في منفذ الشحن USB-C</string>
+    <string name="battery_care_reason_thermal">الحماية الحرارية تحدّ من سرعة الشحن حالياً</string>
+    <string name="battery_care_reason_high_soc">البطارية فوق 95% — تباطؤ طبيعي في مرحلة التشبع</string>
+    <string name="battery_care_reason_bypass">وضع الشحن المباشر (Bypass) أو تعليق الدخل مفعّل</string>
+
+    <string name="battery_care_issue_low_soh">انخفضت السعة الفعلية للبطارية دون 80% من السعة التصميمية</string>
+    <string name="battery_care_issue_high_esr">ارتفاع المقاومة الداخلية (ESR) — قد يسبب هبوطاً سريعاً للنسبة تحت الضغط</string>
+    <string name="battery_care_issue_voltage_sag">تم رصد هبوط جهد ملحوظ تحت الحمل</string>
+    <string name="battery_care_issue_high_cycles">ارتفاع عدد دورات الشحن التراكمية للبطارية</string>
+    <string name="battery_care_issue_soc_drift">تفاوت بين النسبة المعروضة وقراءة BMS/OCV — يُنصح بإعادة المعايرة الفورية</string>
+    <string name="battery_care_issue_thermal">حرارة البطارية مرتفعة — اترك الهاتف يبرد قبل إجراء المعايرة</string>
+    <string name="battery_care_issue_moisture">منفذ USB-C أبلغ عن رطوبة أو خلل في التوصيل</string>
+    <string name="battery_care_issue_unverified">فشل التحقق من أصالة الخلية عبر شريحة DS28E16</string>
+
+    <!-- الإشعارات -->
+    <string name="battery_care_notif_channel_alerts">تنبيهات الشحن الوهمي</string>
+    <string name="battery_care_notif_channel_alerts_desc">ينبهك فور اكتشاف شحن وهمي أو تفريغ أثناء التوصيل أو ضعف في الكابل والشاحن</string>
+    <string name="battery_care_notif_channel_calibration">مساعد معايرة البطارية</string>
+    <string name="battery_care_notif_channel_calibration_desc">إشعارات مراحل دورة المعايرة الكاملة للبطارية</string>
+    <string name="battery_care_notif_fake_title">تحذير: تم اكتشاف شحن وهمي أو غير مستقر</string>
+    <string name="battery_care_notif_fake_body_fmt">%1$s (%2$d mA • جهد %3$sV). جرّب إعادة تعيير الشحن أو افحص الكابل والشاحن.</string>
+    <string name="battery_care_notif_action_renegotiate">إعادة تعيير الشحن</string>
+    <string name="battery_care_cal_notif_unplug_title">اكتمل تشبع البطارية عند 100%</string>
+    <string name="battery_care_cal_notif_unplug_body">افصل الشاحن واترك الهاتف يرتاح لمدة دقيقتين لاستقرار جهد الدائرة المفتوحة (OCV).</string>
+    <string name="battery_care_cal_notif_ready_title">جاهز لإنهاء معايرة البطارية</string>
+    <string name="battery_care_cal_notif_ready_body">انتهت فترة استقرار الجهد. اضغط لفتح فحص البطارية وإنهاء ضبط مقياس الوقود.</string>
+
+    <!-- القائمة والرسائل العامة والتذييل -->
+    <string name="battery_care_clear_history_title">مسح سجل الفحوصات</string>
+    <string name="battery_care_clear_history_msg">هل تريد مسح تقارير فحص الصحة واختبارات الشاحن وتواريخ آخر معايرة المحفوظة؟</string>
+    <string name="battery_care_clear_confirm">مسح</string>
+    <string name="battery_care_clear_done">تم مسح سجل الفحوصات</string>
+    <string name="battery_care_busy_toast">هناك عملية فحص أو معايرة قيد التنفيذ بالفعل</string>
+    <string name="battery_care_plug_charger_first">يرجى توصيل الشاحن أولاً</string>
+    <string name="battery_care_proceed">متابعة</string>
+    <string name="battery_care_action_failed">تعذّر تنفيذ العملية على هذه النواة أو في الحالة الحالية</string>
+    <string name="battery_care_footer_note">تعمل المعايرة مباشرة عبر أوامر هاردوير شريحة PMI632 (إعادة قياس S7 OCV في QGauge وإعادة تفاوض APSD/AICL في SMB5) دون أي تعديل على أقسام النظام. يُفضّل دائماً استخدام المعايرة الهاردويرية بدلاً من تفريغ بطاريات الليثيوم حتى 0%.</string>
 </resources>
