@@ -1,0 +1,67 @@
+//
+// AxionFx Native System Integration (pulled from live ROM)
+//
+
+android_app_import {
+    name: "AxionFx",
+    apk: "AxionFx.apk",
+    presigned: true,
+    preprocessed: true,
+    privileged: true,
+    dex_preopt: {
+        enabled: false,
+    },
+}
+
+sh_binary {
+    name: "axionfx-boot.sh",
+    src: "bin/axionfx-boot.sh",
+}
+
+sh_binary {
+    name: "axionfx-clean.sh",
+    src: "bin/axionfx-clean.sh",
+}
+
+sh_binary {
+    name: "axionfx-restart.sh",
+    src: "bin/axionfx-restart.sh",
+}
+
+cc_prebuilt_library_shared {
+    name: "libaxionfx_legacy",
+    compile_multilib: "both",
+    target: {
+        android_arm64: {
+            srcs: ["soundfx/lib64/libaxionfx_legacy.so"],
+        },
+        android_arm: {
+            srcs: ["soundfx/lib/libaxionfx_legacy.so"],
+        },
+    },
+    relative_install_path: "soundfx",
+    soc_specific: true,
+    strip: {
+        none: true,
+    },
+    check_elf_files: false,
+}
+
+cc_prebuilt_library_shared {
+    name: "libjamesdsp",
+    compile_multilib: "both",
+    target: {
+        android_arm64: {
+            srcs: ["soundfx/lib64/libjamesdsp.so"],
+        },
+        android_arm: {
+            srcs: ["soundfx/lib/libjamesdsp.so"],
+        },
+    },
+    relative_install_path: "soundfx",
+    soc_specific: true,
+    strip: {
+        none: true,
+    },
+    check_elf_files: false,
+}

@@ -1,0 +1,23 @@
+# AxionFx Native System Integration
+
+service axionfx_boot /system/bin/sh /system/bin/axionfx-boot.sh
+    class late_start
+    user shell
+    group shell log readproc
+    seclabel u:r:shell:s0
+    oneshot
+    disabled
+
+service axionfx_restart /system/bin/sh /system/bin/axionfx-restart.sh
+    class late_start
+    user shell
+    group shell log readproc
+    seclabel u:r:shell:s0
+    oneshot
+    disabled
+
+on property:sys.boot_completed=1
+    start axionfx_boot
+
+on property:init.svc.audioserver=restarting
+    start axionfx_restart

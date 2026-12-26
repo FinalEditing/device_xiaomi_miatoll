@@ -1,5 +1,7 @@
 # Audio
 audio.offload.min.duration.secs=30
+ro.audio.ignore_effects=false
+ro.axion.music_stream=false
 
 # Camera
 persist.sys.cam.skip_detach_image=true

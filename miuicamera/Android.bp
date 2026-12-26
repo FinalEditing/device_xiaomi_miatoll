@@ -4,9 +4,22 @@
 // SPDX-License-Identifier: Apache-2.0
 //
 
-cc_library {
+// Zero-su Qigsaw & BnProducerListener shim pulled from live ROM (/system/lib64 & /system/lib)
+cc_prebuilt_library_shared {
     name: "libgui_shim_miuicamera",
-    srcs: ["libgui_shim_miuicamera.c"],
+    compile_multilib: "both",
+    target: {
+        android_arm64: {
+            srcs: ["prebuilt/lib64/libgui_shim_miuicamera.so"],
+        },
+        android_arm: {
+            srcs: ["prebuilt/lib/libgui_shim_miuicamera.so"],
+        },
+    },
+    strip: {
+        none: true,
+    },
+    check_elf_files: false,
 }
 
 // Shared Java libraries required by MiuiExtraPhoto (gson.jar) and MiuiScanner (miui-stat.jar)
@@ -36,6 +49,7 @@ genrule {
         "MiuiCamera/MiuiCamera.apk00",
         "MiuiCamera/MiuiCamera.apk01",
         "MiuiCamera/MiuiCamera.apk02",
+        "MiuiCamera/MiuiCamera.apk03",
     ],
     out: ["MiuiCamera.apk"],
     cmd: "cat $(in) > $(out)",
@@ -56,234 +70,323 @@ install_symlink {
     installed_location: "priv-app/MiuiCamera/lib/arm64/libAIPOSE.so",
     symlink_target: "/system/lib/miuicamera/libAIPOSE.so",
 }
-
 install_symlink {
     name: "MiuiCamera_lib_libCameraEffectJNI_so",
     installed_location: "priv-app/MiuiCamera/lib/arm64/libCameraEffectJNI.so",
     symlink_target: "/system/lib/miuicamera/libCameraEffectJNI.so",
 }
-
 install_symlink {
     name: "MiuiCamera_lib_libDocumentProcess_so",
     installed_location: "priv-app/MiuiCamera/lib/arm64/libDocumentProcess.so",
     symlink_target: "/system/lib/miuicamera/libDocumentProcess.so",
 }
-
 install_symlink {
     name: "MiuiCamera_lib_libMiVideoSDK_so",
     installed_location: "priv-app/MiuiCamera/lib/arm64/libMiVideoSDK.so",
     symlink_target: "/system/lib/miuicamera/libMiVideoSDK.so",
 }
-
 install_symlink {
     name: "MiuiCamera_lib_libSNPE_so",
     installed_location: "priv-app/MiuiCamera/lib/arm64/libSNPE.so",
     symlink_target: "/system/lib/miuicamera/libSNPE.so",
 }
-
 install_symlink {
     name: "MiuiCamera_lib_libYuvWatermark_so",
     installed_location: "priv-app/MiuiCamera/lib/arm64/libYuvWatermark.so",
     symlink_target: "/system/lib/miuicamera/libYuvWatermark.so",
 }
-
+install_symlink {
+    name: "MiuiCamera_lib_libarcsoft_wideselfie_so",
+    installed_location: "priv-app/MiuiCamera/lib/arm64/libarcsoft_wideselfie.so",
+    symlink_target: "/system/lib/miuicamera/libarcsoft_wideselfie.so",
+}
 install_symlink {
     name: "MiuiCamera_lib_libcxx_so",
     installed_location: "priv-app/MiuiCamera/lib/arm64/libc++.so",
     symlink_target: "/system/lib/miuicamera/libc++.so",
 }
-
 install_symlink {
     name: "MiuiCamera_lib_libcxx_shared_so",
     installed_location: "priv-app/MiuiCamera/lib/arm64/libc++_shared.so",
     symlink_target: "/system/lib/miuicamera/libc++_shared.so",
 }
-
+install_symlink {
+    name: "MiuiCamera_lib_libcamera_ambilight_ambt_qcom_so",
+    installed_location: "priv-app/MiuiCamera/lib/arm64/libcamera_ambilight_ambt_qcom.so",
+    symlink_target: "/system/lib/miuicamera/libcamera_ambilight_ambt_qcom.so",
+}
+install_symlink {
+    name: "MiuiCamera_lib_libcamera_ambilight_utils_qcom_so",
+    installed_location: "priv-app/MiuiCamera/lib/arm64/libcamera_ambilight_utils_qcom.so",
+    symlink_target: "/system/lib/miuicamera/libcamera_ambilight_utils_qcom.so",
+}
+install_symlink {
+    name: "MiuiCamera_lib_libcamera_arcsoft_beautyshot_so",
+    installed_location: "priv-app/MiuiCamera/lib/arm64/libcamera_arcsoft_beautyshot.so",
+    symlink_target: "/system/lib/miuicamera/libcamera_arcsoft_beautyshot.so",
+}
+install_symlink {
+    name: "MiuiCamera_lib_libcamera_beauty_mpbase_so",
+    installed_location: "priv-app/MiuiCamera/lib/arm64/libcamera_beauty_mpbase.so",
+    symlink_target: "/system/lib/miuicamera/libcamera_beauty_mpbase.so",
+}
 install_symlink {
     name: "MiuiCamera_lib_libcamera_memory_util_jni_so",
     installed_location: "priv-app/MiuiCamera/lib/arm64/libcamera_memory_util_jni.so",
     symlink_target: "/system/lib/miuicamera/libcamera_memory_util_jni.so",
 }
-
 install_symlink {
     name: "MiuiCamera_lib_libcamera_mi_handgesture_so",
     installed_location: "priv-app/MiuiCamera/lib/arm64/libcamera_mi_handgesture.so",
     symlink_target: "/system/lib/miuicamera/libcamera_mi_handgesture.so",
 }
-
+install_symlink {
+    name: "MiuiCamera_lib_libcamera_mialgo_ambilight_so",
+    installed_location: "priv-app/MiuiCamera/lib/arm64/libcamera_mialgo_ambilight.so",
+    symlink_target: "/system/lib/miuicamera/libcamera_mialgo_ambilight.so",
+}
 install_symlink {
     name: "MiuiCamera_lib_libcamera_requestutil_jni_so",
     installed_location: "priv-app/MiuiCamera/lib/arm64/libcamera_requestutil_jni.so",
     symlink_target: "/system/lib/miuicamera/libcamera_requestutil_jni.so",
 }
-
 install_symlink {
     name: "MiuiCamera_lib_libcamera_video_mein_algo_jni_so",
     installed_location: "priv-app/MiuiCamera/lib/arm64/libcamera_video_mein_algo_jni.so",
     symlink_target: "/system/lib/miuicamera/libcamera_video_mein_algo_jni.so",
 }
-
+install_symlink {
+    name: "MiuiCamera_lib_libcamera_wideselfie_mpbase_so",
+    installed_location: "priv-app/MiuiCamera/lib/arm64/libcamera_wideselfie_mpbase.so",
+    symlink_target: "/system/lib/miuicamera/libcamera_wideselfie_mpbase.so",
+}
 install_symlink {
     name: "MiuiCamera_lib_libcamera_yuv_jni_so",
     installed_location: "priv-app/MiuiCamera/lib/arm64/libcamera_yuv_jni.so",
     symlink_target: "/system/lib/miuicamera/libcamera_yuv_jni.so",
 }
-
 install_symlink {
     name: "MiuiCamera_lib_libdmabufheap_so",
     installed_location: "priv-app/MiuiCamera/lib/arm64/libdmabufheap.so",
     symlink_target: "/system/lib/miuicamera/libdmabufheap.so",
 }
-
+install_symlink {
+    name: "MiuiCamera_lib_libfenshen_snpe_so",
+    installed_location: "priv-app/MiuiCamera/lib/arm64/libfenshen_snpe.so",
+    symlink_target: "/system/lib/miuicamera/libfenshen_snpe.so",
+}
+install_symlink {
+    name: "MiuiCamera_lib_libfenshen_snpe_real_so",
+    installed_location: "priv-app/MiuiCamera/lib/arm64/libfenshen_snpe_real.so",
+    symlink_target: "/system/lib/miuicamera/libfenshen_snpe_real.so",
+}
+install_symlink {
+    name: "MiuiCamera_lib_libffmpeg_so",
+    installed_location: "priv-app/MiuiCamera/lib/arm64/libffmpeg.so",
+    symlink_target: "/system/lib/miuicamera/libffmpeg.so",
+}
 install_symlink {
     name: "MiuiCamera_lib_libijkffmpeg_so",
     installed_location: "priv-app/MiuiCamera/lib/arm64/libijkffmpeg.so",
     symlink_target: "/system/lib/miuicamera/libijkffmpeg.so",
 }
-
 install_symlink {
     name: "MiuiCamera_lib_libijkplayer_so",
     installed_location: "priv-app/MiuiCamera/lib/arm64/libijkplayer.so",
     symlink_target: "/system/lib/miuicamera/libijkplayer.so",
 }
-
 install_symlink {
     name: "MiuiCamera_lib_libijksdl_so",
     installed_location: "priv-app/MiuiCamera/lib/arm64/libijksdl.so",
     symlink_target: "/system/lib/miuicamera/libijksdl.so",
 }
-
 install_symlink {
     name: "MiuiCamera_lib_libion_so",
     installed_location: "priv-app/MiuiCamera/lib/arm64/libion.so",
     symlink_target: "/system/lib/miuicamera/libion.so",
 }
-
+install_symlink {
+    name: "MiuiCamera_lib_libjni_arcsoft_beautyshot_so",
+    installed_location: "priv-app/MiuiCamera/lib/arm64/libjni_arcsoft_beautyshot.so",
+    symlink_target: "/system/lib/miuicamera/libjni_arcsoft_beautyshot.so",
+}
+install_symlink {
+    name: "MiuiCamera_lib_libjni_wideselfie_so",
+    installed_location: "priv-app/MiuiCamera/lib/arm64/libjni_wideselfie.so",
+    symlink_target: "/system/lib/miuicamera/libjni_wideselfie.so",
+}
 install_symlink {
     name: "MiuiCamera_lib_libjpeg_so",
     installed_location: "priv-app/MiuiCamera/lib/arm64/libjpeg.so",
     symlink_target: "/system/lib/miuicamera/libjpeg.so",
 }
-
+install_symlink {
+    name: "MiuiCamera_lib_libmialgo_ai_vision_so",
+    installed_location: "priv-app/MiuiCamera/lib/arm64/libmialgo_ai_vision.so",
+    symlink_target: "/system/lib/miuicamera/libmialgo_ai_vision.so",
+}
 install_symlink {
     name: "MiuiCamera_lib_libmialgo_saliency_so",
     installed_location: "priv-app/MiuiCamera/lib/arm64/libmialgo_saliency.so",
     symlink_target: "/system/lib/miuicamera/libmialgo_saliency.so",
 }
-
 install_symlink {
     name: "MiuiCamera_lib_libmialgo_saliency_jni_so",
     installed_location: "priv-app/MiuiCamera/lib/arm64/libmialgo_saliency_jni.so",
     symlink_target: "/system/lib/miuicamera/libmialgo_saliency_jni.so",
 }
-
 install_symlink {
     name: "MiuiCamera_lib_libmiffmpeg_so",
     installed_location: "priv-app/MiuiCamera/lib/arm64/libmiffmpeg.so",
     symlink_target: "/system/lib/miuicamera/libmiffmpeg.so",
 }
-
+install_symlink {
+    name: "MiuiCamera_lib_libmiocr_so",
+    installed_location: "priv-app/MiuiCamera/lib/arm64/libmiocr.so",
+    symlink_target: "/system/lib/miuicamera/libmiocr.so",
+}
 install_symlink {
     name: "MiuiCamera_lib_libmiocr_wrapper_so",
     installed_location: "priv-app/MiuiCamera/lib/arm64/libmiocr_wrapper.so",
     symlink_target: "/system/lib/miuicamera/libmiocr_wrapper.so",
 }
-
 install_symlink {
     name: "MiuiCamera_lib_libmiuiblursdk_so",
     installed_location: "priv-app/MiuiCamera/lib/arm64/libmiuiblursdk.so",
     symlink_target: "/system/lib/miuicamera/libmiuiblursdk.so",
 }
-
+install_symlink {
+    name: "MiuiCamera_lib_libmorpho_memory_allocator_so",
+    installed_location: "priv-app/MiuiCamera/lib/arm64/libmorpho_memory_allocator.so",
+    symlink_target: "/system/lib/miuicamera/libmorpho_memory_allocator.so",
+}
+install_symlink {
+    name: "MiuiCamera_lib_libmorpho_panorama_gp3_so",
+    installed_location: "priv-app/MiuiCamera/lib/arm64/libmorpho_panorama_gp3.so",
+    symlink_target: "/system/lib/miuicamera/libmorpho_panorama_gp3.so",
+}
+install_symlink {
+    name: "MiuiCamera_lib_libmorpho_sensor_fusion_so",
+    installed_location: "priv-app/MiuiCamera/lib/arm64/libmorpho_sensor_fusion.so",
+    symlink_target: "/system/lib/miuicamera/libmorpho_sensor_fusion.so",
+}
 install_symlink {
     name: "MiuiCamera_lib_libmulti_wakeup_engine_so",
     installed_location: "priv-app/MiuiCamera/lib/arm64/libmulti-wakeup-engine.so",
     symlink_target: "/system/lib/miuicamera/libmulti-wakeup-engine.so",
 }
-
+install_symlink {
+    name: "MiuiCamera_lib_libphoto_hdr_64mp_so",
+    installed_location: "priv-app/MiuiCamera/lib/arm64/libphoto_hdr_64mp.so",
+    symlink_target: "/system/lib/miuicamera/libphoto_hdr_64mp.so",
+}
+install_symlink {
+    name: "MiuiCamera_lib_libphoto_hdr_front_so",
+    installed_location: "priv-app/MiuiCamera/lib/arm64/libphoto_hdr_front.so",
+    symlink_target: "/system/lib/miuicamera/libphoto_hdr_front.so",
+}
+install_symlink {
+    name: "MiuiCamera_lib_libphoto_hdr_rear_so",
+    installed_location: "priv-app/MiuiCamera/lib/arm64/libphoto_hdr_rear.so",
+    symlink_target: "/system/lib/miuicamera/libphoto_hdr_rear.so",
+}
+install_symlink {
+    name: "MiuiCamera_lib_librecord_video_so",
+    installed_location: "priv-app/MiuiCamera/lib/arm64/librecord_video.so",
+    symlink_target: "/system/lib/miuicamera/librecord_video.so",
+}
 install_symlink {
     name: "MiuiCamera_lib_librender_engine_so",
     installed_location: "priv-app/MiuiCamera/lib/arm64/librender_engine.so",
     symlink_target: "/system/lib/miuicamera/librender_engine.so",
 }
-
 install_symlink {
     name: "MiuiCamera_lib_libsnpe_dsp_domains_v2_so",
     installed_location: "priv-app/MiuiCamera/lib/arm64/libsnpe_dsp_domains_v2.so",
     symlink_target: "/system/lib/miuicamera/libsnpe_dsp_domains_v2.so",
 }
-
 install_symlink {
     name: "MiuiCamera_lib_libsnpe_dsp_skel_so",
     installed_location: "priv-app/MiuiCamera/lib/arm64/libsnpe_dsp_skel.so",
     symlink_target: "/system/lib/miuicamera/libsnpe_dsp_skel.so",
 }
-
 install_symlink {
     name: "MiuiCamera_lib_libsnpe_dsp_v65_domains_v2_skel_so",
     installed_location: "priv-app/MiuiCamera/lib/arm64/libsnpe_dsp_v65_domains_v2_skel.so",
     symlink_target: "/system/lib/miuicamera/libsnpe_dsp_v65_domains_v2_skel.so",
 }
-
 install_symlink {
     name: "MiuiCamera_lib_libsnpe_dsp_v66_domains_v2_skel_so",
     installed_location: "priv-app/MiuiCamera/lib/arm64/libsnpe_dsp_v66_domains_v2_skel.so",
     symlink_target: "/system/lib/miuicamera/libsnpe_dsp_v66_domains_v2_skel.so",
 }
-
 install_symlink {
     name: "MiuiCamera_lib_libsymphony_cpu_so",
     installed_location: "priv-app/MiuiCamera/lib/arm64/libsymphony-cpu.so",
     symlink_target: "/system/lib/miuicamera/libsymphony-cpu.so",
 }
-
 install_symlink {
     name: "MiuiCamera_lib_libtailor_so",
     installed_location: "priv-app/MiuiCamera/lib/arm64/libtailor.so",
     symlink_target: "/system/lib/miuicamera/libtailor.so",
 }
-
 install_symlink {
     name: "MiuiCamera_lib_libturbojpeg_so",
     installed_location: "priv-app/MiuiCamera/lib/arm64/libturbojpeg.so",
     symlink_target: "/system/lib/miuicamera/libturbojpeg.so",
 }
-
 install_symlink {
     name: "MiuiCamera_lib_libvideo_extra_color_converter_so",
     installed_location: "priv-app/MiuiCamera/lib/arm64/libvideo_extra_color_converter.so",
     symlink_target: "/system/lib/miuicamera/libvideo_extra_color_converter.so",
 }
-
 install_symlink {
     name: "MiuiCamera_lib_libvideo_extra_interpolator_so",
     installed_location: "priv-app/MiuiCamera/lib/arm64/libvideo_extra_interpolator.so",
     symlink_target: "/system/lib/miuicamera/libvideo_extra_interpolator.so",
 }
-
+install_symlink {
+    name: "MiuiCamera_lib_libvideo_extra_interpolator_real_so",
+    installed_location: "priv-app/MiuiCamera/lib/arm64/libvideo_extra_interpolator_real.so",
+    symlink_target: "/system/lib/miuicamera/libvideo_extra_interpolator_real.so",
+}
+install_symlink {
+    name: "MiuiCamera_lib_libvvmediaeditor_so",
+    installed_location: "priv-app/MiuiCamera/lib/arm64/libvvmediaeditor.so",
+    symlink_target: "/system/lib/miuicamera/libvvmediaeditor.so",
+}
+install_symlink {
+    name: "MiuiCamera_lib_libvvmediaeditor_real_so",
+    installed_location: "priv-app/MiuiCamera/lib/arm64/libvvmediaeditor_real.so",
+    symlink_target: "/system/lib/miuicamera/libvvmediaeditor_real.so",
+}
 install_symlink {
     name: "MiuiCamera_lib_libxcrash_so",
     installed_location: "priv-app/MiuiCamera/lib/arm64/libxcrash.so",
     symlink_target: "/system/lib/miuicamera/libxcrash.so",
 }
-
 install_symlink {
     name: "MiuiCamera_lib_libxcrash_dumper_so",
     installed_location: "priv-app/MiuiCamera/lib/arm64/libxcrash_dumper.so",
     symlink_target: "/system/lib/miuicamera/libxcrash_dumper.so",
 }
-
+install_symlink {
+    name: "MiuiCamera_lib_libxmi_slow_motion_mein_so",
+    installed_location: "priv-app/MiuiCamera/lib/arm64/libxmi_slow_motion_mein.so",
+    symlink_target: "/system/lib/miuicamera/libxmi_slow_motion_mein.so",
+}
 install_symlink {
     name: "MiuiCamera_lib_libyuv_so",
     installed_location: "priv-app/MiuiCamera/lib/arm64/libyuv.so",
     symlink_target: "/system/lib/miuicamera/libyuv.so",
 }
 
-// Import MiuiCamera as an Android prebuilt application
+// Import MiuiCamera as an Android prebuilt application (presigned to match live ROM MiuiCameraMod cert)
 android_app_import {
     name: "MiuiCamera",
     apk: ":merge_miui_camera",
-    certificate: "platform",
+    presigned: true,
+    preprocessed: true,
     overrides: [
         "Snap",
         "Camera2",
@@ -298,25 +401,46 @@ android_app_import {
         "MiuiCamera_lib_libMiVideoSDK_so",
         "MiuiCamera_lib_libSNPE_so",
         "MiuiCamera_lib_libYuvWatermark_so",
+        "MiuiCamera_lib_libarcsoft_wideselfie_so",
         "MiuiCamera_lib_libcxx_so",
         "MiuiCamera_lib_libcxx_shared_so",
+        "MiuiCamera_lib_libcamera_ambilight_ambt_qcom_so",
+        "MiuiCamera_lib_libcamera_ambilight_utils_qcom_so",
+        "MiuiCamera_lib_libcamera_arcsoft_beautyshot_so",
+        "MiuiCamera_lib_libcamera_beauty_mpbase_so",
         "MiuiCamera_lib_libcamera_memory_util_jni_so",
         "MiuiCamera_lib_libcamera_mi_handgesture_so",
+        "MiuiCamera_lib_libcamera_mialgo_ambilight_so",
         "MiuiCamera_lib_libcamera_requestutil_jni_so",
         "MiuiCamera_lib_libcamera_video_mein_algo_jni_so",
+        "MiuiCamera_lib_libcamera_wideselfie_mpbase_so",
         "MiuiCamera_lib_libcamera_yuv_jni_so",
         "MiuiCamera_lib_libdmabufheap_so",
+        "MiuiCamera_lib_libfenshen_snpe_so",
+        "MiuiCamera_lib_libfenshen_snpe_real_so",
+        "MiuiCamera_lib_libffmpeg_so",
         "MiuiCamera_lib_libijkffmpeg_so",
         "MiuiCamera_lib_libijkplayer_so",
         "MiuiCamera_lib_libijksdl_so",
         "MiuiCamera_lib_libion_so",
+        "MiuiCamera_lib_libjni_arcsoft_beautyshot_so",
+        "MiuiCamera_lib_libjni_wideselfie_so",
         "MiuiCamera_lib_libjpeg_so",
+        "MiuiCamera_lib_libmialgo_ai_vision_so",
         "MiuiCamera_lib_libmialgo_saliency_so",
         "MiuiCamera_lib_libmialgo_saliency_jni_so",
         "MiuiCamera_lib_libmiffmpeg_so",
+        "MiuiCamera_lib_libmiocr_so",
         "MiuiCamera_lib_libmiocr_wrapper_so",
         "MiuiCamera_lib_libmiuiblursdk_so",
+        "MiuiCamera_lib_libmorpho_memory_allocator_so",
+        "MiuiCamera_lib_libmorpho_panorama_gp3_so",
+        "MiuiCamera_lib_libmorpho_sensor_fusion_so",
         "MiuiCamera_lib_libmulti_wakeup_engine_so",
+        "MiuiCamera_lib_libphoto_hdr_64mp_so",
+        "MiuiCamera_lib_libphoto_hdr_front_so",
+        "MiuiCamera_lib_libphoto_hdr_rear_so",
+        "MiuiCamera_lib_librecord_video_so",
         "MiuiCamera_lib_librender_engine_so",
         "MiuiCamera_lib_libsnpe_dsp_domains_v2_so",
         "MiuiCamera_lib_libsnpe_dsp_skel_so",
@@ -327,8 +451,12 @@ android_app_import {
         "MiuiCamera_lib_libturbojpeg_so",
         "MiuiCamera_lib_libvideo_extra_color_converter_so",
         "MiuiCamera_lib_libvideo_extra_interpolator_so",
+        "MiuiCamera_lib_libvideo_extra_interpolator_real_so",
+        "MiuiCamera_lib_libvvmediaeditor_so",
+        "MiuiCamera_lib_libvvmediaeditor_real_so",
         "MiuiCamera_lib_libxcrash_so",
         "MiuiCamera_lib_libxcrash_dumper_so",
+        "MiuiCamera_lib_libxmi_slow_motion_mein_so",
         "MiuiCamera_lib_libyuv_so",
     ],
     owner: "xiaomi",

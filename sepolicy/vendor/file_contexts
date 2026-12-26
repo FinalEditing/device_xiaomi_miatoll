@@ -1,5 +1,7 @@
 # Audio
 /dev/socket/audio_hw_socket                                                   u:object_r:audio_socket:s0
+/vendor/lib(64)?/soundfx/libaxionfx_legacy\.so                                u:object_r:vendor_file:s0
+/vendor/lib(64)?/soundfx/libjamesdsp\.so                                      u:object_r:vendor_file:s0
 
 # Camera
 /mnt/vendor/persist/camera(/.*)?                                              u:object_r:camera_persist_file:s0
@@ -43,6 +45,7 @@
 /vendor/lib64/libmialgo_basic\.so                                             u:object_r:same_process_hal_file:s0
 /vendor/lib64/libmialgo_utils\.so                                             u:object_r:same_process_hal_file:s0
 /vendor/lib64/libmialgoengine\.so                                             u:object_r:same_process_hal_file:s0
+/vendor/lib64/libmialgoengine_real\.so                                        u:object_r:same_process_hal_file:s0
 /vendor/lib64/libmibokeh_712\.so                                              u:object_r:same_process_hal_file:s0
 /vendor/lib64/libmpbase\.so                                                   u:object_r:same_process_hal_file:s0
 /vendor/lib64/libsdk_sr\.so                                                   u:object_r:same_process_hal_file:s0

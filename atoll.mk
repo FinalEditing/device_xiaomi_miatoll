@@ -58,6 +58,21 @@ $(call soong_config_set,libcameraservice,ext_lib,//$(LOCAL_PATH):libcameraservic
 # Camera (Shim MiuiCamera libs)
 PRODUCT_PACKAGES += libgui_shim_miuicamera
 
+# AxionFx & Ainur JamesDSP native system integration
+PRODUCT_PACKAGES += \
+    AxionFx \
+    axionfx-boot.sh \
+    axionfx-clean.sh \
+    axionfx-restart.sh \
+    libaxionfx_legacy \
+    libjamesdsp
+
+PRODUCT_COPY_FILES += \
+    $(LOCAL_PATH)/axionfx/etc/axionfx.rc:$(TARGET_COPY_OUT_SYSTEM)/etc/init/axionfx.rc \
+    $(LOCAL_PATH)/axionfx/etc/default-com.android.axion.axionfx.xml:$(TARGET_COPY_OUT_SYSTEM)/etc/default-permissions/default-com.android.axion.axionfx.xml \
+    $(LOCAL_PATH)/axionfx/etc/privapp-com.android.axion.axionfx.xml:$(TARGET_COPY_OUT_SYSTEM)/etc/permissions/privapp-com.android.axion.axionfx.xml \
+    $(LOCAL_PATH)/axionfx/etc/config-com.android.axion.axionfx.xml:$(TARGET_COPY_OUT_SYSTEM)/etc/sysconfig/config-com.android.axion.axionfx.xml
+
 # Camera (MiuiCamera & MIUI companion apps)
 PRODUCT_PACKAGES += \
     MiuiCamera \

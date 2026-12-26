@@ -1,2 +1,4 @@
 persist.vendor.low.cutoff          u:object_r:vendor_camera_prop:s0
 ro.vendor.camera.res.fmq.size      u:object_r:vendor_camera_prop:s0
+persist.vendor.fenshen.            u:object_r:vendor_camera_prop:s0
+persist.vendor.vv.                 u:object_r:vendor_camera_prop:s0
