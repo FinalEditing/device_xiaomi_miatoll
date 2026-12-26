@@ -15,7 +15,7 @@ bluetooth.profile.pan.panu.enabled=true
 bluetooth.profile.pbap.server.enabled=true
 
 # eBPF
-ro.bpf.kver_override=5.10.239
+ro.bpf.kver_override=5.15.207
 
 # IMS
 ro.telephony.block_binder_thread_on_incoming_calls=false
