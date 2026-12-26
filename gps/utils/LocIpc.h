@@ -113,10 +113,7 @@ public:
                                    const char* serverName, int32_t port);
     inline static unique_ptr<LocIpcRecver>
             getLocIpcQrtrRecver(const shared_ptr<ILocIpcListener>& listener,
-                                int service, int instance) {
-        const shared_ptr<LocIpcQrtrWatcher> qrtrWatcher = nullptr;
-        return getLocIpcQrtrRecver(listener, service, instance, qrtrWatcher);
-    }
+                                int service, int instance);
     static unique_ptr<LocIpcRecver>
             getLocIpcQrtrRecver(const shared_ptr<ILocIpcListener>& listener,
                                 int service, int instance,
@@ -235,6 +232,13 @@ public:
     }
     inline virtual void abort() const override {}
 };
+
+inline unique_ptr<LocIpcRecver>
+LocIpc::getLocIpcQrtrRecver(const shared_ptr<ILocIpcListener>& listener,
+                            int service, int instance) {
+    const shared_ptr<LocIpcQrtrWatcher> qrtrWatcher = nullptr;
+    return getLocIpcQrtrRecver(listener, service, instance, qrtrWatcher);
+}
 
 }
 

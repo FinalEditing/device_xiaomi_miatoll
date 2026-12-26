@@ -34,4 +34,4 @@ allow miuicamera_app vendor_camera_data_file:file { getattr map open read };
 get_prop(miuicamera_app, vendor_audio_prop)
 get_prop(miuicamera_app, vendor_camera_prop)
 get_prop(miuicamera_app, vendor_display_prop)
-get_prop(miuicamera_app, vendor_fingerprint_prop)
+get_prop(miuicamera_app, vendor_xiaomi_fp_prop)
